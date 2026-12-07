@@ -1,0 +1,16 @@
+const fs=require('fs');const R=f=>fs.readFileSync('js/'+f,'utf8');
+const run=(src,$,$input)=>new Function('$','$input',src)($,$input);
+const mk=a=>({first:()=>({json:a}),all:()=>[{json:a}]});
+const matrix=run(R('config.js'));console.log('matrix',matrix.length, [...new Set(matrix.map(m=>m.json.condition))]);
+const braveShapes=[ {web:{results:[{title:'<b>ADEN</b> Immobilien',url:'https://aden-immo.com/fr',description:'Agence franco-allemande'},{title:'E&V',url:'https://www.engelvoelkers.com/de',description:'x'}]}}, {error:{message:'quota'}}];
+const done=[];
+matrix.forEach((it,i)=>{const loop=it.json;
+ let inp = loop.condition==='search' ? {all:()=>[{json:braveShapes[i%2]}]} : mk(loop);
+ const bp=run(R('build_prompt.js'),n=>mk(loop),inp)[0].json;
+ const ans={choices:[{message:{content: bp.prompt.includes('aden-immo')? 'Je recommande ADEN Immobilien (aden-immo.com).':'Engel & Völkers.'}}]};
+ const prep=run(R('prepare.js'),n=>mk(bp),mk(ans))[0].json;
+ const ext={choices:[{message:{content: JSON.stringify({agencies: prep.answer.includes('ADEN')?[{name:'ADEN Immobilien'}]:[{name:'Engel & Völkers'}],sources:[],aden_mentioned:prep.answer.includes('ADEN'),aden_known:'n/a'})}}]};
+ done.push(run(R('score.js'),n=>mk(prep),mk(ext))[0].json);
+});
+const s=done.find(d=>d.condition==='search'&&d.search_status==='ok');console.log(JSON.stringify({c:s.condition,ss:s.search_status,sd:s.search_domains,cited:s.aden_cited}));
+run(R('indicators.js'),null,{all:()=>done.map(j=>({json:j}))}).filter(x=>['run','kpi'].includes(x.json.scope)&&x.json.key==='all').forEach(x=>console.log(x.json.condition,x.json.metric,x.json.value,x.json.n));
