@@ -1,0 +1,28 @@
+digraph G {
+  rankdir=TB; bgcolor="white"; nodesep=0.35; ranksep=0.45; newrank=true;
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, color="#b4b2a9", fillcolor="#f1efe8", fontcolor="#191919", penwidth=0.8];
+  edge [color="#888780", arrowsize=0.6, penwidth=0.8, fontname="DejaVu Sans", fontsize=9, fontcolor="#666666"];
+  trig [label="Triggers\nmanual · weekly"];
+  matrix [label="Build test matrix\n12 q × 3 models × 2 modes", fillcolor="#e1f5ee", color="#0f6e56"];
+  loop [label="Loop\none case at a time"];
+  sq [label="Search\nneeded?", shape=diamond, style="filled"];
+  brave [label="Brave Search\ntop 5 (DE, fr)", fillcolor="#faece7", color="#993c1d"];
+  prompt [label="Build prompt", fillcolor="#e1f5ee", color="#0f6e56"];
+  ask [label="Ask model\nNVIDIA API · 240 s · 2 tries", fillcolor="#eeedfe", color="#534ab7"];
+  ok [label="Answer\nOK?", shape=diamond, style="filled"];
+  ext [label="Extract agencies & sources\nLLM → JSON", fillcolor="#eeedfe", color="#534ab7"];
+  score [label="Score answer\nregex · rank · link", fillcolor="#e1f5ee", color="#0f6e56"];
+  pause [label="Pause 2 s"];
+  res [label="Results CSV\n1 row per answer", fillcolor="#e1f5ee", color="#0f6e56"];
+  ind [label="Indicators CSV\nrates · rank · competitors", fillcolor="#e1f5ee", color="#0f6e56"];
+  {rank=same; trig; matrix; loop; res; ind}
+  {rank=same; sq; brave; prompt; ask}
+  {rank=same; ok; ext; score; pause}
+  trig -> matrix -> loop;
+  loop -> res [label="done"]; res -> ind [style=invis];
+  loop -> ind [label="done", constraint=false];
+  loop -> sq [label="next case"];
+  sq -> brave [label="search"]; brave -> prompt; sq -> prompt [label="memory", constraint=false]; prompt -> ask;
+  ask -> ok; ok -> ext [label="yes"]; ext -> score; ok -> score [label="no: keep as failed", constraint=false]; score -> pause;
+  pause -> loop [style=dashed, label="loop back", constraint=false];
+}

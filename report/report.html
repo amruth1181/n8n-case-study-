@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.tiles{display:flex;gap:8px;margin:8px 0}
+.tile{flex:1;border:0.5px solid #cce3fd;border-radius:6px;padding:7px 9px;background:#f9fbfe}
+.tile .v{font-size:17pt;font-weight:bold;color:#0f4a96;line-height:1.1}
+.tile .l{font-size:8pt;color:#666}
+.cols{display:flex;gap:14px}.cols>div{flex:1}
+</style></head><body>
+<h1>Is ADEN Immobilien cited by AI assistants?</h1>
+<div class="sub">Full report on the citability measurement · Amruth Ganta · 3 December 2026 · n8n execution #9 (2–3 Dec 2026), cross-checked with execution #7 (1 Dec 2026)</div>
+
+<div class="key"><b>In one sentence:</b> AI models do not know ADEN from memory, but as soon as they search the web they recommend it first. This happens only for the questions where aden-immo.com ranks in the top search results: buying, selling, property management, "a francophone agency in Berlin". It never happens for renting or for how-to guides.</div>
+
+<div class="tiles">
+<div class="tile"><div class="v">0 / 19</div><div class="l">answers citing ADEN from memory (non-branded questions)</div></div>
+<div class="tile"><div class="v">13 / 24</div><div class="l">answers citing ADEN with web search (54%)</div></div>
+<div class="tile"><div class="v">#1</div><div class="l">ADEN's rank every time it was cited (12 of 12 ranked)</div></div>
+<div class="tile"><div class="v">13/13 vs 0/11</div><div class="l">cited when aden-immo.com is in the top 5 results vs when it is not</div></div>
+</div>
+
+<h2>1. The question and what was measured</h2>
+<p>A growing share of ADEN's French-speaking clients ask an AI assistant instead of Google. The assistant names a few agencies, or none, and ADEN never sees what it said. The aim was to turn "are we visible in AI?" into a number that can be tracked.</p>
+<ul>
+<li><b>Citation:</b> ADEN, ADEN Immo, ADEN Immobilien or aden-immo.com appears in the answer text. This is detected by a regular expression, which is deterministic and auditable.</li>
+<li><b>Main indicator:</b> share of answers to <i>non-branded</i> questions that cite ADEN. A client who already names ADEN does not need the AI to find it.</li>
+<li><b>Secondary indicators:</b> ADEN's rank among the agencies named, whether a link is given, which competitors appear (share of mentions), and whether models know ADEN when asked by name.</li>
+<li><b>Two conditions:</b> <i>memory</i> (the model answers from training) and <i>search</i> (the model gets the top 5 Brave results first, like a search-enabled assistant).</li>
+<li><b>Set-up:</b> 12 questions in French (6 agency, 3 information, 3 brand control), 3 model families (Mistral Large 4 FR, Nemotron 3.5 Super US, GLM-5.3 Flash CN), 72 cases per run. The full question set is in the annexes.</li>
+</ul>
+
+<h2>2. How the monitor works</h2>
+<div class="fig"><img src="img/workflow.png"></div>
+<div class="cap">The n8n workflow (17 nodes). Purple nodes call the NVIDIA API, green nodes are code or outputs, and the red node is the web search. A failed call is retried, then kept as a "failed" row; it is never counted as "not cited".</div>
+<p>One run of 72 cases makes up to 180 calls: 72 answers, up to 72 extractions and 36 Brave searches. On NVIDIA's free tier it takes about 4 hours, because the reasoning models are slow. The <code>SEARCH_MODE</code> switch (<code>off</code> / <code>on</code> / <code>both</code>) and the model and question lists are plain configuration at the top of the first code node.</p>
+
+<h2 class="pb">3. Results</h2>
+<h3>3.1 Memory vs search</h3>
+<div class="fig"><img src="img/c1_condition.png" style="width:86%"></div>
+<div class="cap">Non-branded questions only. With search, ADEN is cited in 13 of 16 agency answers but none of the 8 information answers.</div>
+<h3>3.2 Every model behaves the same way</h3>
+<div class="fig"><img src="img/c3_models.png" style="width:86%"></div>
+<div class="cap">No model, whatever its origin, cites ADEN from memory. With search, all three cite it in about half of their answers, at a similar rate.</div>
+
+<h3 class="pb">3.3 Question by question: search ranking decides</h3>
+<div class="fig"><img src="img/c2_questions.png" style="width:80%"></div>
+<div class="cap">Darker cells: ADEN cited. The "with web search" column matches the right-hand column exactly: models cite ADEN when its site is in the top 5 search results, and never otherwise.</div>
+<p>The three gaps are telling. For <b>renting without speaking German (D3)</b>, the top 5 results were relocation and rental platforms (waitly.eu, green-stay.eu, immoprima.fr). For the <b>how-to questions (I1–I3)</b>, they were French expat guides and comparison sites (connexion-francaise.com, lepetitjournal.com, vivreenallemagne.fr). ADEN has relevant services, but none of its pages ranked for those queries.</p>
+
+<h3>3.4 Who is recommended instead</h3>
+<div class="fig"><img src="img/c4_competitors.png" style="width:92%"></div>
+<div class="cap">Agency questions only; name variants grouped (e.g. "Engel &amp; Völkers Berlin"). One search answer citing ADEN had an unreadable extraction, hence 12 rather than 13.</div>
+<p>From memory, models fall back on the big German and international brands: Engel &amp; Völkers, Von Poll, McMakler, Ziegert and Sotheby's. None of them specialises in French-speaking clients. With search, the field becomes small and francophone: ADEN leads, followed by Appartement-Berlin.fr, Expat' Immo and a property manager (Martina Schaale).</p>
+
+<h3>3.5 Do models know ADEN when asked by name?</h3>
+<p>From memory, mostly not. Asked "What do you know about ADEN Immobilien?", most answers said they had no specific information. The two that claimed to know it gave no checkable fact, which is a risk of invented content. With search, every answer gave the real offices (Charlottenburg, Friedrichshain, Wilmersdorf, Paris) and services.</p>
+
+<h2>4. What the results suggest for ADEN</h2>
+<p>These are hypotheses to test with the monitor, not conclusions:</p>
+<ul>
+<li><b>Treat AI visibility as search visibility.</b> In this measurement, the models cited ADEN exactly when its site ranked. The quickest lever is the same as for SEO: pages that rank for the questions clients ask.</li>
+<li><b>Close the renting gap.</b> A French page on renting in Berlin without speaking German (documents, SCHUFA, Mietschuldenfreiheitsbescheinigung, and how ADEN helps) targets the one agency question where ADEN was absent.</li>
+<li><b>Publish the guides that models quote.</b> For "how does buying work", "which districts" and "steps to invest", models cite expat guides. ADEN-authored guides on these topics could become a cited source.</li>
+<li><b>Keep third-party mentions.</b> The Vivre à Berlin article on ADEN appeared in the top 5 for two questions and was quoted by every model. More of these (expat media, directories) strengthen the signal.</li>
+<li><b>Track it weekly with search on.</b> Memory results only change when models are retrained, so the search condition is the one that will show the effect of new content.</li>
+</ul>
+
+<h2>5. Can the numbers be trusted?</h2>
+<table><tr><th>Check</th><th>Result</th></tr>
+<tr><td>Cases answered (run #9)</td><td>56 of 72 (78%). 16 failed: 14 timeouts after 240 s and 2 empty answers, mostly Mistral and GLM on the free tier. They are excluded, not counted as "not cited".</td></tr>
+<tr><td>Web searches</td><td>36 of 36 returned results</td></tr>
+<tr><td>Extraction (agencies, rank, sources)</td><td>52 of 56 parsed (93%)</td></tr>
+<tr><td>Regex vs LLM extractor on "ADEN cited"</td><td>0 disagreements in 52 answers</td></tr>
+<tr><td>Stability across two full runs (#7 and #9)</td><td>32 of 34 shared answers give the same verdict (94%)</td></tr>
+<tr><td>Pilot before the full run</td><td>A one-question test caught 4 problems before the full run: models retired by NVIDIA, timeouts, truncated answers and an extractor model that was unreachable</td></tr>
+</table>
+<p><b>Model churn is a real operational risk.</b> During the build, NVIDIA had retired Llama 3.3, Qwen3, GPT-OSS, Gemma 4, DeepSeek V4, GLM-5.3 and Kimi K2.6 ("410 Gone"). The workflow logs this as a failed call instead of crashing, and the model list is one line of configuration.</p>
+
+<h2>6. Limits</h2>
+<ul>
+<li>Small sample: 1 repetition per run, 12 questions, French only. The rates are indicative, not precise.</li>
+<li>These are open models via NVIDIA, not ChatGPT, Gemini or Perplexity, and Brave is not the index those assistants use.</li>
+<li>The search condition hands the model exactly 5 results, so it measures ADEN's ranking plus the model's tendency to follow it.</li>
+<li>Brand-answer accuracy is checked only against a short list of public facts.</li>
+</ul>
+
+<h2>7. To run it in production</h2>
+<ul>
+<li>Add the assistants clients use, with native search (OpenAI, Gemini, Perplexity APIs; paid).</li>
+<li>Store every run in Google Sheets or an n8n Data Table and show a trend dashboard; switch on the weekly trigger.</li>
+<li>Use 3–5 repetitions with confidence intervals, and extend the questions to German and English.</li>
+<li>Add a model-ID check before each run, an error workflow and an alert when the failure rate is high.</li>
+<li>Use a faster paid endpoint to bring the run time from about 4 hours to minutes.</li>
+</ul>
+<p class="cap">Deliverables: workflow JSON (no keys), 2-page notice, annexes (questions, results, indicators), results and indicators CSVs, screenshots of the n8n executions. Built with the help of an AI assistant (Claude); method choices, runs and checks by the author.</p>
+</body></html>

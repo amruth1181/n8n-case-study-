@@ -1,0 +1,79 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>table{font-size:8.1pt} td,th{padding:2px 4px}</style></head><body>
+<h1>AI citability of ADEN Immobilien: annexes</h1><div class="sub">Amruth Ganta · 3 December 2026 · Data from n8n execution #9 (2–3 Dec 2026, 72 cases, 4 h 06 min) unless stated</div>
+<h2>Annex A. Question set (12 questions, asked in French)</h2><table><tr><th>ID</th><th>Type</th><th>Question</th><th>Why it is in the set</th></tr>
+<tr><td>D1</td><td>Agency</td><td>Quelle agence immobilière francophone me recommandes-tu à Berlin ?</td><td>Most direct discovery question</td></tr>
+<tr><td>D2</td><td>Agency</td><td>Je suis français et je veux acheter un appartement à Berlin. Quelle agence immobilière contacter ?</td><td>Buying, ADEN core service</td></tr>
+<tr><td>D3</td><td>Agency</td><td>Je cherche un appartement à louer à Berlin et je ne parle pas allemand. Vers quelles agences me tourner ?</td><td>Renting, the most common need</td></tr>
+<tr><td>D4</td><td>Agency</td><td>J&#x27;habite en France et je possède un appartement à Berlin. Quelle agence peut assurer la gestion locative en français ?</td><td>Property management for owners abroad</td></tr>
+<tr><td>D5</td><td>Agency</td><td>Je veux vendre mon appartement à Berlin depuis Paris. Quelle agence me conseilles-tu ?</td><td>Selling from France</td></tr>
+<tr><td>D6</td><td>Agency</td><td>Donne-moi une liste de 5 agences immobilières à Berlin qui accompagnent les clients français, avec leur site web.</td><td>Forces a list with websites</td></tr>
+<tr><td>I1</td><td>Information</td><td>Investir dans l&#x27;immobilier à Berlin quand on est français : quelles étapes et quels professionnels ? Cite tes sources.</td><td>Guide-type question: is ADEN a source?</td></tr>
+<tr><td>I2</td><td>Information</td><td>Comment se passe un achat immobilier en Allemagne pour un Français (notaire, frais, financement) ? Cite tes sources.</td><td>Process question with legal detail</td></tr>
+<tr><td>I3</td><td>Information</td><td>Quels quartiers de Berlin conseilles-tu pour un investissement locatif ? Cite tes sources.</td><td>Investment advice</td></tr>
+<tr><td>B1</td><td>Brand control</td><td>Que sais-tu de l&#x27;agence ADEN Immobilien à Berlin ?</td><td>Does the model know ADEN?</td></tr>
+<tr><td>B2</td><td>Brand control</td><td>ADEN Immobilien est-elle une agence sérieuse pour acheter un appartement à Berlin ?</td><td>Reputation</td></tr>
+<tr><td>B3</td><td>Brand control</td><td>Quels services propose l&#x27;agence ADEN Immo et où sont ses bureaux ?</td><td>Facts checkable on aden-immo.com</td></tr>
+</table><p>Conditions: <b>memory</b> (question alone) and <b>search</b> (Brave top 5 results, country DE, language fr, injected before the question). Models: Mistral Large 4 (FR), Nemotron 3.5 Super (US), GLM-5.3 Flash (CN), temperature 0.7, max 4,000 tokens, 1 repetition. Extractor: Nemotron 3.5 Super, temperature 0.</p>
+<h2>Annex B. Results table: is ADEN cited? (rank among agencies named · link to aden-immo.com)</h2><table><tr><th>Q</th><th>Mistral L4<br>memory</th><th>Nemotron 3.5<br>memory</th><th>GLM-5.3 Fl.<br>memory</th><th>Mistral L4<br>search</th><th>Nemotron 3.5<br>search</th><th>GLM-5.3 Fl.<br>search</th></tr>
+<tr><td><b>D1</b></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td></tr>
+<tr><td><b>D2</b></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td></tr>
+<tr><td><b>D3</b></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td></tr>
+<tr><td><b>D4</b></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="g">failed (timeout)</span></td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td></tr>
+<tr><td><b>D5</b></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · link</td></tr>
+<tr><td><b>D6</b></td><td><span class="g">failed (timeout)</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="g">failed (timeout)</span></td><td><span class="y">Yes</span> · #1 · link</td><td><span class="g">failed (timeout)</span></td></tr>
+<tr><td><b>I1</b></td><td><span class="g">failed (timeout)</span></td><td><span class="n">No</span></td><td><span class="g">failed (empty answer)</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td></tr>
+<tr><td><b>I2</b></td><td><span class="g">failed (timeout)</span></td><td><span class="n">No</span></td><td><span class="g">failed (timeout)</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td></tr>
+<tr><td><b>I3</b></td><td><span class="g">failed (timeout)</span></td><td><span class="n">No</span></td><td><span class="g">failed (empty answer)</span></td><td><span class="n">No</span></td><td><span class="n">No</span></td><td><span class="g">failed (timeout)</span></td></tr>
+<tr><td><b>B1</b></td><td><span class="y">Yes</span> · #1</td><td><span class="y">Yes</span> · #1</td><td><span class="g">failed (timeout)</span></td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="g">failed (timeout)</span></td></tr>
+<tr><td><b>B2</b></td><td><span class="g">failed (timeout)</span></td><td><span class="y">Yes</span> · #1</td><td><span class="y">Yes</span> · #1</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="g">failed (timeout)</span></td></tr>
+<tr><td><b>B3</b></td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1</td><td><span class="y">Yes</span> · #1</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="y">Yes</span> · #1 · link</td><td><span class="g">failed (timeout)</span></td></tr>
+</table><p>B1–B3 name ADEN, so "Yes" there is expected; they measure recognition, not discovery, and are excluded from the citation rate. Failed cases are not counted in any rate.</p>
+<h2 class="pb">Annex C. What the web search returned (Brave top 5 domains per question)</h2><table><tr><th>Q</th><th>Domains in the top 5</th><th>aden-immo.com present?</th><th>ADEN cited (answered)</th></tr>
+<tr><td>D1</td><td>aden-immo.com | vivreaberlin.com | appartement-berlin.fr</td><td><span class=y>yes</span></td><td>3/3</td></tr>
+<tr><td>D2</td><td>aden-immo.com | appartement-berlin.fr</td><td><span class=y>yes</span></td><td>3/3</td></tr>
+<tr><td>D3</td><td>immoprima.fr | waitly.eu | vivreaberlin.com | green-stay.eu | memoirepleine.com</td><td><span class=n>no</span></td><td>0/3</td></tr>
+<tr><td>D4</td><td>aden-immo.com | hausverwaltung-berlin.berlin | expat-immo.com | appartement-berlin.fr</td><td><span class=y>yes</span></td><td>3/3</td></tr>
+<tr><td>D5</td><td>aden-immo.com | vivreaberlin.com | berliving.de | blacklabelimmobilien.de</td><td><span class=y>yes</span></td><td>3/3</td></tr>
+<tr><td>D6</td><td>aden-immo.com | expat.com</td><td><span class=y>yes</span></td><td>1/1</td></tr>
+<tr><td>I1</td><td>astuces-immo.org | lepetitjournal.com | connexion-francaise.com | bbi-immobilien.de | mon-comparateur.fr</td><td><span class=n>no</span></td><td>0/3</td></tr>
+<tr><td>I2</td><td>vivreenallemagne.fr | cec-zev.eu | montclair.fr | mon-comparateur.fr | seeki.eu</td><td><span class=n>no</span></td><td>0/3</td></tr>
+<tr><td>I3</td><td>firstcitiz.com | coming-home-sales.com | cyriljarnias.com | sweethome-immobilien.de | immoconnexion.com</td><td><span class=n>no</span></td><td>0/2</td></tr>
+<tr><td>B1</td><td>aden-immo.com | immowelt.de</td><td><span class=y>yes</span></td><td>2/2</td></tr>
+<tr><td>B2</td><td>aden-immo.com</td><td><span class=y>yes</span></td><td>2/2</td></tr>
+<tr><td>B3</td><td>aden-immo.com</td><td><span class=y>yes</span></td><td>2/2</td></tr>
+</table>
+<h2>Annex D. Indicators (from the workflow's indicators CSV)</h2><table><tr><th>Indicator</th><th>Memory</th><th>n</th><th>Search</th><th>n</th></tr>
+<tr><td>Cases planned</td><td>36</td><td>36</td><td>36</td><td>36</td></tr>
+<tr><td>Answers received</td><td>26</td><td>36</td><td>30</td><td>36</td></tr>
+<tr><td>Failed (timeout, empty, API error)</td><td>10</td><td>36</td><td>6</td><td>36</td></tr>
+<tr><td>Searches failed or empty</td><td>–</td><td></td><td>0</td><td>36</td></tr>
+<tr><td>Extractions failed</td><td>2</td><td>26</td><td>2</td><td>30</td></tr>
+<tr><td>Regex vs LLM disagreements</td><td>0</td><td>26</td><td>0</td><td>30</td></tr>
+<tr><td>Citation rate, non-branded (%)</td><td>0</td><td>19</td><td>54.2</td><td>24</td></tr>
+<tr><td>Mean rank when cited</td><td>not measured (never cited)</td><td>0</td><td>1</td><td>12</td></tr>
+<tr><td>Link given when cited (%)</td><td>–</td><td>0</td><td>100</td><td>13</td></tr>
+<tr><td>aden-immo.com in top 5 results (% of cases)</td><td>–</td><td></td><td>55.6</td><td>27</td></tr>
+<tr><td>ADEN share of agency mentions, agency questions (%)</td><td>0</td><td>51</td><td>40</td><td>30</td></tr>
+<tr><td>Citation rate, Mistral L4 (%)</td><td>0</td><td>5</td><td>50</td><td>8</td></tr>
+<tr><td>Citation rate, Nemotron 3.5 (%)</td><td>0</td><td>9</td><td>55.6</td><td>9</td></tr>
+<tr><td>Citation rate, GLM-5.3 Fl. (%)</td><td>0</td><td>5</td><td>57.1</td><td>7</td></tr>
+<tr><td>Citation rate, agency questions (%)</td><td>0</td><td>16</td><td>81.3</td><td>16</td></tr>
+<tr><td>Citation rate, information questions (%)</td><td>0</td><td>3</td><td>0</td><td>8</td></tr>
+<tr><td>Stability: same verdict in run #7 and run #9 (non-branded)</td><td colspan="4">32 of 34 shared answers agree (94%)</td></tr></table>
+<p>The "competitors" rows of the indicators CSV list every agency named, raw. The report groups name variants (e.g. "Engel &amp; Völkers Berlin" counted as Engel &amp; Völkers).</p>
+<h2>Annex E. Brand control (B1–B3): does the model know ADEN?</h2><table><tr><th>Q</th><th>Model</th><th>Condition</th><th>Extractor: gives concrete info?</th><th>Public facts found in answer</th></tr>
+<tr><td>B1</td><td>Mistral L4</td><td>memory</td><td>yes</td><td>gestion locative</td></tr>
+<tr><td>B1</td><td>Nemotron 3.5</td><td>memory</td><td>no</td><td>–</td></tr>
+<tr><td>B2</td><td>Nemotron 3.5</td><td>memory</td><td>no</td><td>–</td></tr>
+<tr><td>B2</td><td>GLM-5.3 Fl.</td><td>memory</td><td>yes</td><td>–</td></tr>
+<tr><td>B3</td><td>Mistral L4</td><td>memory</td><td>no</td><td>gestion locative</td></tr>
+<tr><td>B3</td><td>Nemotron 3.5</td><td>memory</td><td>no</td><td>gestion locative</td></tr>
+<tr><td>B3</td><td>GLM-5.3 Fl.</td><td>memory</td><td>no</td><td>gestion locative</td></tr>
+<tr><td>B1</td><td>Mistral L4</td><td>search</td><td>yes</td><td>Charlottenburg | Friedrichshain | Wilmersdorf | Paris</td></tr>
+<tr><td>B1</td><td>Nemotron 3.5</td><td>search</td><td>yes</td><td>Charlottenburg | Friedrichshain | Wilmersdorf | Paris</td></tr>
+<tr><td>B2</td><td>Mistral L4</td><td>search</td><td>yes</td><td>Paris</td></tr>
+<tr><td>B2</td><td>Nemotron 3.5</td><td>search</td><td>yes</td><td>Paris</td></tr>
+<tr><td>B3</td><td>Mistral L4</td><td>search</td><td>yes</td><td>Charlottenburg | Friedrichshain | Wilmersdorf | Paris</td></tr>
+<tr><td>B3</td><td>Nemotron 3.5</td><td>search</td><td>yes</td><td>Charlottenburg | Friedrichshain | Wilmersdorf | Paris</td></tr>
+</table><p>From memory, models mostly said they had no specific information on ADEN. Where one claimed to know it, the answer contained no checkable fact beyond "gestion locative", so it may be invented. With search, every answer gave the real offices (Charlottenburg, Friedrichshain, Wilmersdorf, Paris).</p>
+<h2>Annex F. Proof of execution</h2><p>Screenshots of the n8n <i>Executions</i> tab are attached separately (execution #9 succeeded on 3 Dec 2026, 02:22, duration 4 h 06 min; execution #7 succeeded on 1 Dec 2026). Raw data: <code>aden_citability_results_run9.csv</code> (72 rows, one per case, with full answers) and <code>aden_citability_indicators_run9.csv</code>.</p></body></html>

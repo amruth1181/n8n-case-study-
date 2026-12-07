@@ -1,0 +1,72 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+body{font-size:9.3pt}
+.q{margin:5px 0 1px;font-weight:bold}
+.a{margin:0 0 5px 14px;color:#333}
+.a::before{content:"→ ";color:#257de0;font-weight:bold}
+h2{margin-top:10px}
+</style></head><body>
+<h1>Likely interview questions, with short answers</h1>
+<div class="sub">ADEN Immobilien · technical interview, Friday 4 December 2026, 14:30 · Amruth Ganta · Answer in 2–4 sentences, then stop and let him follow up.</div>
+
+<h2>A. Opening</h2>
+<p class="q">1. Walk me through what you did.</p><p class="a">Give the 30-second story from the prep pack: 12 questions, 3 models, memory vs search, n8n, pilot then 2 full runs. Result: 0/19 vs 13/24, and the split decided by search ranking.</p>
+<p class="q">2. What is the single most important finding?</p><p class="a">ADEN is cited exactly when aden-immo.com is in the top 5 search results (13/13 vs 0/11). So AI visibility = search visibility, and the gaps are renting and guides.</p>
+<p class="q">3. Why did you approach it this way?</p><p class="a">The brief asks for a measurement, not an opinion. I needed a clear definition, realistic questions, more than one model, and a repeatable pipeline, so I started with a cheap pilot.</p>
+
+<h2>B. Methodology</h2>
+<p class="q">4. How exactly do you define "ADEN is cited"?</p><p class="a">ADEN, ADEN Immo, ADEN Immobilien or aden-immo.com appears in the answer text, checked with a case-insensitive regex. The KPI only counts non-branded questions.</p>
+<p class="q">5. Why exclude the branded questions from the KPI?</p><p class="a">If the client already names ADEN, the model will repeat the name. That measures recognition, not discovery, so I report those questions separately as a control.</p>
+<p class="q">6. Why these 12 questions? Aren't they biased?</p><p class="a">They cover ADEN's services (buy, sell, rent, manage) plus how-to and brand questions, written as a French client would. They are my choice, so it's a limit: in production I would build the set from real client questions and search-console queries.</p>
+<p class="q">7. Why French?</p><p class="a">ADEN's clients are French speakers in or moving to Berlin. German and English questions are a natural extension.</p>
+<p class="q">8. Why these three models?</p><p class="a">Three families with different training data (French, US, Chinese), all free on NVIDIA. Many planned models had been retired, so I picked from NVIDIA's live model list.</p>
+<p class="q">9. Why not ChatGPT, Gemini or Perplexity?</p><p class="a">The brief said a free tier is enough. Those APIs cost money, and their consumer apps add their own search and system prompts. They are the first thing I'd add in production.</p>
+<p class="q">10. Why temperature 0.7?</p><p class="a">It's close to how chat apps behave. Temperature 0 would give the same answer every time and hide the real variability a client sees.</p>
+<p class="q">11. Only one repetition, so how do you know the results are stable?</p><p class="a">I ran the full matrix twice (runs #7 and #9). On the 34 cases both answered, 32 gave the same verdict (94%). For production I'd use 3–5 repetitions with confidence intervals.</p>
+<p class="q">12. Why separate "memory" and "search"?</p><p class="a">Memory changes only when a model is retrained; search changes whenever the web changes. They answer different questions: "does the model know ADEN?" versus "would a search-enabled assistant recommend ADEN?".</p>
+<p class="q">13. Why Brave, and why 5 results?</p><p class="a">Brave is free inside n8n Cloud. Five results is roughly what an assistant reads, and it keeps prompts short. Its limit: the real assistants use Bing, Google or their own index.</p>
+<p class="q">14. How do you handle failed calls?</p><p class="a">They are kept as rows marked failed and excluded from rates ("not measured"). Counting a timeout as "not cited" would bias the result downwards.</p>
+<p class="q">15. Is 13/13 vs 0/11 statistically meaningful?</p><p class="a">By chance it would be about 4 in 10 million (Fisher exact test). But it's one run with one search engine, so I'd call it a strong pattern to confirm, not proof.</p>
+
+<h2>C. n8n and the build</h2>
+<p class="q">16. Walk me through one question going through the workflow.</p><p class="a">Matrix item → Loop → Search needed? → (Brave) → Build prompt → Ask model → Prepare answer → Answer OK? → Extract → Score → Pause → back to Loop. At the end: Results CSV and Indicators CSV.</p>
+<p class="q">17. Why HTTP Request nodes and not n8n's AI/LLM nodes?</p><p class="a">NVIDIA's API is OpenAI-compatible, so one generic node serves every model. Switching model is one line in the config, and I control exactly what is sent.</p>
+<p class="q">18. Why so much logic in Code nodes?</p><p class="a">Scoring, parsing and indicators are easier to read and test in a few lines of JavaScript than in many small nodes. The config sits in one Code node so non-developers edit one place.</p>
+<p class="q">19. How does the loop work?</p><p class="a">Loop Over Items (Split in Batches, batch size 1): the "loop" output sends one case, the last node feeds back, and the "done" output fires with all results at the end.</p>
+<p class="q">20. What happens if the API fails or returns something unexpected?</p><p class="a">Retries (2 tries on answers, 3 on extraction), then continue-on-error. Prepare answer classifies the result as api_error, empty_answer or unexpected_response. The run never stops; the failure is visible in the CSV and the indicators.</p>
+<p class="q">21. And if the extractor returns invalid JSON?</p><p class="a">Score answer strips code fences, takes the first {…} block and try-parses it. If parsing fails, the row is marked extract_parse_error and the regex verdict still stands.</p>
+<p class="q">22. Why both a regex and an LLM extractor?</p><p class="a">The regex is deterministic and auditable, so it decides "cited". The LLM gives structure (agency order, rank, competitors, sources). They disagreed 0 times in 52 answers, which cross-validates both.</p>
+<p class="q">23. How do you deal with rate limits?</p><p class="a">Cases run one at a time, with a 2-second pause, plus retries with waits. The free tier's real constraint turned out to be latency, not the request limit.</p>
+<p class="q">24. How are the API keys handled?</p><p class="a">In n8n credentials (Header Auth), never in the workflow. The exported JSON has no keys or credential IDs; your team attaches its own.</p>
+<p class="q">25. A run takes 4 hours. How would you make it faster?</p><p class="a">Use a paid or faster endpoint, run several cases in parallel (bigger batches or sub-workflows) within the rate limit, use non-reasoning models where possible, and use a cheaper extractor.</p>
+<p class="q">26. How would you track this over time?</p><p class="a">Turn on the weekly trigger and append each run to Google Sheets or an n8n Data Table. Then add a small dashboard: citation rate per week, per model and per question, with model versions logged.</p>
+<p class="q">27. What if NVIDIA retires a model in the middle of the year?</p><p class="a">It happened during the build ("410 Gone"). The workflow logs it as a failed call. In production: a pre-run check against <code>/v1/models</code> and an alert, and the model list stays one line of config.</p>
+<p class="q">28. How would someone non-technical at ADEN use it?</p><p class="a">Open n8n, change the question list or mode in one node if needed, click Execute or let the schedule run, and look at the dashboard or CSV. The sticky note explains the setup.</p>
+
+<h2>D. LLM concepts</h2>
+<p class="q">29. What is temperature?</p><p class="a">It scales the randomness of token sampling. Low means near-deterministic, higher means more varied answers.</p>
+<p class="q">30. What are reasoning models, and why did they cause problems?</p><p class="a">They generate hidden "thinking" tokens before the answer. That makes them slower and uses up the max_tokens budget, which caused my timeouts and cut-off answers.</p>
+<p class="q">31. Your search condition: is that RAG?</p><p class="a">Yes, a simple form of it. Retrieve the top 5 results, put them in the prompt, and ask the model to answer and cite URLs. It's grounding the answer in retrieved documents.</p>
+<p class="q">32. What about hallucinations?</p><p class="a">From memory, models named agencies that may not exist or not speak French, and two claimed to know ADEN without any checkable fact. Grounding in search fixed that: every search answer gave ADEN's real offices.</p>
+<p class="q">33. What is GEO (generative engine optimisation)?</p><p class="a">Optimising content so that AI assistants cite you, the AI equivalent of SEO. My results suggest that today it mostly means ranking in the search results these assistants read.</p>
+<p class="q">34. How could you make the extraction more reliable?</p><p class="a">Use structured output / JSON mode where the API supports it, a schema check, a non-reasoning model at temperature 0, and a small hand-labelled sample to measure accuracy.</p>
+
+<h2>E. Results and business</h2>
+<p class="q">35. What should ADEN do with this?</p><p class="a">Treat AI visibility as search visibility: a French page on renting without German, French guides (buying process, districts, investing), more third-party mentions like Vivre à Berlin, and track the search condition weekly.</p>
+<p class="q">36. Is 54% good?</p><p class="a">On agency questions it's 81% (13/16) and always first, which is strong. The weak spots are renting and guides, where it's 0. It's a baseline to improve against, not a grade.</p>
+<p class="q">37. Who are ADEN's competitors in AI answers?</p><p class="a">From memory: big brands (Engel &amp; Völkers, Von Poll, McMakler, Ziegert, Sotheby's), none francophone-specialised. With search: Appartement-Berlin.fr, Expat' Immo, a property manager.</p>
+<p class="q">38. Correlation or causation between ranking and citation?</p><p class="a">In the search condition the model only sees those 5 results, so by design it can only cite what ranks. Whether ranking drives what ChatGPT says in real life needs testing with the real assistants.</p>
+<p class="q">39. What surprised you?</p><p class="a">How clean the split was (13/13 vs 0/11), and how fast NVIDIA's free catalogue changes: most of the models I planned had been retired.</p>
+
+<h2>F. Limits and production</h2>
+<p class="q">40. What are the main limits of your measurement?</p><p class="a">Open models instead of the real assistants, Brave instead of Google or Bing, a small sample (12 questions, French, 1 repetition per run), exactly 5 results given, and a simple brand-fact check.</p>
+<p class="q">41. What is missing to put it in production tomorrow?</p><p class="a">Paid APIs of the real assistants, storage plus a dashboard, the weekly schedule, more repetitions and questions, a model check, error alerts, and a faster endpoint.</p>
+<p class="q">42. How much would it cost to run on paid APIs?</p><p class="a">Small per run: up to about 180 calls of a few thousand tokens each. I'd check each provider's current pricing and start with a weekly run before scaling.</p>
+
+<h2>G. You and the role</h2>
+<p class="q">43. How did you use AI to build this?</p><p class="a">Claude drafted the code nodes, prompts and documents and helped me debug. I chose the scope and method, ran and checked every run against the raw answers, and can explain every node.</p>
+<p class="q">44. What would you do differently?</p><p class="a">Check the live model list before designing, and use JSON mode for extraction from the start. Plan more repetitions with a faster endpoint, and build the question set from ADEN's real client questions.</p>
+<p class="q">45. What else could you automate at ADEN?</p><p class="a">Lead intake and qualification from the website and email, answers to common client questions, document collection and checks for buyers and tenants, listing descriptions in several languages, and this monitor running weekly.</p>
+<p class="q">46. Are you ready to move to Berlin for Feb–Mar 2027?</p><p class="a">Yes, I'm open to relocating, and the dates fit my M2 internship period.</p>
+<p class="q">47. Your French and German?</p><p class="a">English fluent, French intermediate (B1) and improving daily. Be honest about German.</p>
+</body></html>

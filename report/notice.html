@@ -1,0 +1,48 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>body{font-size:9.3pt;line-height:1.33} h2{margin:7px 0 2px} table{font-size:8.3pt}</style></head><body>
+<h1>AI citability of ADEN Immobilien: notice</h1>
+<div class="sub">Topic A case study · Amruth Ganta · 3 December 2026 · Results from n8n execution #9 (2–3 Dec 2026), checked against execution #7 (1 Dec 2026)</div>
+
+<h2>1. The answer</h2>
+<div class="key">
+<b>From memory, no model cites ADEN:</b> 0 of 19 answers to questions that do not name the agency. Models recommend Engel &amp; Völkers, Von Poll, McMakler and Ziegert instead.<br>
+<b>With web search, ADEN is cited in 13 of 24 answers (54%)</b>: 13 of 16 on agency questions, <b>ranked first every time</b> and always with a link to aden-immo.com, but 0 of 8 on how-to questions.<br>
+<b>Citation follows search ranking exactly:</b> ADEN was cited in 13 of 13 answers where aden-immo.com was in the top 5 search results, and in 0 of 11 where it was not (renting without German, the three how-to questions).
+</div>
+<div class="fig"><img src="img/c1_condition.png" style="width:72%"></div>
+<p>For ADEN, AI visibility today means search visibility. The gaps are renting and guide-type content, where ADEN's site does not rank and so is never cited.</p>
+
+<h2>2. How it works</h2>
+<p>The n8n workflow builds a test matrix (12 questions × 3 models × 2 conditions = 72 cases) and processes it one case at a time. In the <i>search</i> condition, Brave Search fetches the top 5 results (Germany, French), and they are given to the model with the question. In the <i>memory</i> condition the model gets the question alone. The model's answer goes through a check (error, empty or valid), then a second LLM call extracts the agencies and sources as JSON. A code node scores each answer and the loop pauses 2 s before the next case. At the end, the workflow writes a results CSV (one row per answer) and an indicators CSV.</p>
+<p><b>To run it:</b> (1) import the JSON; (2) create a Header Auth credential <code>Authorization: Bearer nvapi-…</code> (free key at build.nvidia.com) and select it in <i>Ask model</i> and <i>Extract agencies &amp; sources</i>; (3) select a Brave credential in <i>Brave Search</i> (n8n Cloud free credits or own key); (4) set <code>SEARCH_MODE</code> to <code>off</code> / <code>on</code> / <code>both</code> in <i>Build test matrix</i>; (5) click <i>Execute workflow</i> and download the two CSVs. <b>Calls per complete run</b> (<code>both</code>, 1 repetition): 72 answers + up to 72 extractions + 36 Brave searches, <b>up to 180 calls</b>. Run #9 made 164 first calls and took 4 h 06 min on the free tier.</p>
+
+<h2>3. Method and choices</h2>
+<ul>
+<li><b>What counts as a citation:</b> ADEN named (ADEN, ADEN Immo, ADEN Immobilien) or <i>aden-immo.com</i> appearing in the answer text. This is detected by a regular expression, which is deterministic and auditable. <b>Main indicator:</b> share of answers to non-branded questions that cite ADEN. <b>Secondary indicators:</b> ADEN's rank among the agencies named, link given, competitors' share of mentions, and recognition on branded questions. A failed call counts as <i>not measured</i>, never as <i>not cited</i>.</li>
+<li><b>Questions (12, in French, written as a French-speaking client would ask them):</b> 6 agency questions (recommend, buy, rent, manage, sell, list of 5), 3 information questions with "cite your sources", and 3 brand-control questions. Only non-branded questions measure discovery; branded ones only test whether a model knows ADEN.</li>
+<li><b>Models:</b> three families on the NVIDIA free tier, so differences reflect different training data: Mistral Large 4 (France), Nemotron 3.5 Super (NVIDIA, US) and GLM-5.3 Flash (Zhipu, China). Temperature 0.7, close to consumer chat apps. The model list was read from NVIDIA's live <code>/v1/models</code>, because many planned models had been retired.</li>
+<li><b>Two conditions:</b> real assistants increasingly answer from live search, so memory and search are measured side by side. The memory condition shows what the model learned in training; the search condition shows what a search-enabled assistant would say.</li>
+<li><b>Build choices:</b> generic HTTP Request nodes (OpenAI-compatible), so a model change is one line of configuration; a loop with a pause to respect rate limits; retries plus continue-on-error, so one failure never stops the run; regex as the source of truth, with the LLM extraction cross-checked (0 disagreements in 52 answers).</li>
+<li><b>Process:</b> a one-question pilot first, which caught retired models, timeouts, truncated answers and an unreachable extractor model, then two full runs. Runs #7 and #9 agree on cited/not cited for 32 of the 34 answers they share.</li>
+</ul>
+
+<h2>4. Limits</h2>
+<ul>
+<li><b>Small sample:</b> 56 of 72 cases answered (16 timeouts or empty answers on the free tier, mostly Mistral and GLM), 1 repetition per run, French only, Berlin only, 12 questions written by me.</li>
+<li><b>Not the assistants clients use:</b> these are open models via NVIDIA, not ChatGPT, Gemini or Perplexity, and Brave is not the Bing or Google index they rely on. The search condition gives exactly 5 results, so it measures ADEN's ranking plus the model's willingness to follow it.</li>
+<li><b>Memory results barely move over time:</b> they change only when a model is retrained or replaced. The search condition is the one worth tracking weekly.</li>
+<li><b>Brand answers:</b> accuracy is only checked against a short list of public facts (offices, services). Competitor names are normalised by hand for the share-of-mentions chart.</li>
+</ul>
+
+<h2>5. What would be missing to put it in production tomorrow</h2>
+<ul>
+<li>The assistants clients actually use, with native search (OpenAI, Gemini, Perplexity APIs). These are paid.</li>
+<li>History: append each run to Google Sheets or an n8n Data Table, show a trend dashboard, and enable the weekly trigger.</li>
+<li>3–5 repetitions with confidence intervals, and more questions (German and English, renting, investment guides).</li>
+<li>A model-ID check before each run, an error workflow and an alert (email or Slack) when the failure rate exceeds a threshold.</li>
+<li>A faster paid endpoint, to bring a run down from about 4 hours to minutes.</li>
+</ul>
+
+<h2>6. Share of the work done with AI</h2>
+<p>I used an AI assistant (Claude) throughout. It drafted the n8n code nodes and prompts, helped debug the test runs, and drafted this notice and the charts. I decided the scope and the measurement choices, ran and checked every execution, and reviewed the results. I can explain every node and number orally.</p>
+</body></html>

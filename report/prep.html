@@ -1,0 +1,101 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+body{font-size:9.4pt}
+.tiles{display:flex;gap:7px;margin:6px 0}
+.tile{flex:1;border:0.5px solid #cce3fd;border-radius:6px;padding:6px 8px;background:#f9fbfe}
+.tile .v{font-size:14pt;font-weight:bold;color:#0f4a96;line-height:1.1}
+.tile .l{font-size:7.8pt;color:#666}
+.say{background:#fff8ec;border-left:3px solid #ef9f27;padding:5px 8px;margin:5px 0}
+
+</style></head><body>
+<h1>Interview preparation pack</h1>
+<div class="sub">ADEN Immobilien · AI &amp; Automation Project Officer · technical interview with David Nguyen, Friday 4 December 2026, 14:30 · Amruth Ganta</div>
+
+<h2>1. Your 30-second story (say this first)</h2>
+<div class="say">"I measured whether AI assistants cite ADEN when a French-speaking client asks for an agency in Berlin. I wrote 12 realistic questions, asked them to 3 model families, with and without web search, and automated it in n8n. I ran a one-question pilot first, which caught four problems, then two full runs. The result: from memory, no model cites ADEN (0 of 19 answers). With search, ADEN is cited in 13 of 24 answers, always first. And it happens exactly when aden-immo.com ranks in the top 5 search results: 13 of 13 versus 0 of 11. So for ADEN, AI visibility today is search visibility, and the gaps are renting and how-to guides."</div>
+
+<div class="tiles">
+<div class="tile"><div class="v">0 / 19</div><div class="l">cited from memory</div></div>
+<div class="tile"><div class="v">13 / 24</div><div class="l">cited with search (54%)</div></div>
+<div class="tile"><div class="v">13 / 16</div><div class="l">agency questions, search</div></div>
+<div class="tile"><div class="v">#1</div><div class="l">rank, every time cited</div></div>
+<div class="tile"><div class="v">13/13 · 0/11</div><div class="l">site in top 5 vs not</div></div>
+<div class="tile"><div class="v">32 / 34</div><div class="l">same verdict, runs #7 vs #9</div></div>
+</div>
+
+<h2>2. The 5 items you sent, and what each one is for</h2>
+<table>
+<tr><th>#</th><th>Item</th><th>What it contains</th><th>What to say if asked</th></tr>
+<tr><td>1</td><td><b>Notice</b> (2-page PDF)</td><td>Answer + headline chart; how the workflow works and how to run it; method and choices; limits; what's missing for production; share of AI help</td><td>"It answers the brief's six points on two pages. The first box is the answer; the rest explains how I got it and how far to trust it."</td></tr>
+<tr><td>2</td><td><b>Annexes</b> (3-page PDF)</td><td>A: the 12 questions and why each one is there · B: results grid, model × question × condition · C: what Brave returned per question · D: all indicators · E: brand-control answers · F: proof of execution</td><td>"Annex B is the raw verdict for every case. Annex C explains it: ADEN is cited exactly where its site is in the search results."</td></tr>
+<tr><td>3</td><td><b>Workflow</b> (n8n JSON)</td><td>17 nodes, no keys inside; setup steps in a sticky note; the <code>SEARCH_MODE</code> switch and the model/question lists at the top of <i>Build test matrix</i></td><td>"Import it, add an NVIDIA Header Auth credential and a Brave credential, choose the mode, click Execute. About 4 hours, up to 180 calls."</td></tr>
+<tr><td>4</td><td><b>Screenshot</b> (Executions tab)</td><td>Run #9: <i>Succeeded in 4 h 6 min</i>, 2 Dec 22:16; all nodes green; the earlier pilot and run #7 visible in the list</td><td>"Proof of a complete run. The list also shows the pilot runs I did before the full runs."</td></tr>
+<tr><td>5</td><td><b>Full report</b> (4-page PDF, optional)</td><td>Same story with all the charts: memory vs search, per model, per question, competitors; workflow diagram; reliability checks; suggestions for ADEN</td><td>"For a manager who wants the picture quickly: four charts and the recommendations."</td></tr>
+</table>
+
+<h2>3. Walk through the workflow (be ready to do this node by node)</h2>
+<div class="fig"><img src="img/workflow.png"></div>
+<table>
+<tr><th>Node</th><th>What it does</th><th>Key setting / why</th></tr>
+<tr><td>Run manually · Every Monday 08:00</td><td>Two triggers</td><td>Weekly schedule ready for tracking over time (not active yet)</td></tr>
+<tr><td>Build test matrix (Code)</td><td>All configuration; outputs 72 items = 12 questions × 3 models × 2 conditions</td><td>Everything editable in one place: <code>SEARCH_MODE</code>, <code>MODELS</code>, <code>QUESTIONS</code>, <code>REPETITIONS</code>, temperature</td></tr>
+<tr><td>Loop Over Items</td><td>Processes one case at a time; "done" output fires at the end</td><td>Sequential on purpose: respects the free-tier rate limit; one failure never blocks the others</td></tr>
+<tr><td>Search needed? (IF)</td><td>Search condition → Brave; memory → straight to the prompt</td><td>One flow serves both conditions</td></tr>
+<tr><td>Brave Search</td><td>Top 5 web results for the question, country DE, language fr</td><td>n8n Cloud free credits; <i>always output data</i> + continue-on-error so an empty search never stops the loop</td></tr>
+<tr><td>Build prompt (Code)</td><td>Memory: the question alone. Search: 5 results (title, URL, snippet) + "use them and cite URLs" + the question</td><td>Simulates a search-enabled assistant (retrieval-augmented)</td></tr>
+<tr><td>Ask model (HTTP)</td><td>POST to NVIDIA's OpenAI-compatible <code>/v1/chat/completions</code></td><td>Temperature 0.7, max 4,000 tokens, 240 s timeout, 2 tries, continue-on-error</td></tr>
+<tr><td>Prepare answer (Code)</td><td>Classifies the call: ok / api_error / empty_answer / unexpected_response; strips reasoning tags</td><td>Errors become data rows, not crashes</td></tr>
+<tr><td>Answer OK? (IF)</td><td>Valid answers → extraction; failed → straight to scoring</td><td>No wasted extraction call on a failed answer</td></tr>
+<tr><td>Extract agencies &amp; sources (HTTP)</td><td>Second LLM call (Nemotron 3.5 Super, temperature 0) returns JSON: agencies in order, sources, aden_mentioned, aden_known</td><td>Gives rank and competitors; 3 tries</td></tr>
+<tr><td>Score answer (Code)</td><td>Regex verdict (source of truth) + rank, link, sources, brand facts; failed case → "not measured"</td><td>Regex = deterministic and auditable; LLM = structure. They disagreed 0 times in 52</td></tr>
+<tr><td>Pause 2 s</td><td>Wait, then back to the loop</td><td>Rate limiting</td></tr>
+<tr><td>Results CSV · Compute indicators · Indicators CSV</td><td>One row per case; rates per condition, model and category; rank; share of mentions; stability; brand control</td><td>Easy to load into Sheets or a dashboard</td></tr>
+</table>
+<p><b>Regex used:</b> <code>\bADEN(?:\s+Immo(?:bilien)?)?\b</code> or <code>aden-immo\.(com|de|fr)</code>, case-insensitive. <b>Calls per run:</b> 72 answers + up to 72 extractions + 36 Brave = up to 180 (run #9: 164, 4 h 06).</p>
+
+<h2>4. Your method choices and the one-line reason for each</h2>
+<table>
+<tr><th>Choice</th><th>Reason</th></tr>
+<tr><td>Main indicator on non-branded questions only</td><td>A client who already types "ADEN" doesn't need the AI to find ADEN; discovery is what matters</td></tr>
+<tr><td>Citation = name or domain in the answer text</td><td>Simple, objective, auditable; what the client actually reads</td></tr>
+<tr><td>3 question types (6 agency, 3 information, 3 brand)</td><td>Agency = being recommended; information = being a cited source; brand = does the model know ADEN at all</td></tr>
+<tr><td>Questions in French, informal, as a client would write</td><td>ADEN's clients are French speakers; realistic phrasing gives realistic answers</td></tr>
+<tr><td>3 model families (FR, US, CN)</td><td>Different training data; tests whether the result depends on one vendor. It didn't.</td></tr>
+<tr><td>Memory vs search</td><td>Real assistants increasingly search; memory only changes when a model is retrained</td></tr>
+<tr><td>Brave, top 5, DE + fr</td><td>Free in n8n Cloud; a client in Berlin writing in French; 5 ≈ what an assistant reads</td></tr>
+<tr><td>Temperature 0.7</td><td>Close to consumer chat apps; temperature 0 would hide real variability</td></tr>
+<tr><td>1 repetition per run, 2 full runs</td><td>Time budget on the free tier (4 h per run); stability checked across the two runs instead (94% agreement)</td></tr>
+<tr><td>Failed calls = "not measured"</td><td>Counting a timeout as "not cited" would bias the rate downwards</td></tr>
+<tr><td>Pilot on one question first</td><td>Cheap way to catch problems: it found retired models, timeouts, truncated answers and an unreachable extractor</td></tr>
+</table>
+
+<h2>5. Results to know by heart</h2>
+<div class="fig"><img src="img/c2_questions.png" style="width:66%"></div>
+<ul>
+<li><b>Per model, with search:</b> Mistral 4/8 (50%), Nemotron 5/9 (56%), GLM 4/7 (57%). From memory: 0 for all.</li>
+<li><b>Gaps:</b> D3 renting without German (top 5 = rental/relocation platforms); I1–I3 how-to (top 5 = expat guides such as connexion-francaise.com, lepetitjournal.com, vivreenallemagne.fr).</li>
+<li><b>Competitors from memory:</b> Engel &amp; Völkers 10, Von Poll 9, McMakler 5, Ziegert 4, Sotheby's 4. <b>With search:</b> ADEN 12, Appartement-Berlin.fr 9, Expat' Immo 3, Martina Schaale 3.</li>
+<li><b>Brand control:</b> from memory, models mostly say they don't know ADEN (the two that claimed to know it gave no checkable fact beyond "gestion locative", so they may be invented); with search, all give the real offices (Charlottenburg, Friedrichshain, Wilmersdorf, Paris).</li>
+<li><b>Strength of the 13/13 vs 0/11 split:</b> by chance, p ≈ 4 × 10⁻⁷ (Fisher exact test). But it is one run, Brave only, so call it a strong pattern, not proof.</li>
+<li><b>Reliability:</b> 56/72 answered (14 timeouts after 240 s, 2 empty: free-tier latency); 36/36 searches; 52/56 extractions; regex vs LLM 0 disagreements.</li>
+</ul>
+
+<h2 style="page-break-before:auto">6. Problems you hit and fixed (good material for "tell me about a difficulty")</h2>
+<table>
+<colgroup><col style="width:40%"><col style="width:25%"><col style="width:35%"></colgroup><tr><th>Problem</th><th>How you found it</th><th>Fix</th></tr>
+<tr><td>Models retired by NVIDIA ("410 Gone"): Llama 3.3, Qwen3, GPT-OSS, Gemma 4, DeepSeek V4, GLM-5.3, Kimi K2.6</td><td>Pilot run errors</td><td>Read the live list from <code>/v1/models</code> with a temporary HTTP node; chose Mistral L4, Nemotron 3.5 Super, GLM-5.3 Flash</td></tr>
+<tr><td>Reasoning models timing out</td><td>Mistral and GLM timed out at 120 s</td><td>Timeout raised to 240 s, 2 tries</td></tr>
+<tr><td>Answers cut off</td><td><code>finish_reason: length</code> at 1,200 tokens (reasoning uses the budget)</td><td>max_tokens raised to 4,000</td></tr>
+<tr><td>Extractor failing 100%</td><td>Run #7: Gemma 3 listed by NVIDIA but "Function not found"; earlier, Gemma rejected the system role</td><td>Prompt moved into the user message; extractor switched to Nemotron 3.5 Super; tested on 1 question, then full run #9</td></tr>
+</table>
+
+<h2>7. Limits and next steps (say them before he does)</h2>
+<ul>
+<li><b>Limits:</b> open models via NVIDIA, not ChatGPT, Gemini or Perplexity; Brave is not Bing or Google; small sample (1 repetition, 12 questions, French only); exactly 5 results given; brand-fact check is a keyword list.</li>
+<li><b>Production:</b> paid APIs of the real assistants with native search; store each run (Sheets or an n8n Data Table) plus a trend dashboard; weekly trigger on; 3–5 repetitions with confidence intervals; a model-ID check before each run, an error workflow and a Slack/email alert; a faster endpoint so a run takes minutes, not 4 hours.</li>
+<li><b>For ADEN:</b> a French page on renting without German; French guides (buying process, districts, investing steps); more third-party mentions like the Vivre à Berlin article; track the search condition weekly.</li>
+</ul>
+
+<h2>8. On using AI (be honest and specific)</h2>
+<p>"I used Claude throughout: it drafted the code nodes and prompts, helped me debug, and drafted the documents. I decided the scope and the method, ran the pilot and the full runs, checked the results against the raw answers, and I can explain every node." If he asks what you checked yourself: the regex, the failed-vs-not-cited rule, the question list, and the 13/13 vs 0/11 pattern in Annex C.</p>
+</body></html>
