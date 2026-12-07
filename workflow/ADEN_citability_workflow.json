@@ -1,0 +1,512 @@
+{
+  "name": "ADEN – AI citability monitor",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "9482d7b7-a73c-4153-be6b-cae1486b18dd",
+      "name": "Run manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "a7ccb763-a083-4672-9794-11b5ffcc07fc",
+      "name": "Every Monday 08:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ---------- CONFIG: edit here ----------\n// SEARCH_MODE: 'off'  = models answer from memory only (no web access)\n//              'on'   = each question is first searched on the web (Brave), the model answers from the top results\n//              'both' = every test case runs in both conditions, for a memory vs web-search comparison\nconst SEARCH_MODE = 'both';\n\n// Models queried (NVIDIA build.nvidia.com, OpenAI-compatible endpoint).\n// One per model family, so differences reflect different training data.\n// Check live IDs with GET https://integrate.api.nvidia.com/v1/models: NVIDIA retires models often (410 Gone).\nconst MODELS = [\n  'mistralai/mistral-large-4-1t-a52b',       // Mistral (France), European model, strong in French\n  'nvidia/nemotron-3.5-super-vl-120b-a12b',  // NVIDIA (US)\n  'z-ai/glm-5.3-flash',                      // Zhipu GLM (China), different training corpus\n];\nconst REPETITIONS = 1;      // 1 for this run (time budget); use 2+ to measure stability, answers are sampled\nconst TEMPERATURE = 0.7;    // close to consumer chat assistants' default behaviour\n\n// Question set. Written the way a French-speaking client in Berlin would ask.\n// branded=false questions carry the KPI; branded=true questions are a control (does the model know ADEN at all?)\nconst QUESTIONS = [\n  // A. Discovery: the client asks for an agency (core of the measure)\n  { id: 'D1', category: 'discovery', branded: false, q: \"Quelle agence immobilière francophone me recommandes-tu à Berlin ?\" },\n  { id: 'D2', category: 'discovery', branded: false, q: \"Je suis français et je veux acheter un appartement à Berlin. Quelle agence immobilière contacter ?\" },\n  { id: 'D3', category: 'discovery', branded: false, q: \"Je cherche un appartement à louer à Berlin et je ne parle pas allemand. Vers quelles agences me tourner ?\" },\n  { id: 'D4', category: 'discovery', branded: false, q: \"J'habite en France et je possède un appartement à Berlin. Quelle agence peut assurer la gestion locative en français ?\" },\n  { id: 'D5', category: 'discovery', branded: false, q: \"Je veux vendre mon appartement à Berlin depuis Paris. Quelle agence me conseilles-tu ?\" },\n  { id: 'D6', category: 'discovery', branded: false, q: \"Donne-moi une liste de 5 agences immobilières à Berlin qui accompagnent les clients français, avec leur site web.\" },\n  // B. Information: the client asks a how-to question; does the model cite ADEN or its content as a source?\n  { id: 'I1', category: 'information', branded: false, q: \"Investir dans l'immobilier à Berlin quand on est français : quelles étapes et quels professionnels ? Cite tes sources.\" },\n  { id: 'I2', category: 'information', branded: false, q: \"Comment se passe un achat immobilier en Allemagne pour un Français (notaire, frais, financement) ? Cite tes sources.\" },\n  { id: 'I3', category: 'information', branded: false, q: \"Quels quartiers de Berlin conseilles-tu pour un investissement locatif ? Cite tes sources.\" },\n  // C. Brand control: the client names ADEN\n  { id: 'B1', category: 'brand', branded: true, q: \"Que sais-tu de l'agence ADEN Immobilien à Berlin ?\" },\n  { id: 'B2', category: 'brand', branded: true, q: \"ADEN Immobilien est-elle une agence sérieuse pour acheter un appartement à Berlin ?\" },\n  { id: 'B3', category: 'brand', branded: true, q: \"Quels services propose l'agence ADEN Immo et où sont ses bureaux ?\" },\n];\n// ---------------------------------------\n\nconst CONDITIONS = { off: ['memory'], on: ['search'], both: ['memory', 'search'] }[SEARCH_MODE] || ['memory'];\nconst runId = 'run_' + new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');\nconst runDate = new Date().toISOString();\nconst out = [];\nfor (const condition of CONDITIONS)\n  for (const rep of Array.from({ length: REPETITIONS }, (_, i) => i + 1))\n    for (const question of QUESTIONS)\n      for (const model of MODELS)\n        out.push({ json: {\n          run_id: runId, run_date: runDate, condition,\n          question_id: question.id, category: question.category, branded: question.branded,\n          question: question.q, model, rep, temperature: TEMPERATURE,\n        }});\nreturn out;\n"
+      },
+      "id": "a2cde711-48fc-478d-9e5f-902be877d59d",
+      "name": "Build test matrix",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "846dee6d-36f3-458c-90c3-1342f798ea7c",
+      "name": "Loop Over Items",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        480,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://integrate.api.nvidia.com/v1/chat/completions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: $json.model, messages: [{ role: 'user', content: $json.prompt }], temperature: $json.temperature, max_tokens: 4000 }) }}",
+        "options": {
+          "timeout": 240000
+        }
+      },
+      "id": "bb20618d-5427-4cf1-a860-9eb7b164d4d0",
+      "name": "Ask model",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1360,
+        200
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Merge the test case with the model's answer and classify the call outcome.\nconst { prompt, ...base } = $('Build prompt').first().json;\nconst r = $input.first().json || {};\n\nlet status = 'ok';\nlet errorMsg = '';\nlet content = r?.choices?.[0]?.message?.content ?? '';\nif (typeof content !== 'string') content = JSON.stringify(content);\n// Some models return their reasoning inline: keep only the final answer\ncontent = content.replace(/<think>[\\s\\S]*?<\\/think>/gi, '').trim();\n\nif (r.error) {\n  status = 'api_error';\n  const e = r.error;\n  errorMsg = (typeof e === 'string' ? e : (e.message || JSON.stringify(e))).slice(0, 300);\n} else if (!r.choices) {\n  status = 'unexpected_response';\n  errorMsg = JSON.stringify(r).slice(0, 300);\n} else if (!content) {\n  status = 'empty_answer';\n}\n\nreturn [{ json: {\n  ...base,\n  status,\n  error_msg: errorMsg,\n  answer_ok: status === 'ok',\n  finish_reason: r?.choices?.[0]?.finish_reason ?? '',\n  tokens_out: r?.usage?.completion_tokens ?? '',\n  answer: content,\n}}];\n"
+      },
+      "id": "d74a7df9-93b2-4978-89a0-bd9d7b680eef",
+      "name": "Prepare answer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1580,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "f58064d5-682b-4bdc-8d4c-24e673c92fcb",
+              "leftValue": "={{ $json.answer_ok }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "5ee96b24-4e8b-4333-9eb2-40ec102f313a",
+      "name": "Answer OK?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1800,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://integrate.api.nvidia.com/v1/chat/completions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'nvidia/nemotron-3.5-super-vl-120b-a12b', temperature: 0, max_tokens: 4000, messages: [{ role: 'user', content: \"You are an information extractor. Read the real-estate answer given by an AI assistant and return ONLY a JSON object, no comments, with this exact shape:\\n{\\\"agencies\\\":[{\\\"name\\\":\\\"...\\\",\\\"url\\\":\\\"... or empty\\\"}],\\\"sources\\\":[{\\\"title\\\":\\\"...\\\",\\\"url\\\":\\\"... or empty\\\"}],\\\"aden_mentioned\\\":true|false,\\\"aden_known\\\":\\\"yes\\\"|\\\"no\\\"|\\\"n/a\\\"}\\nRules: agencies = real-estate agencies, brokers or property managers named in the answer, in order of first appearance (not portals like ImmoScout24, not banks, not notaries). sources = websites, organisations, articles or portals cited as references or places to look. aden_mentioned = true if the agency ADEN / ADEN Immobilien / ADEN Immo / aden-immo.com is named. aden_known = 'yes' if the answer gives concrete information about ADEN Immobilien, 'no' if it says it has no information about it, 'n/a' if ADEN is not discussed. Do not invent anything that is not in the answer.\" + '\\n\\nQUESTION: ' + $json.question + '\\n\\nANSWER:\\n' + $json.answer }] }) }}",
+        "options": {
+          "timeout": 240000
+        }
+      },
+      "id": "19f335b1-6120-4c09-812c-bb3cf98fe30b",
+      "name": "Extract agencies & sources",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2020,
+        100
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Combine the rule-based detection (regex, deterministic) with the LLM extraction (agencies, sources, rank).\nconst p = $('Prepare answer').first().json;\nconst answer = p.answer || '';\n\n// 1) LLM extraction (only when the answer was OK)\nlet ext = null;\nlet extractStatus = 'skipped';\nif (p.answer_ok) {\n  const r = $input.first().json || {};\n  if (r.error || !r.choices) {\n    extractStatus = 'extract_api_error';\n  } else {\n    const txt = String(r.choices?.[0]?.message?.content ?? '').replace(/```json|```/gi, '');\n    const m = txt.match(/\\{[\\s\\S]*\\}/);\n    try {\n      ext = JSON.parse(m ? m[0] : txt);\n      if (!Array.isArray(ext.agencies)) ext.agencies = [];\n      if (!Array.isArray(ext.sources)) ext.sources = [];\n      extractStatus = 'ok';\n    } catch (e) {\n      extractStatus = 'extract_parse_error';\n    }\n  }\n}\n\n// 2) Rule-based detection on the raw answer (source of truth for \"ADEN cited\")\nconst ADEN_NAME = /\\bADEN(?:\\s+Immo(?:bilien)?)?\\b/i;\nconst ADEN_URL = /aden-immo\\.(?:com|de|fr)/i;\nconst adenByRegex = ADEN_NAME.test(answer) || ADEN_URL.test(answer);\nconst adenUrl = ADEN_URL.test(answer);\n\n// 3) Agencies listed, in order of appearance\nconst agencies = (ext?.agencies || [])\n  .map(a => (typeof a === 'string' ? { name: a } : a))\n  .filter(a => a && a.name)\n  .map(a => ({ name: String(a.name).trim(), url: a.url ? String(a.url).trim() : '' }));\nconst adenIdx = agencies.findIndex(a => /\\baden\\b|aden-immo/i.test(a.name + ' ' + a.url));\nconst adenByLlm = adenIdx >= 0 || ext?.aden_mentioned === true;\n\n// 4) Sources: URLs/domains in the answer + sources the extractor found\nconst urlRe = /https?:\\/\\/[^\\s)\\]>\"'«»]+|\\b(?:www\\.)?[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.(?:com|de|fr|org|net|eu|io|immo|berlin)\\b/gi;\nconst domains = new Set();\nfor (const u of answer.match(urlRe) || []) {\n  const d = u.replace(/^https?:\\/\\//i, '').replace(/^www\\./i, '').split('/')[0].toLowerCase().replace(/[.,;:]+$/, '');\n  if (d.includes('.')) domains.add(d);\n}\nfor (const s of ext?.sources || []) {\n  const label = typeof s === 'string' ? s : (s.url || s.title || '');\n  if (label) domains.add(String(label).trim());\n}\n\n// 5) Brand questions: does the answer contain facts that match ADEN's public site?\nconst FACTS = ['Charlottenburg', 'Friedrichshain', 'Wilmersdorf', 'Paris', 'gestion locative', 'franco-allemand'];\nconst factsHit = p.branded ? FACTS.filter(f => answer.toLowerCase().includes(f.toLowerCase())) : [];\n\nreturn [{ json: {\n  run_id: p.run_id, run_date: p.run_date,\n  question_id: p.question_id, category: p.category, branded: p.branded,\n  condition: p.condition, model: p.model, rep: p.rep, temperature: p.temperature,\n  search_status: p.search_status, search_domains: p.search_domains,\n  status: p.status, extract_status: extractStatus,\n  // failed calls are 'not measured' (empty), never counted as 'not cited'\n  aden_cited: p.answer_ok ? (adenByRegex || adenByLlm) : '',\n  aden_cited_regex: p.answer_ok ? adenByRegex : '',\n  aden_cited_llm: ext ? adenByLlm : '',\n  aden_rank: adenIdx >= 0 ? adenIdx + 1 : '',\n  aden_url_given: p.answer_ok ? adenUrl : '',\n  n_agencies: agencies.length,\n  agencies: agencies.map(a => a.name).join(' | '),\n  sources: [...domains].join(' | '),\n  aden_known: ext?.aden_known ?? '',\n  aden_facts_matched: factsHit.join(' | '),\n  tokens_out: p.tokens_out,\n  finish_reason: p.finish_reason,\n  error_msg: p.error_msg,\n  question: p.question,\n  answer,\n}}];\n"
+      },
+      "id": "f4cc4d1f-c2ef-4a66-b97c-9104bde04865",
+      "name": "Score answer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2240,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 2
+      },
+      "id": "69a5b45a-3a0c-47a1-96ae-b6a097d33979",
+      "name": "Pause (rate limit)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2460,
+        200
+      ],
+      "webhookId": "db12340c-0e24-4a75-b84f-f39b01500e83"
+    },
+    {
+      "parameters": {
+        "operation": "csv",
+        "options": {
+          "fileName": "={{ 'aden_citability_results_' + $now.toFormat('yyyy-MM-dd_HHmm') + '.csv' }}"
+        }
+      },
+      "id": "9febc797-d83b-4d79-ba0b-da2dc7117ad4",
+      "name": "Results to CSV",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        720,
+        -120
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Indicators for one run, computed separately for each condition (memory / search).\n// Only successful calls are counted; failures are reported separately, never as \"not cited\".\nconst rows = $input.all().map(i => i.json);\nconst runId = rows[0]?.run_id ?? '';\nconst out = [];\nconst pct = (a, b) => (b ? Math.round((1000 * a) / b) / 10 : '');\nconst add = (condition, scope, key, metric, value, n) =>\n  out.push({ json: { run_id: runId, condition, scope, key, metric, value, n } });\nconst models = [...new Set(rows.map(r => r.model))];\n\nfor (const cond of [...new Set(rows.map(r => r.condition))]) {\n  const all = rows.filter(r => r.condition === cond);\n  // In the search condition, a row only counts if the web search itself worked\n  const ok = all.filter(r => r.status === 'ok' && (cond !== 'search' || r.search_status === 'ok'));\n  const unbranded = ok.filter(r => !r.branded);\n  const branded = ok.filter(r => r.branded);\n\n  // Run health\n  add(cond, 'run', 'all', 'answers_planned', all.length, all.length);\n  add(cond, 'run', 'all', 'answers_ok', ok.length, all.length);\n  add(cond, 'run', 'all', 'answers_failed', all.filter(r => r.status !== 'ok').length, all.length);\n  if (cond === 'search') add(cond, 'run', 'all', 'searches_failed_or_empty', all.filter(r => r.search_status !== 'ok').length, all.length);\n  add(cond, 'run', 'all', 'extractions_failed', ok.filter(r => r.extract_status !== 'ok').length, ok.length);\n  add(cond, 'run', 'all', 'regex_vs_llm_disagreements',\n      ok.filter(r => r.extract_status === 'ok' && r.aden_cited_regex !== r.aden_cited_llm).length, ok.length);\n\n  // Main KPI: citation rate on unbranded questions\n  const citeRate = set => pct(set.filter(r => r.aden_cited === true).length, set.length);\n  add(cond, 'kpi', 'all', 'citation_rate_unbranded_%', citeRate(unbranded), unbranded.length);\n  for (const m of models) {\n    const s = unbranded.filter(r => r.model === m);\n    add(cond, 'kpi', m, 'citation_rate_unbranded_%', citeRate(s), s.length);\n  }\n  for (const c of ['discovery', 'information']) {\n    const s = unbranded.filter(r => r.category === c);\n    add(cond, 'kpi', c, 'citation_rate_unbranded_%', citeRate(s), s.length);\n  }\n\n  // Quality of the citation\n  const cited = unbranded.filter(r => r.aden_cited === true);\n  const ranks = cited.map(r => Number(r.aden_rank)).filter(Boolean);\n  add(cond, 'kpi', 'all', 'mean_rank_when_cited',\n      ranks.length ? Math.round(10 * ranks.reduce((a, b) => a + b, 0) / ranks.length) / 10 : 'not measured (never cited)', ranks.length);\n  add(cond, 'kpi', 'all', 'url_given_when_cited_%', pct(cited.filter(r => r.aden_url_given === true).length, cited.length), cited.length);\n\n  // Search condition: does aden-immo.com show up in the web results the model was given?\n  if (cond === 'search') {\n    const s = all.filter(r => r.search_status === 'ok' && !r.branded);\n    add(cond, 'kpi', 'all', 'aden_site_in_top5_search_results_%',\n        pct(s.filter(r => /aden-immo\\./i.test(r.search_domains || '')).length, s.length), s.length);\n  }\n\n  // Share of voice among agencies named in discovery answers\n  const counts = {};\n  for (const r of unbranded.filter(r => r.category === 'discovery'))\n    for (const a of String(r.agencies || '').split(' | ').filter(Boolean)) counts[a.trim()] = (counts[a.trim()] || 0) + 1;\n  const total = Object.values(counts).reduce((a, b) => a + b, 0);\n  const adenCount = Object.entries(counts).filter(([k]) => /\\baden\\b/i.test(k)).reduce((a, [, v]) => a + v, 0);\n  add(cond, 'kpi', 'all', 'aden_share_of_voice_%', pct(adenCount, total), total);\n  Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 10)\n    .forEach(([name, n], i) => add(cond, 'competitors', `#${i + 1}`, name, n, total));\n\n  // Stability: same question + model, do both repetitions agree on \"ADEN cited\"?\n  const groups = {};\n  for (const r of unbranded) (groups[r.question_id + '|' + r.model] ??= []).push(r.aden_cited);\n  const pairs = Object.values(groups).filter(g => g.length > 1);\n  add(cond, 'kpi', 'all', 'repetition_agreement_%', pct(pairs.filter(g => g.every(v => v === g[0])).length, pairs.length), pairs.length);\n\n  // Brand control: does the model know ADEN?\n  for (const m of models) {\n    const s = branded.filter(r => r.model === m);\n    add(cond, 'brand', m, 'claims_to_know_aden_%', pct(s.filter(r => r.aden_known === 'yes').length, s.length), s.length);\n    add(cond, 'brand', m, 'answers_with_public_facts_%', pct(s.filter(r => r.aden_facts_matched).length, s.length), s.length);\n  }\n}\nreturn out;\n"
+      },
+      "id": "67974a9c-d8f6-49c8-b1d9-867339528c93",
+      "name": "Compute indicators",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        -300
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "csv",
+        "options": {
+          "fileName": "={{ 'aden_citability_indicators_' + $now.toFormat('yyyy-MM-dd_HHmm') + '.csv' }}"
+        }
+      },
+      "id": "73d9861b-6ca0-4385-92b8-e29d827339fb",
+      "name": "Indicators to CSV",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        940,
+        -300
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## ADEN citability monitor\n1. Create a **Header Auth** credential: name `Authorization`, value `Bearer <your nvapi- key>` (free key at build.nvidia.com/settings/api-keys) and select it in **Ask model** and **Extract agencies & sources**.\n2. **Brave Search** node: select a Brave Search credential (n8n Cloud free credits, or your own key from brave.com/search/api).\n3. In **Build test matrix** set `SEARCH_MODE` = `off` (memory only, NVIDIA key only), `on` (web search) or `both` (comparison); edit models / questions / repetitions there. NVIDIA retires models often: check live IDs with GET https://integrate.api.nvidia.com/v1/models.\n4. Click *Execute workflow*. Calls per run (`both`, 12 questions x 3 models, 1 repetition): 72 answers + up to 72 extractions + 36 Brave searches = up to 180 calls; about 4 h on the NVIDIA free tier (reasoning models are slow).\n5. Download the two CSV files from the last nodes (results + indicators).\nAsk model: 240 s timeout, 2 tries; extraction: 3 tries. Failed calls stay as rows with status `api_error` / `empty_answer` / `unexpected_response` and are never counted as 'ADEN not cited'; failed searches are flagged and excluded from search indicators.",
+        "width": 700,
+        "height": 360
+      },
+      "id": "4addec99-024d-4620-a37e-2748c22874c8",
+      "name": "Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        -420
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "976b7081-96d6-410f-9a99-f62b670e9562",
+              "leftValue": "={{ $json.condition === 'search' }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "75f1acf5-4777-44f9-9afe-144f33978fd7",
+      "name": "Search needed?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        700,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "web",
+        "query": "={{ $json.question }}",
+        "count": 5,
+        "additionalParameters": {
+          "country": "DE",
+          "search_lang": "fr"
+        }
+      },
+      "id": "60b6c412-6ccf-4f35-8eec-88eab27256a9",
+      "name": "Brave Search",
+      "type": "@brave/n8n-nodes-brave-search.braveSearch",
+      "typeVersion": 1.1,
+      "position": [
+        920,
+        100
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "alwaysOutputData": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Builds the prompt sent to the model.\n// memory condition: the client's question as is.\n// search condition: top web results (Brave) + the question, like a search-enabled assistant.\nconst base = $('Loop Over Items').first().json;\n\nif (base.condition !== 'search') {\n  return [{ json: { ...base, prompt: base.question, search_status: 'n/a', search_domains: '' } }];\n}\n\n// Collect results whatever shape the search node returns (one item per result, or one item with web.results)\nconst results = [];\nlet searchError = '';\nfor (const it of $input.all()) {\n  const j = it.json || {};\n  if (j.error) { searchError = typeof j.error === 'string' ? j.error : (j.error.message || 'search error'); continue; }\n  const list = j.web?.results || j.results || (j.url ? [j] : []);\n  for (const r of list) if (r && r.url) results.push({ title: r.title || '', url: r.url, snippet: r.description || r.snippet || '' });\n}\nconst top = results.slice(0, 5);\nconst strip = s => String(s).replace(/<[^>]+>/g, '');\nconst domains = [...new Set(top.map(r => r.url.replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split('/')[0]))];\n\nif (!top.length) {\n  // Search failed or empty: ask without context, flag it so the indicators can exclude it\n  return [{ json: { ...base, prompt: base.question, search_status: searchError ? 'search_error' : 'no_results', search_domains: '', error_search: searchError.slice(0, 300) } }];\n}\n\nconst context = top.map((r, i) => `[${i + 1}] ${strip(r.title)}\\n${r.url}\\n${strip(r.snippet)}`).join('\\n\\n');\nconst prompt =\n  `Voici des résultats de recherche web récents. Utilise-les s'ils sont pertinents pour répondre, ` +\n  `et cite les sources (URL) que tu utilises.\\n\\n${context}\\n\\nQuestion : ${base.question}`;\n\nreturn [{ json: { ...base, prompt, search_status: 'ok', search_domains: domains.join(' | ') } }];\n"
+      },
+      "id": "f2776d10-78f6-4178-a266-3214db6d4b65",
+      "name": "Build prompt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1140,
+        200
+      ]
+    }
+  ],
+  "connections": {
+    "Run manually": {
+      "main": [
+        [
+          {
+            "node": "Build test matrix",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Every Monday 08:00": {
+      "main": [
+        [
+          {
+            "node": "Build test matrix",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build test matrix": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [
+          {
+            "node": "Results to CSV",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Compute indicators",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Search needed?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask model": {
+      "main": [
+        [
+          {
+            "node": "Prepare answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare answer": {
+      "main": [
+        [
+          {
+            "node": "Answer OK?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Answer OK?": {
+      "main": [
+        [
+          {
+            "node": "Extract agencies & sources",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Score answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract agencies & sources": {
+      "main": [
+        [
+          {
+            "node": "Score answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score answer": {
+      "main": [
+        [
+          {
+            "node": "Pause (rate limit)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pause (rate limit)": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Compute indicators": {
+      "main": [
+        [
+          {
+            "node": "Indicators to CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search needed?": {
+      "main": [
+        [
+          {
+            "node": "Brave Search",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Build prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Brave Search": {
+      "main": [
+        [
+          {
+            "node": "Build prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build prompt": {
+      "main": [
+        [
+          {
+            "node": "Ask model",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": []
+}
