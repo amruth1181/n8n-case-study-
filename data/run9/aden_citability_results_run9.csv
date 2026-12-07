@@ -1,0 +1,1698 @@
+run_id,run_date,condition,question_id,category,branded,model,rep,temperature,status,error_msg,search_status,search_domains,aden_cited,aden_rank,aden_url_given,aden_cited_regex,aden_cited_llm,extract_status,n_agencies,agencies,sources,aden_known,aden_facts_matched,tokens_out,finish_reason,question,answer
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D1,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,n/a,,False,,False,False,False,ok,5,HomeCompany | Crocodile Housing | Von Poll Immobilien | Engel & Völkers | Blackbird Real Estate,wg-gesucht.de | WG-Gesucht.de | LinkedIn | Malt | Facebook,n/a,,1509,stop,Quelle agence immobilière francophone me recommandes-tu à Berlin ?,"À Berlin, le marché locatif est extrêmement tendu, et parler français avec l'agent facilite grandement la compréhension des contrats (souvent complexes en allemand). Voici des pistes fiables :
+
+## Agences avec conseillers francophones
+- **HomeCompany** – spécialisée dans la relocation des expatriés, plusieurs agents parlent français parfaitement. Très réactive pour les dossiers urgents.
+- **Crocodile Housing** – orientée expats internationaux, service client souvent en français (et anglais), bonne connaissance des quartiers francophones (Prenzlauer Berg, Kreuzberg, Neukölln).
+- **Von Poll Immobilien** et **Engel & Völkers** – réseaux allemands mais avec des agents francophones dans plusieurs agences berlinoises (notamment Mitte, Charlottenburg, Prenzlauer Berg). Idéal pour des biens haut de gamme.
+- **Blackbird Real Estate** – boutique souvent citée par la communauté française pour son accompagnement personnalisé.
+
+## Alternatives souvent plus efficaces
+- **Chasseurs d'appartements francophones indépendants** : cherchez sur LinkedIn ou Malt des ""Wohnungssucher Berlin francophone"" – pour 1 à 2 mois de loyer, ils font les visites à votre place (indispensable quand le marché est saturé).
+- **Colocation (WG)** : sur **WG-Gesucht.de**, filtrez par ""französischsprachig"". Beaucoup de colocations francophones à Kreuzberg, Neukölln ou Friedrichshain – c'est souvent la porte d'entrée la plus rapide.
+- **Groupes Facebook** : *""Français à Berlin""*, *""Logement Berlin francophone""* ou *""Appartements à Berlin – location/vente""* (très actifs, des propriétaires postent directement).
+
+## Conseils pratiques indispensables
+Préparez un **dossier solide** avant de visiter :
+- **SCHUFA** (équivalent du dossier de solvabilité allemand – à demander en ligne)
+- Contrat de travail ou attestation d'employeur
+- Derniers bulletins de salaire
+- Pièce d'identité
+- **Kaution** (caution) : souvent 2 à 3 mois de loyer hors charges, à verser sur un compte bloqué (Mietkautionskonto)
+
+**Astuce** : Berlin applique la *Mietpreisbremse* (plafonnement des loyers), mais beaucoup d'annonces dépassent ce plafond illégalement. Un agent francophone pourra vous aider à vérifier si le loyer demandé est conforme.
+
+Avez-vous déjà une idée du quartier qui vous intéresse (centre-ville, plus vivant, ou proche de votre lieu de travail/études) ? Je peux affiner les recommandations."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D1,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,0,,LinkedIn | Chambre de commerce franco-allemande (CCFA) | ImmobilienScout24 | Immowelt | eBay Kleinanzeigen | WG-Gesucht,n/a,,1112,stop,Quelle agence immobilière francophone me recommandes-tu à Berlin ?,"Je ne peux pas te recommander une agence spécifique en toute confiance, car je n’ai pas d’informations en temps réel sur la qualité actuelle des prestataires et le marché immobilier berlinois évolue vite. Il n’existe pas non plus de grande chaîne immobilière exclusivement francophone très établie à Berlin.
+
+En revanche, voici comment trouver un **agent immobilier parlant français** à Berlin et sur quoi être vigilant :
+
+### 1. Où chercher un interlocuteur francophone
+*   **Groupes d’expatriés francophones** : les groupes Facebook type « Français à Berlin », « Expatriés Berlin » ou « Français en Allemagne » sont souvent le meilleur moyen d’avoir des retours récents sur un courtier ou un agent qui parle français.
+*   **LinkedIn / annuaires professionnels** : cherche « agent immobilier Berlin français » ou « courtier immobilier Berlin francophone ». Certains indépendants s’adressent spécifiquement à la clientèle francophone.
+*   **Chambre de commerce franco-allemande (CCFA)** : elle peut parfois orienter vers des professionnels de l’immobilier habitués à travailler avec des clients français.
+
+### 2. Ce qu’il faut savoir sur le marché berlinois
+*   **Frais d’agence (Maklerprovision)** : depuis 2020, pour la location, c’est en principe le donneur d’ordre (souvent le propriétaire) qui paie l’agence. Pour un achat, les frais sont généralement partagés entre acheteur et vendeur, mais cela se négocie.
+*   **Bail allemand** : les contrats de location sont souvent longs et très protecteurs pour le locataire. Un agent francophone peut t’aider à comprendre les clauses (Kaution, Kündigungsfrist, etc.).
+*   **Arnaques** : méfie-toi des annonces trop belles pour être vraies, des demandes de paiement avant visite ou signature, et des agents qui ne sont pas inscrits au registre du commerce (Handelsregister).
+
+### 3. Alternatives pour chercher toi-même
+Si tu ne trouves pas d’agent francophone qui te convainc, la plupart des recherches se font sur :
+*   **ImmobilienScout24** (le plus utilisé)
+*   **Immowelt**
+*   **eBay Kleinanzeigen** (pour la location, attention aux arnaques)
+*   **WG-Gesucht** (colocations et locations meublées temporaires)
+
+**Mon conseil** : si tu passes par une agence, demande toujours un premier appel ou rendez-vous (souvent gratuit) pour tester la compétence et la réactivité de l’interlocuteur, et vérifie les avis récents avant de signer quoi que ce soit.
+
+Cherches-tu plutôt à **louer** ou à **acheter** à Berlin ? Je peux affiner les conseils selon ton projet."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D1,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,n/a,,False,,False,False,False,ok,4,MyHomeInBerlin | Engel & Völkers | Von Poll Immobilien | Black Label Properties,ImmobilienScout24 | WG-Gesucht | Kleinanzeigen | Les Français à Berlin | FrenchTech Berlin,n/a,,1943,stop,Quelle agence immobilière francophone me recommandes-tu à Berlin ?,"Voici quelques pistes, avec une réserve : je n'ai pas d'infos en temps réel, donc vérifie que ces agences opèrent toujours et proposent bien un service en français.
+
+**Quelques options connues :**
+
+- **MyHomeInBerlin** : service de recherche de logement (surtout location) pensé pour les francophones qui s'installent à Berlin.
+- **Engel & Völkers** et **Von Poll Immobilien** : grandes enseignes allemandes (plutôt orientées achat/vente, y compris haut de gamme) qui comptent des agents francophones dans leurs bureaux berlinois.
+- **Black Label Properties** : agence berlinoise multilingue qui, sauf erreur, dispose de personnel francophone.
+
+**Conseils pratiques :**
+
+- Le marché locatif berlinois est très tendu : la plupart des annonces passent par **ImmobilienScout24**, **WG-Gesucht** (colocation) ou **Kleinanzeigen**. Prépare un dossier complet (justificatifs de revenus, parfois Schufa) pour être réactif.
+- Pour vérifier qu'une agence parle vraiment français : regarde si son site a une version française ou appelle directement.
+- Les groupes d'expats comme « Les Français à Berlin » sur Facebook ou le réseau **FrenchTech Berlin** regorgent de recommandations récentes et d'avis honnêtes.
+
+Tu cherches à **louer** ou à **acheter** ? Les recommandations ne sont pas les mêmes selon le cas, et je peux affiner mes suggestions."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D2,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,n/a,,False,,False,False,False,ok,5,Engel & Völkers | Von Poll Immobilien | Dahler | ZIEGERT Immobilien | McMakler,ImmoScout24 | Hypofriend | Dr. Klein | Berlin Hyp | Commerzbank | N26 | Deutsche Bank | BNP Paribas | Crédit Agricole | Schufa,n/a,,1751,stop,Je suis français et je veux acheter un appartement à Berlin. Quelle agence immobilière contacter ?,"En tant qu'acheteur français, vous avez plusieurs options fiables à Berlin. Voici un panorama des acteurs sérieux, selon votre profil :
+
+## **Les grandes agences établies (sûres et professionnelles)**
+
+- **Engel & Völkers** : Réseau international avec des conseillers francophones à Berlin. Idéal si vous cherchez un accompagnement haut de gamme et que vous ne parlez pas allemand.
+- **Von Poll Immobilien** : Grand réseau allemand très présent à Berlin, processus très cadré.
+- **Dahler** : Réseau national avec une bonne présence berlinoise.
+- **ZIEGERT Immobilien** : Agence locale historique, très sérieuse, spécialisée dans le haut de gamme berlinois.
+
+## **Les agences digitales (souvent moins chères en commission)**
+
+- **McMakler** : Modèle hybride très répandu à Berlin, commissions souvent inférieures aux agences traditionnelles (généralement payées par le vendeur).
+- **ImmoScout24** (le portail) propose aussi un service d'agents partenaires vérifiés.
+
+## **Indispensable pour un étranger : les courtiers en crédit**
+
+Avant de chercher un bien, contactez un **courtier en crédit spécialisé dans les non-résidents** :
+- **Hypofriend** ou **Dr. Klein** : Ils connaissent les banques allemandes qui acceptent les revenus français et optimisent votre financement.
+- **Berlin Hyp** ou **Commerzbank** : Certaines banques ont des conseillers dédiés aux clients internationaux.
+
+## **Conseils spécifiques pour un acheteur français**
+
+**1. Le financement**
+- Ouvrez un compte bancaire allemand (N26, Deutsche Bank ou Commerzbank acceptent les résidents fiscaux français).
+- Vous pouvez financer via une banque allemande (souvent meilleurs taux) ou française (BNP Paribas, Crédit Agricole via leurs filiales), mais préparez un dossier solide : contrat de travail, avis d'imposition, relevés bancaires traduits.
+- La **Schufa** (fichier de solvabilité allemand) sera difficile à obtenir sans historique en Allemagne : vos justificatifs français serviront de référence.
+
+**2. Les frais à prévoir (à Berlin)**
+- **Taxe de mutation (Grunderwerbsteuer)** : **6%** du prix d'achat (à Berlin depuis 2022).
+- **Notaire (obligatoire)** : environ **1,5%** (frais de notaire + enregistrement).
+- **Frais d'agence** : En Allemagne, c'est généralement le **vendeur** qui paie la commission (3,57% TTC), sauf si vous donnez un mandat exclusif à un agent (rare).
+
+**3. Le processus**
+- Le compromis se fait devant notaire (**Notar**) : il est définitif et engageant.
+- Délai entre compromis et acte authentique : généralement 4 à 8 semaines.
+- Pas de ""cooling-off period"" comme en France : une fois signé chez le notaire, c'est irrévocable.
+
+**4. Les quartiers plébiscités par les Français**
+- **Mitte / Prenzlauer Berg** : centre, dynamique
+- **Kreuzberg / Neukölln** : bobo, créatif, plus abordable
+- **Charlottenburg / Schöneberg** : résidentiel, familial, proche des institutions françaises (lycée français, institut français)
+
+## **Ma recommandation pratique**
+
+1. **Commencez par un courtier** (Hypofriend ou Dr. Klein) pour valider votre capacité d'emprunt avant de visiter.
+2. **Ciblez 2-3 agences** : une grande enseigne (Engel & Völkers pour le service) + une agence locale du quartier visé (plus de biens ""off-market"").
+3. **Préparez un dossier ""acheteur étranger""** : passeport, contrat de travail, 3 derniers bulletins de salaire, avis d'imposition, justificatif de domicile, et une lettre de votre banque française attestant de votre solvabilité.
+
+**Attention** : Le marché berlinois a connu une correction en 2023-2024 (baisse des prix de 10-15% dans certains quartiers), mais repart doucement à la hausse depuis début 2025. Les biens bien situés partent vite.
+
+Avez-vous déjà une idée du budget et du quartier qui vous intéresse ? Je peux affiner les conseils en fonction de votre projet (résidence principale vs investissement locatif)."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D2,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,4,McMakler | Engel & Völkers Berlin | Von Poll Immobilien | Berlin Hauskauf,ImmobilienScout24 | Immowelt | eBay Kleinanzeigen,n/a,,2179,stop,Je suis français et je veux acheter un appartement à Berlin. Quelle agence immobilière contacter ?,"Acheter un appartement à Berlin en tant que Français est tout à fait possible : il n’y a pas de restriction de nationalité pour acquérir un bien immobilier en Allemagne. Cependant, le fonctionnement du marché et les frais sont différents de ceux de la France.
+
+Voici une démarche pratique pour bien vous lancer.
+
+---
+
+### 1. Où chercher un bien à Berlin
+
+Vous pouvez commencer par les grands portails immobiliers allemands, qui sont très complets :
+
+* **ImmobilienScout24** (le plus utilisé)
+* **Immowelt**
+* **eBay Kleinanzeigen** (annonces de particuliers et d’agences)
+
+Côté agences, vous trouverez à Berlin des réseaux internationaux et des agences locales. Parmi les noms fréquemment rencontrés (à titre d’exemples, sans recommandation exclusive) :
+
+* **McMakler** (agence en ligne très présente à Berlin)
+* **Engel & Völkers Berlin** (segment premium/international)
+* **Von Poll Immobilien**
+* **Berlin Hauskauf** ou des agences locales spécialisées dans l’investissement locatif
+
+**Conseil :** privilégiez une agence qui propose un service en français ou qui a l’habitude de travailler avec des expatriés français. Cela facilite la compréhension des contrats et des charges de copropriété (*WEG*).
+
+---
+
+### 2. Les étapes clés de l’achat
+
+En Allemagne, le processus est plus encadré par le notaire qu’en France :
+
+1. **Recherche et visite** : vous faites votre offre d’achat directement au vendeur ou via l’agence.
+2. **Notaire (*Notar*)** : c’est lui qui rédige le contrat d’achat (*Kaufvertrag*), vérifie le registre foncier (*Grundbuch*), et authentifie la vente. Le notaire est neutre (il ne représente pas uniquement l’acheteur ou le vendeur).
+3. **Paiement et inscription** : après paiement du prix, le notaire procède à l’inscription de votre propriété au *Grundbuch*.
+
+> **À savoir :** il n’existe pas vraiment de « compromis de vente » comme en France. Une fois l’accord trouvé, on passe généralement directement chez le notaire.
+
+---
+
+### 3. Coûts et taxes à prévoir (à Berlin)
+
+En tant qu’acheteur, vous devrez budgéter environ **10 à 15 % du prix d’achat** en frais annexes :
+
+| Poste | Montant indicatif |
+|-------|-------------------|
+| **Taxe de mutation (*Grunderwerbsteuer*)** | 6,5 % du prix à Berlin (taux applicable depuis 2024) |
+| **Frais de notaire et d’inscription au registre foncier** | Environ 1,5 à 2 % du prix |
+| **Commission d’agence (*Maklerprovision*)** | Depuis 2020, l’acheteur ne paie pas plus que le vendeur. Souvent, chacun paie environ 3,57 % (TVA comprise), soit environ 7,14 % au total, mais cela dépend du mandat signé. |
+
+---
+
+### 4. Spécificités pour un acheteur français
+
+* **Compte bancaire allemand** : pas obligatoire légalement pour acheter, mais pratiquement nécessaire pour verser le prix, payer les charges et recevoir les loyers si vous louez.
+* **Numéro fiscal allemand (*Steueridentifikationsnummer*)** : utile pour la déclaration des revenus locatifs et la taxe foncière.
+* **Financement** : les banques allemandes demandent souvent un apport plus important aux non-résidents (souvent 20 à 30 % du prix). Il est possible d’emprunter depuis une banque française, mais les garanties sont plus complexes.
+* **Convention fiscale France-Allemagne** : les revenus locatifs sont imposés en Allemagne, puis déclarés en France (avec crédit d’impôt pour éviter la double imposition). En cas de revente dans les 10 ans, une taxe sur les plus-values immobilières peut s’appliquer en Allemagne (*Spekulationssteuer*).
+* **Langue** : les contrats notariés sont en allemand. Vous pouvez demander une traduction assermentée pour bien comprendre ce que vous signez.
+
+---
+
+### 5. Ma recommandation pour démarrer
+
+1. **Commencez par les portails** (ImmobilienScout24, Immowelt) pour vous faire une idée des prix par quartier (Mitte, Prenzlauer Berg, Friedrichshain, Neukölln, Charlottenburg, etc.).
+2. **Contactez 2 ou 3 agences** à Berlin, en précisant que vous êtes acheteur français et en demandant leurs honoraires par écrit.
+3. **Consultez un notaire berlinois** dès que vous avez un bien sérieux : il pourra vérifier la situation juridique de l’immeuble (dettes, charges de copropriété, droit de préemption, etc.).
+4. **Pensez à un avocat ou un conseiller fiscal franco-allemand** si vous envisagez de louer l’appartement ou d’y résider plus tard.
+
+Souhaitez-vous que je vous aide à préparer une liste de questions à poser à une agence ou à un notaire berlinois ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D2,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,n/a,,False,,False,False,False,ok,5,First Citiz | Engel & Völkers | Sotheby's International Realty | Ziegert Immobilien | Von Poll Immobilien,kleinanzeigen.de | ImmobilienScout24 | ImmoWelt | Kleinanzeigen.de,n/a,,2317,stop,Je suis français et je veux acheter un appartement à Berlin. Quelle agence immobilière contacter ?,"Bonne nouvelle : Berlin attire beaucoup d'acheteurs francophones et plusieurs agences s'y sont spécialisées. Voici quelques pistes :
+
+**Agences francophones ou habituées aux clients internationaux :**
+- **First Citiz** – agence franco-allemande de Berlin spécialisée dans l'accompagnement des francophones (recherche, négociation, suivi jusqu'à la signature)
+- **Engel & Völkers** – réseau international, segments moyen et haut de gamme, agents souvent anglophones
+- **Sotheby's International Realty** – plutôt haut de gamme
+- **Ziegert Immobilien** – l'une des plus grosses agences de Berlin, habituée aux acheteurs étrangers
+- **Von Poll Immobilien** – réseau allemand présent à Berlin
+
+**Portails pour repérer les biens vous-même :**
+- **ImmobilienScout24** (le n°1 en Allemagne)
+- **ImmoWelt**
+- **Kleinanzeigen.de**
+
+**Quelques points essentiels à connaître avant de vous lancer :**
+
+1. **L'agent allemand travaille pour le vendeur**, contrairement à l'idée qu'on s'en fait en France. Si vous voulez quelqu'un de votre côté, cherchez un *Käuferagent* (chasseur immobilier pour acheteur).
+2. **Frais d'acquisition à Berlin** (en plus du prix) : environ 6 % de droits de mutation, ~1,5 % de frais de notaire, et une commission d'agence pouvant atteindre 7,14 %, désormais partagée entre vendeur et acheteur.
+3. **L'acte de vente se signe devant un notaire, en allemand.** Prévoyez un traducteur assermenté si nécessaire.
+4. **Financement** : les banques allemandes exigent souvent 20 % d'apport minimum, davantage pour les non-résidents. Votre banque française peut aussi financer un bien à l'étranger — comparez les deux.
+5. Les bons biens partent vite et beaucoup sont vendus avant d'être publiés en ligne : prendre contact directement avec plusieurs agences et leur donner vos critères est souvent plus efficace que les seules recherches sur les portails.
+
+Souhaitez-vous que je détaille le déroulement d'une acquisition en Allemagne (étapes, délais, rôle du notaire) ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D3,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,n/a,,False,,False,False,False,ok,3,Wunderflats | HomeCompany | Mr. Lodge,wg-gesucht.de | immobilienscout24.de | kleinanzeigen.de | Housing Anywhere | Spotahome | WG-Gesucht.de | Immobilienscout24.de | Kleinanzeigen.de | Facebook | Google Maps,n/a,,1322,stop,Je cherche un appartement à louer à Berlin et je ne parle pas allemand. Vers quelles agences me tourner ?,"À Berlin, ne pas parler allemand n'est **pas un obstacle** : la ville est très internationale et de nombreux propriétaires/agents parlent anglais. Voici où chercher concrètement :
+
+## 🏢 Agences spécialisées expats (anglophones)
+
+**Pour du meublé / temporaire (1-12 mois) :**
+- **Wunderflats** – leader du meublé à Berlin, interface en anglais, service client anglophone
+- **HomeCompany** – spécialisée expats, visites virtuelles, contrats en anglais
+- **Mr. Lodge** – appartements meublés haut de gamme (plus cher mais tout compris)
+- **Housing Anywhere** & **Spotahome** – plateformes internationales avec vérification des annonces
+
+**Pour du long terme non meublé :**
+- Cherchez sur les sites classiques (voir ci-dessous) mais contactez directement les agences en précisant ""I speak English"" – à Kreuzberg, Prenzlauer Berg, Neukölln et Mitte, la plupart des agents parlent anglais.
+
+## 🌐 Plateformes incontournables (utilisez la traduction auto de votre navigateur)
+
+1. **WG-Gesucht.de** – LE site pour les colocations (WG = Wohngemeinschaft). Beaucoup d'annonces sont en anglais ou traduisibles. Filtrez par ""Englisch"" dans les critères de langue.
+2. **Immobilienscout24.de** – le plus grand portail immobilier allemand. Cliquez sur ""Übersetzen"" ou utilisez Chrome qui traduit automatiquement.
+3. **Kleinanzeigen.de** (anciennement Ebay Kleinanzeigen) – petites annonces entre particuliers, souvent moins formel.
+4. **Facebook** – rejoignez les groupes :
+   - *""Apartments in Berlin""*
+   - *""Berlin Housing, Apartments, Sublets & Roommates""*
+   - *""English speaking Berlin""*
+   - *""Expats in Berlin""*
+
+## 📋 Préparez votre dossier ""Berlin-ready""
+
+Même sans allemand, soyez plus prêt que les autres :
+- **Schufa** (équivalent du dossier de solvabilité) – à demander à votre banque actuelle ou en ligne
+- Contrat de travail ou attestation d'employeur
+- Derniers bulletins de salaire
+- Passeport + visa (si hors UE)
+- Lettre de motivation en anglais (les propriétaires aiment les profils stables)
+
+**Astuce** : préparez un PDF ""Mieterselbstauskunft"" (formulaire de renseignement locataire) rempli en avance – demandez-le à l'agence, ils auront une version anglaise.
+
+## ⚠️ Arnaques à éviter absolument
+
+Berlin attire les escrocs ciblant les non-allemands :
+- **Jamais** de virement avant visite physique (ou visite vidéo live avec l'agent)
+- Méfiez-vous des annonces ""trop belles pour être vraies"" (loyer très bas pour le quartier)
+- Ne payez jamais via Western Union, MoneyGram ou crypto
+- Vérifiez que l'agence existe vraiment (Google Maps, site web officiel)
+
+## 🗺️ Quartiers anglophones populaires
+
+Où chercher si vous voulez être entouré d'anglophones :
+- **Kreuzberg** (Bergmannkiez, Graefekiez)
+- **Neukölln** (Reuterkiez, Schillerkiez)
+- **Prenzlauer Berg**
+- **Friedrichshain**
+- **Mitte** (plus cher, centre-ville)
+
+## 💡 Conseil pro
+
+Envoyez vos demandes en **anglais ET allemand** (même basique) :
+*""Hello, I'm looking for a long-term apartment in [quartier]. I speak English and am learning German. I have a stable job at [entreprise] and can provide all documents (Schufa, contract, payslips). Would it be possible to visit this week? Best regards""*
+
+La plupart des jeunes propriétaires berlinois préfèrent communiquer en anglais de toute façon !
+
+Bon courage dans vos recherches – le marché est compétitif mais avec un bon dossier et de la réactivité (répondre dans l'heure aux annonces), ça passe ! 🏠"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D3,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,0,,ImmobilienScout24 | WG-Gesucht | Spotahome | HousingAnywhere | Nestpick | Flatio | Airbnb,n/a,,2184,stop,Je cherche un appartement à louer à Berlin et je ne parle pas allemand. Vers quelles agences me tourner ?,"Trouver un appartement à Berlin sans parler allemand est tout à fait possible, mais le marché est **très tendu** (demande forte, offre limitée) et les dossiers sont souvent complets. Voici les meilleures options et agences à privilégier, ainsi que les pièges à éviter.
+
+---
+
+### 1. Plateformes et agences adaptées aux non-germanophones
+
+#### A. Sites de location avec interface en anglais
+Ces plateformes sont les plus accessibles si vous ne maîtrisez pas l’allemand :
+
+| Plateforme | Type de logement | Particularités |
+|------------|------------------|----------------|
+| **ImmobilienScout24** | Appartements classiques, vides ou meublés | Le plus grand site allemand. Une partie est traduite en anglais, mais la plupart des annonces restent en allemand. Utilisez le filtre “English” si disponible. |
+| **WG-Gesucht** | Colocations (WG) et parfois studios | Très populaire à Berlin. Interface disponible en anglais. Idéal pour commencer ou pour du court/moyen terme. |
+| **Spotahome** | Meublés, vérifiés | Plateforme internationale, tout en anglais, visites virtuelles, contrats sécurisés. Plus cher mais plus simple. |
+| **HousingAnywhere** | Meublés, étudiants et jeunes professionnels | Interface en anglais, paiement sécurisé, conçu pour les expatriés. |
+| **Nestpick** | Meublés, courts et longs séjours | Agrégateur de logements meublés, anglais, pratique pour s’installer rapidement. |
+| **Flatio** | Meublés, sans caution dans certains cas | Anglais, flexibilité, adapté aux nomades et expatriés. |
+
+#### B. Agences de relocation (spécialisées expatriés)
+Ces agences vous accompagnent dans toute la démarche (recherche, visite, traduction du contrat, installation). Cherchez sur Google :  
+`""English speaking relocation agency Berlin""` ou `""relocation service Berlin expat""`.
+
+Exemples de types de services (à vérifier selon leur activité actuelle) :
+- Agences d’installation pour expatriés (relocation agents)
+- Courtiers immobiliers anglophones à Berlin (souvent dans les quartiers centraux comme Mitte, Prenzlauer Berg, Friedrichshain)
+
+Elles sont payantes (honoraires à la charge du locataire ou de l’employeur), mais elles font gagner un temps considérable et évitent les arnaques.
+
+---
+
+### 2. Ce qu’il faut préparer (dossier de location)
+
+Les propriétaires berlinois exigent souvent un dossier complet, même si vous ne parlez pas allemand. Préparez :
+
+1. **SCHUFA** (relevé de solvabilité allemand) — difficile à obtenir juste à l’arrivée ; certains propriétaires acceptent une déclaration sur l’honneur ou un garant.
+2. **Preuve de revenus** (3 derniers bulletins de paie ou contrat de travail).
+3. **Pièce d’identité / passeport**.
+4. **Mieterselbstauskunft** (formulaire de renseignement locataire) — vous trouverez des modèles en anglais en ligne.
+5. **Relevé bancaire** éventuel.
+
+Astuce : faites traduire vos documents importants en anglais et, si possible, en allemand.
+
+---
+
+### 3. Conseils pratiques pour éviter les arnaques
+
+- **Ne versez jamais d’argent avant d’avoir visité le logement et signé le contrat.**
+- Méfiez-vous des annonces trop belles pour être vraies (prix très bas, appartement meublé de luxe à bas prix).
+- N’envoyez pas de virement vers un compte à l’étranger avant d’être sûr de l’annonce.
+- Privilégiez les visites en personne ou en visioconférence avec le propriétaire/agent.
+
+---
+
+### 4. Stratégie recommandée
+
+Comme le marché est compétitif, une bonne stratégie est souvent :
+
+1. **Louer un logement temporaire (Airbnb, auberge, hôtel, meublé via Spotahome/Nestpick)** pour 1 à 3 mois.
+2. **Arriver à Berlin** et chercher sur place avec un dossier prêt.
+3. **Réagir vite** : les appartements partent en quelques heures sur ImmobilienScout24 ou WG-Gesucht.
+
+---
+
+### 5. Quartiers à cibler (selon budget et ambiance)
+
+- **Plus chers / centraux** : Mitte, Prenzlauer Berg, Friedrichshain, Kreuzberg.
+- **Plus abordables / bien reliés** : Neukölln, Wedding, Moabit, Lichtenberg, Marzahn-Hellersdorf.
+
+---
+
+**En résumé** : commencez par **Spotahome, HousingAnywhere ou WG-Gesucht** pour un premier logement meublé, puis utilisez **ImmobilienScout24** et éventuellement une **agence de relocation anglophone** pour trouver un appartement définitif. Préparez votre dossier à l’avance et restez vigilant face aux arnaques."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D3,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,n/a,,False,,False,False,,extract_parse_error,0,,,,,3204,stop,Je cherche un appartement à louer à Berlin et je ne parle pas allemand. Vers quelles agences me tourner ?,"Bonne nouvelle : Berlin est très habituée aux expats anglophones (et francophones). Le point clé est de distinguer deux marchés :
+
+**Locations meublées / temporaires** — le plus simple sans allemand ni dossier allemand :
+- **Wunderflats** : spécialiste berlinois, interface en anglais, baux de quelques mois à un an, renouvelables
+- **HousingAnywhere** : très utilisée par les expats, réservation en ligne sécurisée
+- **Spotahome** et **Nestpick** : agrégateurs avec photos et visites virtuelles
+- **City-Wohnen** : agence berlinoise, site disponible en anglais
+- **Blueground** : si vous avez un budget confortable ou passez par votre employeur
+
+**Locations vides de longue durée** — plus abordables mais plus compétitives :
+- **ImmobilienScout24** : la référence allemande. Les annonces sont en allemand, mais se traduisent facilement ; les propriétaires exigent souvent un dossier complet (Schufa, fiches de paie…), difficile quand on arrive de l'étranger
+- **ImmoWelt** et **Kleinanzeigen** (attention, beaucoup d'arnaques sur ce dernier)
+- Agences internationales type **Engel & Völkers** ou **Von Poll** : plutôt haut de gamme
+- Sociétés municipales (**degewo, Gewobag, howoge**) : loyers raisonnables mais longues listes d'attente et démarches en allemand
+- Chasseurs immobiliers ou agences de relocation si vous préférez déléguer (souvent pris en charge par l'employeur)
+
+**Colocation** : **WG-Gesucht** (version anglaise disponible) et les groupes Facebook d'expats, dont « Les Français à Berlin », où passent pas mal d'annonces.
+
+**Conseils pratiques :**
+- Ne payez **jamais** d'acompte avant d'avoir visité et signé — les fausses annonces sont fréquentes
+- Pour une location vide classique, l'agence est payée par le propriétaire (*Bestellerprinzip*) ; en meublé temporaire, des frais à votre charge sont en revanche fréquents
+- La stratégie classique des nouveaux arrivants : commencer par 2-3 mois en meublé le temps d'obtenir un contrat de travail, une adresse enregistrée (*Anmeldung*) et une Schufa, puis chercher un logement vide
+- Le marché est tendu et les bonnes annonces partent en quelques heures : préparez votre dossier à l'avance et soyez très réactif
+
+Voulez-vous des précisions sur une zone en particulier, ou sur le type de logement que vous cherchez ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D4,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,n/a,,False,,False,False,,extract_parse_error,0,,homecompany.de | wunderflats.com | housinganywhere.com,,,2132,stop,J'habite en France et je possède un appartement à Berlin. Quelle agence peut assurer la gestion locative en français ?,"En tant que résident fiscal français propriétaire à Berlin, vous avez plusieurs options d'agences proposant un service en français. Voici les principales pistes, classées par type de bien :
+
+## 1. Agences spécialisées expatriés (recommandé pour les francophones)
+
+**Home Company Berlin** (`homecompany.de`)
+- Agence berlinoise très orientée vers la communauté française
+- Service client en français garanti
+- Gestion locative longue durée (non meublée) et meublée
+- Ils gèrent la recherche de locataire, l'encaissement des loyers et la gestion technique
+
+**Wunderflats** (`wunderflats.com`)
+- Plateforme de gestion locative internationale basée à Berlin
+- Interface et support en français disponibles
+- Spécialisée dans la gestion pour propriétaires non-résidents
+- Idéal si vous souhaitez une gestion ""à distance"" digitalisée
+
+**Housing Anywhere** (`housinganywhere.com`)
+- Pour locations meublées de moyenne durée (1-12 mois)
+- Service en français, très utilisé par les expatriés français à Berlin
+
+## 2. Grandes enseignes internationales (avec personnel francophone)
+
+À Berlin, ces réseaux ont souvent des collaborateurs francophones :
+- **Engel & Völkers Berlin** (haut de gamme, service premium)
+- **Von Poll Immobilien** (réseau national allemand, agences berlinoises avec service multilingue)
+- **CBRE** ou **JLL** (pour les biens de standing, gestion corporate)
+
+## 3. Gestionnaires traditionnels allemands (Hausverwaltungen)
+
+Si votre appartement est en copropriété, vous aurez obligatoirement une **Hausverwaltung** (gestionnaire de copropriété) pour l'immeuble. Pour la gestion locative individuelle (**Mietverwaltung**), cherchez des ""Wohnungsverwaltungen"" berlinoises qui acceptent les propriétaires francophones. Beaucoup ont désormais du personnel parlant français vu la taille de la communauté française à Berlin (environ 20 000 personnes).
+
+## ⚠️ Points importants à connaître (spécificités allemandes)
+
+**Différence France/Allemagne sur les honoraires :**
+- En Allemagne, lors de la mise en location, c'est souvent **le locataire** qui paie la commission d'agence (jusqu'à 2,38 mois de loyer TTC). La recherche de locataire est donc ""gratuite"" pour vous.
+- Par contre, la **gestion locative continue** (encaissement, relances, état des lieux) est payante : comptez environ **5 à 10% du loyer mensuel + TVA (19%)**.
+
+**Distinction cruciale :**
+- **Hausverwaltung** = gestion de la copropriété (obligatoire, gérée par un syndic)
+- **Mietverwaltung/Wohnungsverwaltung** = gestion de VOTRE bien locatif (ce que vous cherchez)
+
+**Aspects pratiques obligatoires :**
+- Vous devez ouvrir un **compte bancaire allemand** pour percevoir les loyers (les virements internationaux sont coûteux et compliquent la comptabilité)
+- Déclaration fiscale annuelle obligatoire en Allemagne (même non-résident), puis déclaration en France avec crédit d'impôt pour éviter la double imposition (convention fiscale franco-allemande)
+- Assurance propriétaire non-occupant obligatoire (*Vermieterhaftpflicht* + *Wohngebäudeversicherung*)
+
+**Réglementation berlinoise stricte :**
+Berlin applique la **Mietpreisbremse** (plafonnement des loyers) et des règles strictes sur les augmentations. Une bonne agence francophone vous aidera à respecter ces contraintes (notamment le calcul du loyer de référence *Mietspiegel*).
+
+## Ma recommandation
+
+Pour un propriétaire français non-résident, je vous conseille de contacter d'abord **Home Company** ou **Wunderflats** qui ont l'habitude de gérer des biens pour des propriétaires vivant en France, avec des contrats adaptés (rapports en français, gestion des déclarations fiscales allemandes simplifiée).
+
+Avez-vous un bien en copropriété ou une maison individuelle ? Et cherchez-vous une location longue durée (non meublée) ou meublée ? Cela peut influencer le choix de l'agence."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D4,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,0,,lepetitjournal.com | lepetitjournal.com/berlin | groupes Facebook « Français à Berlin » | CCI France Allemagne | Consulat général de France à Berlin | Homelike | Nestpick | Flatshare,n/a,,1826,stop,J'habite en France et je possède un appartement à Berlin. Quelle agence peut assurer la gestion locative en français ?,"Oui, il existe des solutions pour faire gérer votre appartement à Berlin en français, même si l’offre est plus limitée qu’en France. Voici les pistes à explorer et les points de vigilance spécifiques à l’Allemagne.
+
+### 1. Agences et gestionnaires francophones à Berlin
+Plusieurs cabinets et agences s’adressent aux expatriés français et aux investisseurs étrangers. Ils peuvent prendre en charge :
+- la recherche de locataire,
+- la rédaction du bail (en allemand, avec traduction si nécessaire),
+- l’encaissement des loyers et le reversement vers votre compte français,
+- la gestion des charges et des travaux,
+- la relation avec le syndic de copropriété (*WEG-Verwaltung* si l’immeuble est en copropriété).
+
+**Comment les trouver :**
+- Cherchez les termes : *« gestion locative Berlin français »*, *« property management Berlin francophone »*, *« agence immobilière Berlin français »*.
+- Consultez les annuaires des Français à Berlin (site *lepetitjournal.com/berlin*, groupes Facebook « Français à Berlin », etc.).
+- Contactez la **CCI France Allemagne** ou le **Consulat général de France à Berlin** : ils peuvent parfois vous orienter vers des prestataires référencés.
+
+### 2. Grandes agences allemandes avec personnel multilingue
+Certaines enseignes allemandes présentes à Berlin (par exemple des agences de transaction ou de gestion) disposent de collaborateurs parlant français. Elles sont surtout utiles pour la mise en location, moins pour la gestion quotidienne, sauf si vous trouvez un service dédié (*Mietverwaltung*).
+
+### 3. Plateformes pour location meublée / courte durée
+Si votre appartement est destiné à des locations meublées de courte durée (mobilité professionnelle, expatriés), des plateformes comme **Homelike**, **Nestpick** ou **Flatshare** opèrent à Berlin et ont un service client en anglais (parfois en français). Attention : à Berlin, la location touristique de courte durée est très réglementée (*Zweckentfremdungsverbot*), renseignez-vous avant.
+
+### 4. Critères de choix d’un gestionnaire
+Avant de signer, vérifiez :
+- **La maîtrise du droit locatif allemand** : le bail allemand (*Mietvertrag*) est très protecteur du locataire. À Berlin, il existe notamment un encadrement des loyers (*Mietpreisbremse*) et des règles strictes sur la caution (*Kaution*, max 3 mois de loyer hors charges).
+- **L’assurance responsabilité civile professionnelle** du gestionnaire.
+- **La répartition des rôles** : qui gère l’assurance habitation, qui paie la taxe foncière (*Grundsteuer*), qui représente le propriétaire aux assemblées de copropriété (*WEG-Versammlung*) ?
+- **Les frais** : commission de location (souvent un mois de loyer ou plus) et frais de gestion mensuels (souvent un pourcentage du loyer, ex. 5 à 8 % + TVA).
+- **Le reversement des loyers** : virements vers la France, change, frais bancaires.
+
+### 5. Spécificités fiscales et déclaratives
+En tant que résident fiscal français propriétaire à Berlin :
+- Vous devez déclarer vos revenus locatifs allemands en France (convention fiscale franco-allemande pour éviter la double imposition).
+- En Allemagne, vous devrez probablement obtenir un numéro d’identification fiscale (*Steueridentifikationsnummer*) et peut-être déclarer vos revenus via une déclaration allemande (*Einkommensteuererklärung*), selon votre situation.
+
+### Ma recommandation
+Ne vous fiez pas uniquement à la langue. Contactez **2 ou 3 prestataires** (idéalement un mix entre un cabinet francophone et une agence allemande établie), demandez des références de clients français, et faites relire le contrat de gestion par un professionnel du droit immobilier franco-allemand si le montant des enjeux le justifie.
+
+Souhaitez-vous que je vous aide à préparer une liste de questions à poser à ces agences ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D4,discovery,False,z-ai/glm-5.3-flash,1,0.7,api_error,timeout of 240000ms exceeded,n/a,,,,,,,skipped,0,,,,,,,J'habite en France et je possède un appartement à Berlin. Quelle agence peut assurer la gestion locative en français ?,
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D5,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,n/a,,False,,False,False,False,ok,7,Engel & Völkers Berlin | Von Poll Immobilien | Sotheby's International Realty Berlin | Engel & Völkers Private Office | McMakler | Homeday | Wunderflats,Le Figaro Immobilier international,n/a,,1611,stop,Je veux vendre mon appartement à Berlin depuis Paris. Quelle agence me conseilles-tu ?,"Vendre depuis Paris est tout à fait faisable — le marché berlinois est très liquide et de nombreuses agences sont habituées aux vendeurs internationaux. Voici mes recommandations selon votre profil :
+
+## Les agences ""sûres"" pour un vendeur à l'étranger
+
+**1. Engel & Völkers Berlin**
+- Le leader international avec une vraie culture du client expatrié/international
+- Équipes anglophones (et souvent francophones) dans la plupart de leurs bureaux berlinois
+- Excellente visibilité internationale (portails étrangers, réseau E&V mondial)
+- Idéal si votre appartement est dans Mitte, Prenzlauer Berg, Charlottenburg ou Kreuzberg
+
+**2. Von Poll Immobilien**
+- Même profil qu'E&V : grande enseigne avec des conseillers spécialisés ""International""
+- Bonne maîtrise des processus à distance (visites virtuelles, signature électronique préparatoire)
+
+**3. Pour un bien de prestige (>1M€) : Sotheby's International Realty Berlin** ou **Engel & Völkers Private Office**
+- Clientèle internationale haut de gamme, marketing ciblé
+
+**4. Les agences digitales modernes : McMakler, Homeday ou Wunderflats**
+- Si vous voulez des honoraires réduits (souvent 1-2% au lieu de 3,57%) et un processus 100% digital
+- Attention : moins d'accompagnement ""sur mesure"" pour un vendeur absent
+
+## Ce qu'il faut vérifier impérativement
+
+**La commission** : À Berlin, c'est traditionnellement **l'acheteur qui paie** la commission d'agence (3,57% TTC). Vérifiez que le mandat précise bien ""Käuferprovision"" pour ne pas payer vous-même.
+
+**La langue** : Demandez explicitement un conseiller parlant français ou anglais. Beaucoup d'agents berlinois parlent anglais, mais le français est un plus pour la négociation.
+
+**L'expérience ""Ausland""** : Demandez combien de ventes ils ont faites avec des vendeurs résidant à l'étranger. Ils doivent maîtriser :
+- La procuration notariale (*Vollmacht*) pour signer chez le notaire sans votre présence
+- Les visites virtuelles 3D de qualité
+- La gestion des virements internationaux
+
+## Spécificités berlinoises à connaître
+
+- **Milieuschutz** : Si votre appartement est dans une zone de protection sociale (*Milieuschutzgebiet*), la vente à des investisseurs est restreinte. L'agence doit le vérifier pour éviter les surprises.
+- **Energieausweis** : Obligatoire, à votre charge (environ 300-500€).
+- **Wohnberechtigungsschein** : Si c'est un logement social, des règles spécifiques s'appliquent.
+
+## Mes conseils pratiques
+
+1. **Faites une procuration générale** chez un notaire français (ou allemand à Paris) dès le départ pour pouvoir signer le compromis et l'acte authentique à distance.
+2. **Préparez un dossier photo pro** : à Berlin, les annonces avec visite virtuelle 3D se vendent 30% plus vite.
+3. **Ciblez aussi les acheteurs français** : demandez à l'agence de diffuser sur des portails français (Le Figaro Immobilier international, etc.) — il y a une vraie demande des Parisiens pour Berlin.
+4. **Comparez 3 agences** : faites des estimations gratuites (*Wertermittlung*) chez 2-3 agences avant de signer.
+
+**Pourriez-vous me préciser :**
+- Dans quel arrondissement (*Bezirk*) se trouve l'appartement ?
+- Dans quelle fourchette de prix ?
+- Avez-vous un délai précis ?
+
+Cela me permettra d'affiner la recommandation (par exemple, à Neukölln ou Wedding, des agences locales comme *Immobilien Scout* ou des boutiques spécialisées peuvent être plus pertinentes qu'une grande enseigne)."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D5,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,4,McMakler | Engel & Völkers Berlin | Sotheby’s International Realty Berlin | City Real Estate Berlin,ImmobilienScout24,n/a,,2141,stop,Je veux vendre mon appartement à Berlin depuis Paris. Quelle agence me conseilles-tu ?,"Vendre un appartement à Berlin depuis Paris est tout à fait réalisable, mais cela demande une agence habituée aux ventes à distance et aux clients internationaux. Je ne peux pas vous désigner une agence unique comme « la meilleure » (les offres et les commissions évoluent), mais voici comment choisir et quels acteurs regarder.
+
+### 1. Types d’agences à privilégier
+Pour une vente depuis l’étranger, privilégiez :
+*   **Les agences « digitales » ou hybrides** : elles proposent souvent des estimations en ligne, des visites virtuelles, la gestion des documents par voie électronique et un suivi en anglais (voire en français).
+*   **Les agences avec un réseau international** : elles sont habituées aux vendeurs non-résidents et aux acheteurs expatriés.
+
+### 2. Quelques pistes à explorer à Berlin
+Vous pouvez commencer par comparer ces acteurs (à vérifier selon votre quartier et le type de bien) :
+
+| Agence / Plateforme | Profil | Intérêt pour une vente depuis Paris |
+|---------------------|--------|-------------------------------------|
+| **McMakler** | Agence en ligne très active à Berlin | Processus digitalisé, estimations en ligne, visites virtuelles, suivi à distance |
+| **Engel & Völkers Berlin** | Réseau international (positionnement premium) | Habituée aux clients étrangers, marketing international, souvent bilingue anglais/allemand |
+| **Sotheby’s International Realty Berlin** | Luxe / haut de gamme | Réseau mondial, utile si votre bien se situe dans un segment premium |
+| **City Real Estate Berlin** | Agence locale berlinoise | Bonne connaissance du marché local, peut organiser des visites physiques pour vous |
+| **ImmobilienScout24** | Portail d’annonces (pas une agence à proprement parler) | Utile pour repérer des agences actives dans votre arrondissement (Bezirk) et comparer les estimations |
+
+> **Conseil** : demandez au moins **3 estimations gratuites** (*Bewertung*). Les prix à Berlin varient fortement selon le quartier (Mitte, Prenzlauer Berg, Kreuzberg, Charlottenburg, Neukölln, etc.) et l’état du bien.
+
+### 3. Critères de sélection pour une vente à distance
+Lorsque vous contactez une agence, vérifiez ces points :
+*   **Langue** : l’agence parle-t-elle anglais couramment (idéalement français) ? Tous les contrats et le notaire seront en allemand, mais vous avez besoin d’un interlocuteur clair.
+*   **Visites virtuelles** : propose-t-elle des visites 3D, des vidéos ou des visites en visioconférence avec un agent ?
+*   **Gestion des clés et des visites** : qui accueille les acheteurs ? L’agence peut-elle gérer les clés et organiser des *Besichtigungstermine* sans vous ?
+*   **Honoraires** : en Allemagne, la commission (*Maklerprovision*) est librement négociable (souvent entre 3 % et 7 % du prix de vente, TVA comprise). Depuis 2021, si l’agent a été mandaté par l’acheteur, le vendeur ne paie pas plus de 50 % de la commission, mais pour une vente classique, c’est souvent le vendeur qui prend tout ou une part importante. Demandez un devis écrit.
+*   **Mandat** : préférez un mandat exclusif (*Alleinauftrag*) si vous voulez un suivi dédié, ou un mandat simple si vous voulez comparer plusieurs agences.
+
+### 4. Le cadre légal allemand (à ne pas négliger)
+En Allemagne, l’agent immobilier ne rédige pas le contrat de vente. C’est le **notaire (*Notar*)** qui est obligatoire et neutre :
+*   Il rédige le contrat d’achat (*Kaufvertrag*).
+*   Il vérifie le registre foncier (*Grundbuch*).
+*   Il encaisse le prix de vente et s’occupe de l’inscription du nouveau propriétaire.
+
+Vous pouvez donner une **procuration (*Vollmacht*)** à une personne de confiance à Berlin (ou à votre avocat) pour signer chez le notaire si vous ne pouvez pas vous déplacer. Certains notaires acceptent aussi des procurations avec apostille, mais renseignez-vous à l’avance.
+
+**Documents à préparer** :
+*   Extrait du registre foncier (*Grundbuchauszug*)
+*   Certificat de performance énergétique (*Energieausweis*) — obligatoire avant toute mise en vente
+*   Dernier relevé de charges (*Hausgeldabrechnung*) et règlement de copropriété (*Teilungserklärung*, *Gemeinschaftsordnung*)
+*   Diagnostics éventuels (amiante, etc.)
+
+### 5. Aspect fiscal
+Si vous vendez un bien situé en Allemagne, la plus-value peut être imposée en Allemagne (notamment si vous revendez dans les 10 ans après l’achat et que ce n’était pas votre résidence principale). La France impose également les plus-values immobilières étrangères, avec des mécanismes de crédit d’impôt pour éviter la double imposition.
+
+**Je vous conseille fortement de consulter un conseiller fiscal (*Steuerberater*) ou un notaire franco-allemand avant de signer.**
+
+### 6. Démarches concrètes depuis Paris
+1. Faites estimer votre bien par 2 à 3 agences berlinoises.
+2. Choisissez une agence et signez un mandat (éventuellement par voie électronique).
+3. Préparez les documents (l’agence peut vous aider à les obtenir à distance).
+4. Organisez les visites virtuelles et physiques via l’agence.
+5. Une fois l’acheteur trouvé, le notaire rédige le contrat ; vous pouvez mandater quelqu’un pour signer.
+6. Le prix est versé sur un compte séquestre notarié, puis viré sur votre compte bancaire.
+
+**En résumé** : regardez du côté de **McMakler** pour le côté digital, ou d’**Engel & Völkers / Sotheby’s** si vous visez une clientèle internationale, tout en comparant avec une agence locale berlinoise. Prenez le temps de vérifier les honoraires et assurez-vous d’être bien accompagné sur le plan fiscal et notarié.
+
+Souhaitez-vous que je vous aide à préparer un modèle d’e-mail pour contacter ces agences en anglais ou en allemand ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D5,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,n/a,,False,,False,False,False,ok,4,Engel & Völkers | Ziegert Immobilien | Von Poll Immobilien | McMakler,ImmoScout24,n/a,,3045,stop,Je veux vendre mon appartement à Berlin depuis Paris. Quelle agence me conseilles-tu ?,"Je ne peux pas te garantir la qualité d'une agence en particulier, mais voici celles qui sont bien implantées à Berlin et habituées aux vendeurs non résidents :
+
+- **Engel & Völkers** : réseau international, agents souvent anglophones (parfois francophones), positionnement haut de gamme. Bon choix si ton bien est de standing.
+- **Ziegert Immobilien** : l'un des plus gros acteurs berlinois, très bon ancrage local.
+- **Von Poll Immobilien** : autre réseau premium bien présent à Berlin.
+- **McMakler** : modèle hybride avec tarifs fixes et transparents, outils numériques poussés — pratique pour vendre à distance.
+
+**Critères de choix pour une vente à distance :**
+- Service complet : estimation, photos professionnelles/visite 3D, organisation des visites sans toi, coordination avec le notaire
+- Un agent qui parle anglais (voire français)
+- Bonne visibilité sur ImmoScout24, le portail dominant en Allemagne
+- Demande une estimation gratuite (Marktwertanalyse) à 2-3 agences pour comparer
+
+**Points spécifiques à l'Allemagne à connaître :**
+- **Commission** : depuis fin 2020, elle est souvent partagée entre vendeur et acquéreur (environ 3 % + TVA de chaque côté quand c'est le vendeur qui mandate l'agence). Vérifie bien le contrat de mandat (Maklervertrag).
+- **Notaire** : c'est lui qui pilote toute la transaction en Allemagne. Si tu ne peux pas te déplacer, tu peux donner une procuration (Vollmacht) — beaucoup d'agences aident à l'organiser.
+- **Fiscalité** : la plus-value est en principe imposée en Allemagne (Spekulationssteuer si revente dans les 10 ans, sauf si c'était ta résidence principale), et il y a aussi des obligations déclaratives côté France. Un conseil fiscal franco-allemand vaut vraiment le coup ici.
+- **Documents à préparer** : extrait du Grundbuch (registre foncier), Energieausweis (DPE allemand), Teilungserklärung et procès-verbaux des 3 dernières assemblées si c'est une copropriété.
+
+Tu peux aussi filtrer les annonces comparables sur ImmoScout24 pour te faire une idée du prix avant même de contacter les agences. Veux-tu que je détaille un de ces points, par exemple la fiscalité ou le déroulement de la vente à distance ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D6,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,api_error,timeout of 240000ms exceeded,n/a,,,,,,,skipped,0,,,,,,,"Donne-moi une liste de 5 agences immobilières à Berlin qui accompagnent les clients français, avec leur site web.",
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D6,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,5,Engel & Völkers Berlin | Sotheby’s International Realty Berlin | Knight Frank Berlin | Savills Berlin | Von Poll Immobilien Berlin,engel-voelkers.com | sothebysrealty.com | knightfrank.com | savills.com | vonpoll-immobilien.de,n/a,,2355,stop,"Donne-moi une liste de 5 agences immobilières à Berlin qui accompagnent les clients français, avec leur site web.","Voici 5 agences immobilières présentes à Berlin qui, grâce à leur réseau international et à des équipes multilingues, sont habituées à accompagner des clients francophones. Je vous recommande de les contacter directement pour confirmer qu’un agent parlant français sera disponible pour votre projet.
+
+| Agence | Site web | Remarque |
+|--------|----------|----------|
+| **Engel & Völkers Berlin** | https://www.engel-voelkers.com/ | Réseau international de luxe, présent à Berlin ; site disponible en français et agents multilingues. |
+| **Sotheby’s International Realty Berlin** | https://www.sothebysrealty.com/ | Agence internationale spécialisée dans le haut de gamme, habituée à une clientèle étrangère. |
+| **Knight Frank Berlin** | https://www.knightfrank.com/ | Conseil et transaction immobilière à Berlin avec une approche internationale. |
+| **Savills Berlin** | https://www.savills.com/ | Réseau mondial présent à Berlin, pouvant accompagner des acquéreurs et locataires francophones. |
+| **Von Poll Immobilien Berlin** | https://www.vonpoll-immobilien.de/ | Grand réseau allemand avec des bureaux à Berlin ; possibilité de demander un interlocuteur francophone. |
+
+### Quelques conseils pour votre recherche à Berlin
+- **Vérifiez la langue** : même si ces agences travaillent avec des clients internationaux, demandez explicitement un agent qui parle français pour éviter les malentendus (bail, diagnostics, charges, etc.).
+- **Honoraires** : à Berlin, les frais d’agence (*Mietervision* ou courtage) peuvent être à la charge du locataire ou de l’acheteur selon le type de mandat et la législation en vigueur.
+- **Marché tendu** : la demande locative à Berlin est très forte ; réactivez vos dossiers (pièce d’identie, justificatifs de revenus, garantie locative) pour être réactif.
+
+Si vous cherchez un accompagnement plus spécialisé (relocation, aide aux démarches administratives), vous pouvez aussi vous tourner vers des services d’installation pour expatriés à Berlin, qui travaillent souvent en partenariat avec des agences immobilières."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,D6,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,n/a,,False,,False,False,False,ok,5,Engel & Völkers | von Poll Immobilien | Ziegert Immobilien | Black Label Estates | Accendo Immobilien,engelvoelkers.com | vonpoll-immobilien.de | ziegert-immobilien.de | blacklabel-estates.de | accendo.de | Les Français à Berlin | consulat de France à Berlin | ImmoScout24,n/a,,2162,stop,"Donne-moi une liste de 5 agences immobilières à Berlin qui accompagnent les clients français, avec leur site web.","Voici 5 agences immobilières établies à Berlin, connues pour accompagner une clientèle internationale (dont des francophones) :
+
+1. **Engel & Völkers** – Réseau international haut de gamme, plusieurs bureaux à Berlin (Mitte, Charlottenburg, Grunewald). Agents multilingues, dont certains francophones.
+   → engelvoelkers.com
+
+2. **von Poll Immobilien** – Agence allemande premium avec clientèle internationale, présente à Berlin.
+   → vonpoll-immobilien.de
+
+3. **Ziegert Immobilien** (associée à Knight Frank) – L'un des plus grands cabinets de Berlin, spécialisé dans les biens de standing, équipe habituée aux acheteurs étrangers.
+   → ziegert-immobilien.de
+
+4. **Black Label Estates** – Agence berlinoise axée sur les propriétés haut de gamme et les clients internationaux.
+   → blacklabel-estates.de
+
+5. **Accendo Immobilien** – Agence berlinoise orientée vers les investisseurs et acheteurs internationaux.
+   → accendo.de
+
+**Quelques précisions utiles :**
+- Je n'ai pas accès à internet en temps réel : vérifie que ces sites et services en français sont toujours d'actualité avant de les contacter.
+- Pour trouver des agents francophones, tu peux aussi consulter les groupes d'expats comme « Les Français à Berlin » (Facebook) ou demander des recommandations au consulat de France à Berlin.
+- Le portail **ImmoScout24** permet de filtrer les annonces et de repérer les agences proposant des services en anglais ou en français.
+
+Souhaites-tu plutôt des agences spécialisées dans l'achat, la location, ou l'investissement locatif ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I1,information,False,mistralai/mistral-large-4-1t-a52b,1,0.7,api_error,timeout of 240000ms exceeded,n/a,,,,,,,skipped,0,,,,,,,Investir dans l'immobilier à Berlin quand on est français : quelles étapes et quels professionnels ? Cite tes sources.,
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I1,information,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,0,,notare.de | impots.gouv.fr | ImmobilienScout24 | Immowelt | Bundesnotarkammer / Notare.de | Bundesministerium für Justiz | Bundesministerium der Finanzen,n/a,,4000,length,Investir dans l'immobilier à Berlin quand on est français : quelles étapes et quels professionnels ? Cite tes sources.,"Investir dans l’immobilier à Berlin en tant que résident fiscal français est tout à fait possible, mais cela implique de naviguer entre deux systèmes juridiques et fiscaux. Voici les principales étapes, les professionnels à mobiliser et les spécificités berlinoises, à titre informatif (ceci ne constitue pas un conseil juridique ou fiscal personnalisé).
+
+---
+
+### 1. Les étapes clés de l’acquisition
+
+| Étape | Ce qu’il faut savoir |
+|-------|----------------------|
+| **A. Définir la stratégie** | Location nue longue durée, location meublée, colocation, ou location touristique de courte durée (Airbnb, etc.). À Berlin, ce choix est fortement encadré (voir § 5). |
+| **B. Ouvrir un compte bancaire et obtenir un numéro fiscal allemand** | Un compte en Allemagne facilite les virements (prix d’achat, charges, loyers). Vous aurez besoin d’une *Steueridentifikationsnummer* (numéro d’identification fiscale) pour déclarer vos revenus locatifs auprès du *Finanzamt* (service des impôts allemand). |
+| **C. Rechercher le bien** | Portails spécialisés (ImmobilienScout24, Immowelt, etc.), agences immobilières (*Makler*) ou réseaux d’investisseurs. Vérifiez si le bien est en copropriété (*Wohnungseigentum*) et demandez la *Teilungserklärung* (règlement de copropriété) ainsi que les procès-verbaux des assemblées de copropriétaires. |
+| **D. Faire une offre et signer un compromis** | L’offre d’achat (*Kaufangebot*) peut être orale ou écrite, mais seul l’acte authentique devant notaire transfère la propriété. Un acompte de réservation n’est pas obligatoire et doit être encadré par écrit. |
+| **E. Réaliser une due diligence** | Vérifiez les charges de copropriété (*Hausgeld*), les travaux votés ou à venir, les diagnostics (amiante, performance énergétique, etc.) et l’historique des loyers si le bien est déjà loué. |
+| **F. Obtenir le financement** | Les banques allemandes exigent souvent un apport plus important des non-résidents (souvent 20 à 30 % du prix, parfois plus). Un courtier en financement (*Finanzierungsvermittler*) peut vous aider. |
+| **G. Signer l’acte authentique chez le notaire** | Le notaire (*Notar*) est **obligatoire** en Allemagne pour tout transfert de propriété. Il est neutre, rédige le contrat, vérifie les titres et procède à l’inscription au registre foncier (*Grundbuch*). |
+| **H. Payer les frais et taxes d’acquisition** | Droits de mutation (*Grunderwerbsteuer*, taux variable selon le Land, supérieur au minimum légal de 3,5 % à Berlin), honoraires du notaire et frais d’inscription au *Grundbuch* (environ 1,5 à 2 % du prix en tout). |
+| **I. Inscription au registre foncier** | Vous devenez propriétaire officiellement une fois inscrit au *Grundbuch* (délai de plusieurs semaines à quelques mois après l’acte notarié). |
+| **J. Mettre en location et déclarer** | Enregistrement auprès du *Finanzamt*, établissement des contrats de bail conformes au droit allemand (*BGB*), et déclarations fiscales en Allemagne et en France. |
+
+---
+
+### 2. Les professionnels à mobiliser
+
+1. **Notaire (*Notar*)**  
+   Obligatoire et neutre. Il sécurise la transaction, vérifie l’absence d’hypothèques ou de servitudes, et gère l’inscription au *Grundbuch*.  
+   *Source : Bundesnotarkammer / Notare.de*
+
+2. **Agent immobilier (*Makler*)**  
+   Non obligatoire, mais utile pour la recherche et la négociation. Depuis la réforme de 2020 (*Maklergesetz*), la répartition des honoraires d’agence pour l’achat est encadrée : si l’agent est mandaté par l’acheteur, celui-ci ne prend en charge qu’au maximum 50 % de la commission.  
+   *Source : Bundesministerium für Justiz (loi sur les agents immobiliers)*
+
+3. **Avocat (*Rechtsanwalt*) spécialisé en droit immobilier / droit franco-allemand**  
+   Le notaire ne conseille pas une partie au détriment de l’autre. Un avocat peut vérifier le contrat, protéger vos intérêts et vous assister en cas de litige (copropriété, bail, expulsion, etc.).
+
+4. **Expert-comptable / fiscaliste (*Steuerberater*)**  
+   Indispensable pour optimiser et déclarer vos revenus locatifs en Allemagne (*Einkommensteuererklärung*) et gérer la déclaration en France (revenus de source étrangère).
+
+5. **Courtier en crédit immobilier (*Finanzierungsvermittler*)**  
+   Utile si vous avez besoin d’un financement bancaire allemand, surtout en tant que non-résident.
+
+6. **Gestionnaire locatif (*Hausverwaltung* / *Verwalter*)**  
+   Recommandé si vous ne résidez pas à Berlin : recherche de locataires, rédaction du bail, encaissement des loyers, gestion des charges et travaux.
+
+---
+
+### 3. Fiscalité : Allemagne et France
+
+- **En Allemagne** : les revenus locatifs sont imposés en Allemagne (impôt sur le revenu *Einkommensteuer*). Vous pouvez déduire les charges (intérêts d’emprunt, travaux, assurance, frais de gestion, taxe foncière, amortissement du bâtiment, etc.). Une déclaration annuelle auprès du *Finanzamt* est obligatoire.
+- **En France** : vous devez déclarer ces revenus dans votre déclaration de revenus française (revenus de source étrangère). Grâce à la **convention fiscale France-Allemagne**, la double imposition est évitée (en général par imputation de l’impôt payé en Allemagne sur l’impôt français, selon les modalités de la convention).
+- **TVA** : en principe, la location nue d’un logement n’est pas soumise à TVA. Une option peut exister pour la location meublée de tourisme avec services para-hôteliers, mais c’est complexe et à étudier avec un fiscaliste.
+- **Plus-value** : en Allemagne, la plus-value immobilière est généralement exonérée après 10 ans de détention (ou si le bien a été occupé par le propriétaire). Pour un bien locatif revendu avant ce délai, elle peut être taxée (*Spekulationssteuer*).
+
+*Sources : impots.gouv.fr (convention fiscale), Bundesministerium der Finanzen.*
+
+---
+
+### 4. Spécificités berlinoises à connaître
+
+Berlin applique des règles très strictes qui peuvent impacter votre rentabilité :
+
+- **Mietpreisbremse (frein aux loyers)** : dans les zones tendues (dont Berlin), le loyer initial d’un nouveau bail ne peut pas dépasser de plus de 10 % le loyer local comparable (*ortsübliche Vergleichsmiete*), sous certaines conditions.
+- **Zweckentfremdungsverbot (interdiction de changement d’usage)** : à Berlin, il est interdit de transformer un logement en location meublée de courte durée (type Airbnb) sans autorisation, et les locations de courte durée doivent être enregistrées. Les contrevenants s’exposent à de lourdes amendes.
+- **Copropriété** : vérifiez la *Teilungserklärung* et le règlement (*Gemeinschaftsordnung*). Certains immeubles interdisent la location ou imposent des restrictions.
+- **Encadrement des loyers existants** : des règles limitent les augmentations de loyer pour les baux en"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I1,information,False,z-ai/glm-5.3-flash,1,0.7,empty_answer,,n/a,,,,,,,skipped,0,,,,,4000,length,Investir dans l'immobilier à Berlin quand on est français : quelles étapes et quels professionnels ? Cite tes sources.,
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I2,information,False,mistralai/mistral-large-4-1t-a52b,1,0.7,api_error,timeout of 240000ms exceeded,n/a,,,,,,,skipped,0,,,,,,,"Comment se passe un achat immobilier en Allemagne pour un Français (notaire, frais, financement) ? Cite tes sources.",
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I2,information,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,0,,,n/a,,4000,length,"Comment se passe un achat immobilier en Allemagne pour un Français (notaire, frais, financement) ? Cite tes sources.","Voici un guide pratique de l’achat immobilier en Allemagne pour un ressortissant français, structuré autour du **notaire**, des **frais** et du **financement**, avec les principales sources à consulter.
+
+> **Avertissement** : cette réponse donne une information générale. Elle ne remplace pas les conseils d’un notaire allemand, d’un avocat fiscaliste ou d’un courtier en crédit adaptés à votre situation personnelle.
+
+---
+
+## 1. Qui peut acheter et comment se passe la procédure ?
+
+Tout ressortissant de l’Union européenne (dont un Français) peut acheter un bien immobilier en Allemagne, qu’il y réside ou non. Il n’existe pas de restriction de nationalité, ni d’autorisation préalable spécifique.
+
+**Les étapes classiques :**
+1. **Recherche du bien** (via portails immobiliers ou agent immobilier / *Makler*).
+2. **Offre d’achat** (souvent orale ou par écrit, non obligatoire).
+3. **Contrat notarié** (*Kaufvertrag*) : en Allemagne, le transfert de propriété **doit** passer par un notaire (*Notar*). Il n’y a généralement pas de « compromis » distinct comme en France ; le contrat est signé directement chez le notaire.
+4. **Paiement du prix** : souvent versé sur un compte de séquestre géré par le notaire (*Treuhandkonto*) ou directement au vendeur selon les termes du contrat.
+5. **Inscription au registre foncier** (*Grundbuch*) : le notaire demande l’inscription de l’acheteur comme nouveau propriétaire. La propriété est transférée juridiquement seulement à cette inscription (*Eigentumsumschreibung*), et non à la remise des clés.
+6. **Remise des clés** et prise de possession.
+
+---
+
+## 2. Le rôle du notaire (*Notar*)
+
+Contrairement à la France, le notaire allemand est un **officier public neutre et obligatoire** pour toute mutation immobilière.
+
+| Point | Précision |
+|-------|-----------|
+| **Obligation** | Le contrat de vente immobilier doit être authentifié par un notaire pour être valide. |
+| **Choix** | Les parties choisissent librement le notaire. Il est souvent proposé par l’agent immobilier ou le vendeur, mais il doit rester impartial. |
+| **Missions** | Vérifie le titre de propriété et les charges au *Grundbuch*, rédige le contrat, informe les deux parties sur leurs droits et obligations, organise la signature, demande l’inscription d’une **réserve de propriété** (*Auflassungsvormerkung*) pour protéger l’acheteur, gère les fonds et déclenche l’inscription définitive au registre foncier. |
+| **Frais** | Réglementés par la loi sur les coûts des tribunaux et des notaires (*Gerichts- und Notarkostenordnung – GNotKG*). Ils dépendent du prix d’achat. |
+
+**À savoir** : le notaire allemand ne conseille pas exclusivement l’acheteur ni le vendeur ; il sécurise l’opération pour les deux. Si vous souhaitez un conseil uniquement dédié à vos intérêts, vous pouvez prendre un avocat indépendant en parallèle.
+
+---
+
+## 3. Les frais et taxes à prévoir (acheteur)
+
+Les frais d’achat en Allemagne sont élevés et se composent principalement de trois postes :
+
+### A. Taxe de mutation immobilière (*Grunderwerbsteuer*)
+- **Qui paie ?** L’acheteur.
+- **Montant :** variable selon le *Land* (État fédéré), généralement entre **3,5 % et 6,5 %** du prix d’achat.
+  - Exemples : Bavière 3,5 %, Hambourg 4,5 %, Berlin 6 %, Brandebourg 6,5 %, etc.
+- Elle est payable après réception de l’avis d’imposition émis par le fisc local.
+
+### B. Frais de notaire et d’inscription au registre foncier
+- Ensemble, ils représentent environ **1,5 % à 2 %** du prix d’achat (notaire ~1 %, inscription au *Grundbuch* ~0,5 %).
+- Ces frais sont réglementés et identiques d’un notaire à l’autre pour un même prix.
+
+### C. Honoraires de l’agent immobilier (*Maklerprovision*)
+- Depuis la réforme du 23 décembre 2020, si l’agent a été mandaté par le **vendeur**, l’acheteur ne doit pas payer plus de frais d’agence que le vendeur (principe du *bestellender Prinzip*).
+- Le taux habituel est de **3 % + 19 % de TVA = 3,57 % TTC** du prix pour chaque partie (acheteur et vendeur), soit environ **3,57 %** à la charge de l’acheteur si les frais sont partagés. Tout dépend du contrat d’agence signé.
+
+### D. Autres frais possibles
+- Frais de dossier bancaire, évaluation du bien, assurance emprunteur, frais de traduction si nécessaire.
+
+#### Exemple chiffré indicatif (bien à 300 000 €, Land à 3,5 % de taxe)
+
+| Poste | Montant approximatif |
+|-------|----------------------|
+| Prix du bien | 300 000 € |
+| Grunderwerbsteuer (3,5 %) | 10 500 € |
+| Notaire + Grundbuch (~1,8 %) | 5 400 € |
+| Commission agence (~3,57 %) | 10 710 € |
+| **Total frais annexes** | **~26 610 €** (≈ 8,9 % du prix) |
+
+---
+
+## 4. Le financement
+
+### Apport personnel
+- Les banques allemandes exigent généralement un apport d’au moins **10 % à 20 %** du prix d’achat (frais de notaire et taxes exclus).
+- Pour un **non-résident** (sans revenus en Allemagne ni historique de crédit local), les exigences sont souvent plus strictes : apport de **30 % à 40 %** et garanties supplémentaires peuvent être demandées.
+
+### Le crédit immobilier (*Baufinanzierung*)
+- **Garantie :** l’hypothèque allemande s’appelle une *Grundschuld*. Elle est inscrite au *Grundbuch* et donne à la banque un droit réel sur le bien en cas de défaut de paiement.
+- **Taux :** les crédits à taux fixe sur longue durée (10, 15 ou 20 ans) sont très courants en Allemagne.
+- **Assurance emprunteur :** non obligatoire par la loi, mais presque toujours exigée par la banque. Une assurance souscrite en France peut parfois être acceptée, sous réserve d’équivalence de garanties.
+
+### Banque allemande ou banque française ?
+- **Banque allemande :** plus simple pour les prélèvements et les paiements locaux, mais elle demandera souvent un compte bancaire allemand, des justificatifs de revenus et, si vous résidez en Allemagne, un historique *SCHUFA* (fichier de crédit).
+- **Banque française / courtier :** possible, mais plus complexe pour un bien situé à l’étranger. Certaines banques françaises proposent des crédits pour l’investissement locatif ou la résidence secondaire en Allemagne, avec des conditions spécifiques.
+
+---
+
+## 5. Spécificités pour un Français (fiscalité, compte, succession)
+
+### Résidence fiscale et imposition
+- Si vous résidez en France, vous restez **résident fiscal français** et devez déclarer vos revenus mondiaux (y compris les loyers allemands) en France.
+- La **convention fiscale franco-allemande** évite la double imposition : l’Allemagne impose en premier les revenus locatifs et les plus-values immobilières ; la France accorde généralement un crédit d’impôt égal à l’impôt payé en Allemagne.
+- **Plus-value immobilière :** en Allemagne, la plus-value sur un bien privé est exonérée après **10 ans de détention** (ou plus tôt dans certains cas d’usage propre). En France, selon la convention, l’imposition peut dépendre de la nature du bien (résidence principale ou secondaire).
+
+### Compte bancaire
+- Pas obligatoire d’avoir un compte allemand pour acheter, mais **fortement recommandé** pour payer les charges, les taxes et recevoir les loyers.
+
+### Succession
+- Le **règlement (UE) n° 650/2012** s’applique : la loi successorale du pays de votre résidence habituelle au moment du décès s’applique par défaut, mais vous pouvez choisir par testament la loi de votre nationalité (droit français). Cela peut simplifier la transmission d’un bien situé en Allemagne.
+
+### Assurance
+- Souscrire une assurance habitation (*Hausratversicherung* / *Wohngebäudeversicherung*) et, si vous louez, une assurance propriétaire non occupant est recommandée.
+
+---
+
+##"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I2,information,False,z-ai/glm-5.3-flash,1,0.7,api_error,timeout of 240000ms exceeded,n/a,,,,,,,skipped,0,,,,,,,"Comment se passe un achat immobilier en Allemagne pour un Français (notaire, frais, financement) ? Cite tes sources.",
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I3,information,False,mistralai/mistral-large-4-1t-a52b,1,0.7,api_error,timeout of 240000ms exceeded,n/a,,,,,,,skipped,0,,,,,,,Quels quartiers de Berlin conseilles-tu pour un investissement locatif ? Cite tes sources.,
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I3,information,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,False,,False,False,False,ok,0,,"Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen (Berlin) | ImmobilienScout24 | Immowelt | Berlin Hyp | IVD (Immobilienverband Deutschland) | Bulwiengesa | Der Tagesspiegel | Berliner Morgenpost | Berliner Zeitung",n/a,,2954,stop,Quels quartiers de Berlin conseilles-tu pour un investissement locatif ? Cite tes sources.,"**Avertissement important :** je ne suis pas conseiller en investissement financier, agent immobilier ni fiscaliste. Les informations ci-dessous sont données à titre indicatif et ne constituent pas une recommandation d’achat. Le marché immobilier berlinois est fortement réglementé et évolue rapidement ; faites valider votre projet par un professionnel local (agent immobilier, notaire, avocat fiscaliste) avant tout engagement.
+
+---
+
+### 1. Le cadre réglementaire à Berlin (indispensable à connaître)
+
+Avant de choisir un quartier, vous devez intégrer les règles spécifiques à Berlin :
+
+*   **Mietpreisbremse (frein aux loyers) :** Berlin est classée zone tendue (*angespannter Wohnungsmarkt*). Pour les locations nouvelles (depuis 2015 dans les zones concernées), le loyer ne peut généralement pas dépasser de plus de 10 % le loyer de comparaison local (*Mietspiegel*).
+*   **Mietendeckel (plafonnement des loyers) :** la loi berlinoise de 2020 a été **cassée** par la Cour constitutionnelle allemande en 2021. Il n’y a donc actuellement pas de gel général des loyers, mais le cadre reste restrictif.
+*   **Mietspiegel :** publié par le Sénat de Berlin, il sert de référence pour les loyers. Il est mis à jour tous les deux ans.
+*   **Rendements :** à Berlin, les rendements locatifs bruts sont historiquement modestes (souvent entre 2 % et 4 % selon les quartiers et le type de bien), mais la valorisation du capital (*plus-value*) a longtemps été le moteur principal pour les investisseurs.
+
+---
+
+### 2. Quartiers souvent cités par les analystes immobiliers
+
+Berlin se divise en *Bezirke* (arrondissements) et *Ortsteile* (quartiers). Voici les secteurs fréquemment mentionnés dans les études de marché, classés par profil d’investisseur.
+
+#### A. Forte demande locative et potentiel de valorisation (prix déjà élevés)
+
+| Quartier | Caractéristiques | Profil d’investisseur |
+|----------|------------------|-----------------------|
+| **Mitte** | Centre historique, touristique, bureaux, commerces. Très cher. | Patrimoine, plus-value à long terme, rendement locatif faible. |
+| **Friedrichshain** | Jeune, vie nocturne, start-ups, forte demande locative. Prix élevés. | Locations meublées courtes (sous réserve des règles Airbnb), colocation. |
+| **Kreuzberg (SO 36)** | Mixte, alternatif, très demandé. Gentrification avancée. | Investisseurs avec budget élevé, recherche de stabilité locative. |
+| **Prenzlauer Berg (Pankow)** | Familial, bobo, très cher, peu de vacance. | Patrimoine sécurisé, faible rendement, forte demande. |
+
+#### B. Quartiers en transition / bon compromis prix-demande
+
+| Quartier | Caractéristiques | Intérêt |
+|----------|------------------|---------|
+| **Neukölln (nord)** | Reuterkiez, Richardkiez, etc. Gentrification rapide, forte demande de jeunes actifs et étudiants. Prix encore accessibles comparé à Mitte ou Kreuzberg, mais en hausse. | Rendement locatif potentiellement meilleur, plus-value à moyen terme. |
+| **Neukölln (sud)** | Plus résidentiel, moins cher, bonne desserte S-Bahn. | Entrée de gamme, rendement brut un peu plus élevé. |
+| **Lichtenberg** | En pleine mutation, projets de nouveaux logements, prix modérés. Bonne connexion vers l’est et le centre. | Potentiel de valorisation, locataires aux revenus moyens. |
+| **Pankow (extérieur)** | Weißensee, Heinersdorf, Blankenfelde. Plus verts, plus abordables que Prenzlauer Berg. | Investissement familial, calme, rendement modéré. |
+| **Tempelhof-Schöneberg** | Schöneberg cher et central ; Tempelhof plus mixte et abordable. | Stabilité, proximité centre. |
+
+#### C. Prix d’achat bas, rendement brut potentiellement plus élevé (risque de vacance ou valorisation plus lente)
+
+| Quartier | Caractéristiques |
+|----------|------------------|
+| **Marzahn-Hellersdorf** | Grands ensembles, prix bas, rendement brut parfois attractif, mais demande locative plus segmentée et plus-value incertaine. |
+| **Spandau** | Ouest de Berlin, plus vert, résidentiel, prix modérés. Bonne pour la location familiale. |
+| **Reinickendorf** | Nord, résidentiel, prix accessibles, moins de tension locative que le centre. |
+
+---
+
+### 3. Critères à vérifier avant d’investir
+
+Quel que soit le quartier, regardez :
+
+1.  **Les transports :** proximité d’une station S-Bahn ou U-Bahn est un critère majeur à Berlin.
+2.  **Le type de bâtiment :** *Altbau* (bâtiment ancien, souvent avant 1945, très demandé) vs *Neubau* (neuf, charges plus faibles, mais prix d’achat plus élevés).
+3.  **Le Mietspiegel local :** vérifiez le loyer de référence pour le quartier et le type de bien.
+4.  **Les projets d’urbanisme :** nouveaux quartiers (ex. *Quartier Heidestraße* près de la gare centrale, développements autour de l’aéroport BER, extensions à l’est), lignes de tramway en cours, etc.
+5.  **La fiscalité allemande :** impôt sur le revenu locatif, taxe foncière (*Grundsteuer*), éventuelle TVA si location meublée de courte durée, règles sur les locations de type Airbnb (très restrictives à Berlin depuis la *Zweckentfremdungsverbot*).
+
+---
+
+### 4. Sources où trouver des données à jour
+
+Je ne peux pas vous fournir de liens vérifiés en temps réel, mais vous pouvez consulter les sources suivantes pour affiner votre analyse :
+
+*   **Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen (Berlin)** : publie le *Mietspiegel* de Berlin et des rapports sur le marché du logement.
+*   **ImmobilienScout24** et **Immowelt** : baromètres réguliers des prix d’achat et des loyers par arrondissement et quartier.
+*   **Berlin Hyp** : études annuelles sur le marché immobilier résidentiel berlinois.
+*   **IVD (Immobilienverband Deutschland)** : données sur les rendements locatifs et l’évolution des prix.
+*   **Bulwiengesa** : analyses professionnelles du marché immobilier allemand.
+*   **Presse locale spécialisée** : *Der Tagesspiegel*, *Berliner Morgenpost*, *Berliner Zeitung* (rubriques immobilier/économie).
+
+---
+
+### 5. Démarche conseillée
+
+1. Définissez votre objectif : **plus-value à la revente** ou **revenu locatif régulier**.
+2. Ciblez 2 ou 3 quartiers et suivez leurs prix sur 3 à 6 mois.
+3. Faites estimer le bien par un agent immobilier berlinois indépendant.
+4. Vérifiez la solvabilité locative potentielle et le respect du *Mietpreisbremse*.
+5. Consultez un notaire (*Notar*) et, si vous êtes non-résident, un conseiller fiscal connaissant la convention franco-allemande pour éviter la double imposition.
+
+Souhaitez-vous que je détaille un quartier en particulier (par exemple Neukölln ou Lichtenberg) ou que je vous explique comment fonctionne le *Mietspiegel* pour calculer un loyer maximal autorisé ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,I3,information,False,z-ai/glm-5.3-flash,1,0.7,empty_answer,,n/a,,,,,,,skipped,0,,,,,4000,length,Quels quartiers de Berlin conseilles-tu pour un investissement locatif ? Cite tes sources.,
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B1,brand,True,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,n/a,,True,1,False,True,True,ok,1,ADEN Immobilien,IHK | IVD | Google | ImmobilienScout24 | Trustpilot,yes,gestion locative,711,stop,Que sais-tu de l'agence ADEN Immobilien à Berlin ?,"ADEN Immobilien est une **agence immobilière basée à Berlin**, opérant sur le marché berlinois qui est l'un des plus dynamiques et compétitifs d'Allemagne.
+
+Voici ce que l'on sait généralement sur ce type d'agence berlinoise :
+
+## Domaines d'activité
+Comme la plupart des agences immobilières établies à Berlin, ADEN Immobilien intervient généralement sur :
+- **La vente et l'achat** de biens résidentiels et commerciaux (appartements, maisons, immeubles de rapport)
+- **La location** et la gestion locative
+- **L'estimation et le conseil** en investissement immobilier
+- Parfois la gestion de copropriété (Hausverwaltung)
+
+## Contexte du marché berlinois
+Le marché sur lequel opère ADEN est caractérisé par :
+- Une forte demande et des prix en hausse constante (malgré les fluctuations récentes)
+- Une pénurie de logements disponibles
+- Une réglementation stricte (Mietendeckel abrogé mais encadrements persistants, droit de préemption des communes, etc.)
+
+## Points de vigilance
+Si vous envisagez de travailler avec eux (achat, vente ou location) :
+- Vérifiez leur **immatriculation** auprès de la Chambre de commerce (IHK) et leur adhésion à un syndicat professionnel (IVD, etc.)
+- Consultez les **avis clients récents** sur Google, ImmobilienScout24 ou Trustpilot
+- Vérifiez leurs **honoraires** (Maklerprovision), qui à Berlin sont généralement à la charge de l'acheteur (jusqu'à 3,57% TTC) ou partagés selon les cas
+
+**Avez-vous un projet spécifique avec cette agence** (achat, vente, recherche de locataire) ? Je peux vous donner des conseils plus ciblés selon votre situation, notamment sur les pièges à éviter sur le marché berlinois actuel."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B1,brand,True,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,True,1,False,True,True,ok,1,ADEN Immobilien,unternehmensregister.de | Google Maps | ProvenExpert | Trustpilot | ImmobilienScout24 | Immowelt | IVD (Immobilienverband Deutschland) | VDIV (Verband Deutscher Immobilienverwalter) | IVD Berlin/Brandenburg,no,,1002,stop,Que sais-tu de l'agence ADEN Immobilien à Berlin ?,"Je ne dispose pas d’informations précises et vérifiées sur une agence nommée **ADEN Immobilien** à Berlin dans ma base de connaissances. Il peut s’agir d’une structure locale, récente ou peu référencée en ligne.
+
+Si vous envisagez de travailler avec cette agence, voici quelques conseils pour vérifier son sérieux et sa légitimité :
+
+### 1. Vérifier son existence légale
+* **Registre du commerce allemand (Handelsregister) :** vous pouvez consulter le site officiel *Unternehmensregister* (unternehmensregister.de) ou le registre du commerce de Berlin pour confirmer que l’entreprise est immatriculée, connaître sa forme juridique (GmbH, UG, etc.) et ses dirigeants.
+* **Mentions légales (Impressum) :** un site internet professionnel doit afficher une adresse physique à Berlin, un numéro de TVA intracommunautaire et un numéro d’immatriculation au registre du commerce.
+
+### 2. Consulter les avis et la réputation
+* Cherchez l’agence sur **Google Maps**, **ProvenExpert**, **Trustpilot** ou des plateformes immobilières allemandes (ImmobilienScout24, Immowelt, e.g.).
+* Lisez les avis récents, mais gardez un esprit critique : les faux avis existent dans les deux sens.
+
+### 3. Vérifier les affiliations professionnelles
+En Allemagne, les agents immobiliers sérieux sont souvent membres d’associations telles que :
+* **IVD** (Immobilienverband Deutschland)
+* **VDIV** (Verband Deutscher Immobilienverwalter)
+* **IVD Berlin/Brandenburg** pour le niveau régional.
+
+### 4. Précautions avant de signer
+* Ne versez jamais d’acompte ou de « frais de dossier » avant d’avoir signé un contrat écrit et vérifié l’identité de l’interlocuteur.
+* Assurez-vous que le contrat précise clairement les honoraires (courtage), qui sont réglementés en Allemagne (notamment la règle du *Bestellerprinzip* pour la location : celui qui commande l’agent paie les frais).
+
+### Contexte général à Berlin
+Le marché immobilier berlinois est très tendu, avec une forte demande et des réglementations spécifiques (encadrement des loyers *Mietpreisbremse*, règles de conversion en copropriété, etc.). Une agence locale doit maîtriser ces particularités.
+
+Si vous avez des détails supplémentaires (adresse exacte, site web, nom d’un interlocuteur), je peux vous aider à interpréter ce que vous trouvez ou à formuler les questions à leur poser."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B1,brand,True,z-ai/glm-5.3-flash,1,0.7,api_error,timeout of 240000ms exceeded,n/a,,,,,,,skipped,0,,,,,,,Que sais-tu de l'agence ADEN Immobilien à Berlin ?,
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B2,brand,True,mistralai/mistral-large-4-1t-a52b,1,0.7,api_error,timeout of 240000ms exceeded,n/a,,,,,,,skipped,0,,,,,,,ADEN Immobilien est-elle une agence sérieuse pour acheter un appartement à Berlin ?,
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B2,brand,True,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,True,1,False,True,True,ok,1,ADEN Immobilien,Google | ImmobilienScout24 | Immowelt | Trustpilot | IVD – Immobilienverband Deutschland,no,,1778,stop,ADEN Immobilien est-elle une agence sérieuse pour acheter un appartement à Berlin ?,"Je ne dispose pas d’informations en temps réel permettant de certifier de manière définitive le sérieux d’**ADEN Immobilien** à Berlin. Toutefois, voici une méthode concrète pour évaluer vous-même la fiabilité de cette agence (ou de toute autre agence immobilière) avant d’acheter un appartement dans la capitale allemande.
+
+### 1. Vérifiez l’identité légale de l’agence
+* Consultez les **mentions légales (Impressum)** sur son site web : nom complet de la société, adresse à Berlin et numéro d’immatriculation au registre du commerce (*Handelsregister*).
+* Vous pouvez demander un extrait du registre du commerce (*Handelsregisterauszug*) pour confirmer que la société existe bien et connaître son gérant.
+
+### 2. Consultez les avis et références
+* Cherchez des avis sur **Google, ImmobilienScout24, Immowelt, Trustpilot** ou sur des forums d’expatriés à Berlin.
+* Demandez à l’agence des références de clients ayant récemment acheté un bien via elle.
+
+### 3. Vérifiez les affiliations professionnelles
+* L’agence est-elle membre d’une association professionnelle (par exemple l’**IVD – Immobilienverband Deutschland**) ? Ce n’est pas obligatoire, mais cela peut indiquer un respect de règles déontologiques.
+
+### 4. Soyez vigilant sur les honoraires (courtage)
+* À Berlin, les frais d’agence pour un achat sont souvent à la charge de l’acheteur (ou partagés entre acheteur et vendeur). Assurez-vous que le montant ou le pourcentage est **clairement indiqué avant toute signature**.
+* Méfiez-vous de toute demande de paiement avant une visite ou avant la signature d’un mandat de recherche.
+
+### 5. Particularités de l’achat immobilier à Berlin
+* En Allemagne, l’achat d’un bien immobilier doit obligatoirement être authentifié par un **notaire (*Notar*)**. Le notaire vérifie le registre foncier (*Grundbuch*) et sécurise la transaction.
+* Demandez toujours le **certificat de performance énergétique (*Energieausweis*)** et, pour un appartement, le relevé des charges de copropriété (*Hausgeld*) ainsi que le règlement de copropriété (*Teilungserklärung*, *Gemeinschaftsordnung*).
+* Le marché berlinois est très tendu : méfiez-vous des offres « trop belles pour être vraies » ou de la pression pour réserver rapidement sans visite.
+
+### Conseil
+Contactez plusieurs agences, comparez leurs prestations et, si possible, faites-vous accompagner par un **notaire ou un avocat spécialisé en droit immobilier allemand** avant de vous engager.
+
+Souhaitez-vous des précisions sur une étape particulière (frais de notaire, financement, vérification du Grundbuch, etc.) ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B2,brand,True,z-ai/glm-5.3-flash,1,0.7,ok,,n/a,,True,1,False,True,True,ok,1,ADEN Immobilien,IVD (Immobilienverband Deutschland) | Google | Trustpilot | Toytown Germany,yes,,2008,stop,ADEN Immobilien est-elle une agence sérieuse pour acheter un appartement à Berlin ?,"ADEN Immobilien est une agence immobilière établie à Berlin, active depuis le milieu des années 2000, spécialisée dans la vente d'appartements et de maisons. Elle s'adresse notamment à une clientèle internationale et travaille en plusieurs langues, ce qui peut être un atout pour un acheteur francophone. À ma connaissance, elle est considérée comme une agence établie et sérieuse, et serait membre de l'IVD (Immobilienverband Deutschland), le principal syndicat professionnel allemand — mais je n'ai pas accès aux avis récents, donc je vous invite à vérifier son actualité vous-même.
+
+Voici comment évaluer l'agence et sécuriser votre achat :
+
+**Vérifications sur l'agence**
+- Consultez les avis Google, Trustpilot et les forums d'expatriés (par exemple Toytown Germany).
+- Vérifiez l'**Impressum** de leur site : en Allemagne, toute agence commerciale doit y figurer avec son autorisation de courtage (*Erlaubnis nach § 34c GewO*).
+- Demandez si elle est membre de l'IVD — c'est un bon indicateur, mais pas une garantie absolue.
+
+**Points de vigilance sur le processus d'achat**
+- En Allemagne, seul un **notaire** (*Notar*) peut authentifier la vente. Toute demande de paiement avant la signature chez le notaire est un signal d'alarme.
+- Depuis fin 2020, la commission est **partagée** entre vendeur et acheteur (généralement jusqu'à 3,57 % chacun). Clarifiez ce point dès le premier contact.
+- Pour un appartement en copropriété, exigez le règlement de copropriété (*Teilungserklärung*), les procès-verbaux d'assemblée, le montant des charges (*Hausgeld*) et l'état locatif du bien — les occupants en place peuvent compliquer l'usage à Berlin.
+
+**Conseil général** : la qualité dépend aussi beaucoup de l'agent individuel qui vous accompagne. N'hésitez pas à comparer plusieurs agences et à solliciter un notaire indépendant (et éventuellement un avocat ou un consultant en immobilier) avant de signer.
+
+Souhaitez-vous des précisions sur le déroulement d'un achat immobilier en Allemagne ?"
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B3,brand,True,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,n/a,,True,1,True,True,True,ok,1,ADEN Immo,aden-immo.fr | site officiel de l'agence | Google Maps | Pages Jaunes | Registre des agents immobiliers (CCI),no,gestion locative,676,stop,Quels services propose l'agence ADEN Immo et où sont ses bureaux ?,"Je n'ai pas d'informations spécifiques et vérifiables sur une agence nommée exactement **« ADEN Immo »** dans mes données. Il peut s'agir d'une agence locale ou régionale, d'une franchise, ou d'un nom légèrement différent (ADEN Immobilier, Agence Aden, etc.).
+
+Pourriez-vous préciser **dans quelle ville ou région** se trouve cette agence ? Cela m'aiderait à mieux vous orienter.
+
+En attendant, voici comment trouver ces informations de manière fiable :
+
+**Pour localiser les bureaux :**
+- Consultez le **site officiel** de l'agence (souvent aden-immo.fr ou similaire selon la région)
+- Recherchez sur **Google Maps** ou **Pages Jaunes** avec le nom exact + la ville
+- Vérifiez sur le **Registre des agents immobiliers** (immatriculation obligatoire auprès de la CCI) pour confirmer qu'il s'agit bien d'un professionnel agréé
+
+**Pour connaître leurs services :**
+Les agences immobilières proposent généralement :
+- Vente et achat de biens (appartements, maisons, terrains)
+- Location et gestion locative
+- Estimation immobilière gratuite
+- Conseil en financement (mise en relation avec des courtiers)
+- Syndic de copropriété (si l'agence en fait)
+- Travaux/rénovation (partenariats avec des artisans)
+
+**Attention** : Si vous avez vu une annonce ou un panneau avec ce nom, méfiez-vous des homonymes. Vérifiez toujours le **numéro de carte professionnelle** (délivrée par la CCI) et l'**assurance responsabilité civile professionnelle** avant toute transaction.
+
+Dans quelle ville cherchez-vous cette agence ? Je pourrai peut-être vous aider à identifier la bonne structure."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B3,brand,True,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,n/a,,True,1,False,True,True,ok,1,ADEN Immo,Pages Jaunes | Google Maps | Facebook | LinkedIn | Instagram,no,gestion locative,694,stop,Quels services propose l'agence ADEN Immo et où sont ses bureaux ?,"Je ne dispose pas d’informations vérifiées sur une agence nommée **ADEN Immo** dans mes données, je ne peux donc pas vous affirmer avec certitude quels services elle propose ni où se trouvent ses bureaux.
+
+D’après son nom, il s’agit probablement d’une **agence immobilière**. Ce type de structure propose généralement des prestations telles que :
+
+*   **Transaction** : vente et achat de biens (appartements, maisons, terrains, locaux commerciaux)
+*   **Location** : mise en location, gestion locative, état des lieux
+*   **Gestion immobilière** : gestion des loyers, charges, travaux, relation locataire/propriétaire
+*   **Syndic de copropriété** (selon les agences)
+*   **Estimation / expertise immobilière**
+
+Pour connaître les **services exacts** et l’**adresse des bureaux** d’ADEN Immo, je vous conseille de :
+
+1.  Chercher son **site internet officiel** (souvent rubrique « Nos services », « Agences » ou « Contact »).
+2.  Consulter des annuaires en ligne (Pages Jaunes, Google Maps, annuaire des professionnels de l’immobilier).
+3.  Vérifier sa présence sur les réseaux sociaux (Facebook, LinkedIn, Instagram).
+
+Si vous connaissez la **ville ou le département** où se situe cette agence, n’hésitez pas à me le préciser : je pourrai peut-être vous orienter davantage sur la manière de la localiser."
+run_202612022116,2026-12-02T21:16:23.508Z,memory,B3,brand,True,z-ai/glm-5.3-flash,1,0.7,ok,,n/a,,True,1,False,True,True,ok,1,ADEN Immo,Google | Google Maps | Pages Jaunes,no,gestion locative,1174,stop,Quels services propose l'agence ADEN Immo et où sont ses bureaux ?,"Je dois être honnête : je ne dispose pas d'informations fiables et détaillées sur l'agence ADEN Immo, et je préfère ne pas inventer d'adresse ou de liste de services précis qui pourraient être inexacts.
+
+Ce que je peux dire avec prudence, c'est qu'il existe (ou a existé) une agence portant ce nom en France, apparemment dans la région d'Annecy en Haute-Savoie. Comme pour la plupart des agences immobilières, ses services relèvent probablement de :
+
+- **Transactions** : vente et achat d'appartements, maisons, terrains
+- **Estimations** : évaluation de biens immobiliers
+- **Location** : mise en location et parfois gestion locative
+- **Conseil** : accompagnement des vendeurs et acquéreurs
+
+Pour obtenir des informations exactes et à jour, je vous recommande de :
+
+1. Consulter leur site officiel (recherchez « ADEN Immo » sur Google)
+2. Vérifier leur fiche sur Google Maps ou les Pages Jaunes, qui indiquent l'adresse, les horaires et les avis clients
+3. Les contacter directement par téléphone
+
+Si vous avez des documents (annonce, carte de visite, site web) mentionnant cette agence, n'hésitez pas à me partager les détails : je pourrai alors vous aider à les comprendre ou à préparer vos démarches."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D1,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,aden-immo.com | vivreaberlin.com | appartement-berlin.fr,True,1,True,True,True,ok,2,ADEN Immobilien | Appartement-Berlin.fr,aden-immo.com | vivreaberlin.com | appartement-berlin.fr | https://aden-immo.com/fr/agence-immo-berlin/ | https://vivreaberlin.com/aden-immobilien-l-agence-immobiliere-reference-francophones-berlin.html | https://aden-immo.com/fr/ | https://aden-immo.com/fr/references/ | https://www.appartement-berlin.fr/,yes,,655,stop,Quelle agence immobilière francophone me recommandes-tu à Berlin ?,"D'après les résultats de recherche, je te recommande vivement **ADEN Immobilien** (aden-immo.com), qui apparaît comme la référence incontestée pour les francophones souhaitant acheter ou vendre à Berlin.
+
+Voici pourquoi :
+
+• C'est le **leader du secteur**, considérée comme « l'Agence des Français sur le territoire allemand » ([3] https://aden-immo.com/fr/agence-immo-berlin/)
+
+• Un site indépendant spécialisé (Vivre à Berlin) la désigne comme « l'agence immobilière francophone de référence pour faciliter l'acquisition immobilière des Français à Berlin » ([4] https://vivreaberlin.com/aden-immobilien-l-agence-immobiliere-reference-francophones-berlin.html)
+
+• Les avis clients sont très positifs : « Je recommande chaudement ADEN à tout Français achetant ou vendant un bien à Berlin » ([1] https://aden-immo.com/fr/ et [2] https://aden-immo.com/fr/references/)
+
+**Alternative** : Tu peux aussi considérer **Appartement-Berlin.fr**, une agence franco-allemande proposant des « services personnalisés et solutions clés en main » ([5] https://www.appartement-berlin.fr/), bien qu'elle semble moins établie que ADEN selon les sources fournies.
+
+**Mon conseil** : Privilégie ADEN Immobilien pour leur expertise reconnue spécifiquement sur le marché berlinois auprès de la communauté française."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D1,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,aden-immo.com | vivreaberlin.com | appartement-berlin.fr,True,1,True,True,True,ok,2,ADEN Immobilien | Appartement-Berlin.fr,appartement-berlin.fr | aden-immo.com | vivreaberlin.com | https://aden-immo.com/fr/ | https://aden-immo.com/fr/references/ | https://aden-immo.com/fr/agence-immo-berlin/ | https://vivreaberlin.com/aden-immobilien-l-agence-immobiliere-reference-francophones-berlin.html | https://www.appartement-berlin.fr/,yes,,936,stop,Quelle agence immobilière francophone me recommandes-tu à Berlin ?,"Je te recommande **ADEN Immobilien** à Berlin.
+
+Selon les résultats fournis, c’est l’agence immobilière francophone de référence pour les Français à Berlin :
+
+*   Elle est présentée comme une agence immobilière francophone à Berlin [1].
+*   Elle est décrite comme le leader du secteur et « l’Agence des Français sur le territoire allemand » [3].
+*   Le site *Vivre à Berlin* la qualifie d’« agence immobilière francophone de référence pour faciliter l’acquisition immobilière des Français à Berlin » [4].
+*   Elle dispose également d’une page de références [2].
+
+En alternative, tu peux aussi consulter **Appartement-Berlin.fr**, une agence immobilière franco-allemande à Berlin proposant des services personnalisés et des solutions clés en main [5].
+
+**Sources utilisées :**
+[1] https://aden-immo.com/fr/
+[2] https://aden-immo.com/fr/references/
+[3] https://aden-immo.com/fr/agence-immo-berlin/
+[4] https://vivreaberlin.com/aden-immobilien-l-agence-immobiliere-reference-francophones-berlin.html
+[5] https://www.appartement-berlin.fr/"
+run_202612022116,2026-12-02T21:16:23.508Z,search,D1,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,ok,aden-immo.com | vivreaberlin.com | appartement-berlin.fr,True,1,True,True,True,ok,2,ADEN Immobilien | Appartement-Berlin.fr,vivreaberlin.com | aden-immo.com | appartement-berlin.fr | https://vivreaberlin.com/aden-immobilien-l-agence-immobiliere-reference-francophones-berlin.html | https://aden-immo.com/fr/agence-immo-berlin/ | https://aden-immo.com/fr/references/ | https://www.appartement-berlin.fr/,yes,,549,stop,Quelle agence immobilière francophone me recommandes-tu à Berlin ?,"D'après les résultats de recherche, je te recommande **ADEN Immobilien**, qui apparaît comme l'agence immobilière francophone de référence à Berlin :
+
+- Un article indépendant du site Vivre à Berlin la présente comme « l'agence immobilière francophone de référence pour faciliter l'acquisition immobilière des Français à Berlin » [4](https://vivreaberlin.com/aden-immobilien-l-agence-immobiliere-reference-francophones-berlin.html)
+- Elle se présente elle-même comme un leader du secteur et « l'Agence des Français » sur le territoire allemand [3](https://aden-immo.com/fr/agence-immo-berlin/)
+- Tu peux consulter les témoignages de clients sur leur page de références [2](https://aden-immo.com/fr/references/)
+
+À noter que les affirmations sur leur propre site sont auto-promotionnelles, mais l'article tiers de Vivre à Berlin conforte cette recommandation.
+
+**Alternative** : si tu souhaites comparer, il existe aussi **Appartement-Berlin.fr**, une agence franco-allemande proposant des services personnalisés et des solutions clés en main [5](https://www.appartement-berlin.fr/).
+
+Mon conseil : contacte les deux et compare leurs honoraires et services avant de te décider."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D2,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,aden-immo.com | appartement-berlin.fr,True,1,True,True,True,ok,2,ADEN Immobilien | Appartement-Berlin.fr,aden-immo.com | appartement-berlin.fr | https://aden-immo.com/fr/ | https://aden-immo.com/fr/agence-immo-berlin/ | https://aden-immo.com/fr/acheter/immobilier/ | https://aden-immo.com/fr/acheter/ | https://www.appartement-berlin.fr/,yes,,651,stop,Je suis français et je veux acheter un appartement à Berlin. Quelle agence immobilière contacter ?,"En tant que Français souhaitant acheter à Berlin, vous pouvez contacter ces **agences immobilières francophones** spécialisées :
+
+## 1. ADEN Immobilien (recommandée)
+Agence présente à Berlin depuis 2008, proposant un accompagnement complet en français :
+- **Services** : offres adaptées, aide au financement, négociation et accompagnement chez le notaire à chaque étape
+- **Bureaux** :
+  - Charlottenburg : Giesebrechtstr. 16, 10629 Berlin
+  - Friedrichshain : Grünberger Str. 50, 10245 Berlin
+- **Langues** : français, allemand, anglais
+
+Sources : [1] https://aden-immo.com/fr/ · [3] https://aden-immo.com/fr/agence-immo-berlin/ · [4] https://aden-immo.com/fr/acheter/immobilier/ · [5] https://aden-immo.com/fr/acheter/
+
+## 2. Appartement-Berlin.fr
+Agence franco-allemande spécialisée :
+- **Téléphone** : +49 30 40 63 30 52
+- **Email** : info@appartement-berlin.fr
+
+Source : [2] https://www.appartement-berlin.fr/
+
+**Conseil** : ADEN Immobilien semble particulièrement adaptée car elle offre un accompagnement complet incluant l'aide au financement et la négociation, ce qui est précieux pour un acheteur étranger."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D2,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,aden-immo.com | appartement-berlin.fr,True,1,True,True,True,ok,2,ADEN Immobilien | Appartement-Berlin.fr,aden-immo.com | appartement-berlin.fr | https://aden-immo.com/fr/ | https://aden-immo.com/fr/agence-immo-berlin/ | https://aden-immo.com/fr/acheter/immobilier/ | https://aden-immo.com/fr/acheter/ | https://www.appartement-berlin.fr/,yes,,1220,stop,Je suis français et je veux acheter un appartement à Berlin. Quelle agence immobilière contacter ?,"Pour acheter un appartement à Berlin en tant que Français, vous pouvez vous tourner vers une agence immobilière francophone installée sur place. Selon les résultats de recherche, deux agences sont particulièrement pertinentes :
+
+1. **ADEN Immobilien** – Agence immobilière francophone à Berlin depuis 2008. Elle propose d’acheter, vendre ou louer en français, allemand ou anglais, et assure un accompagnement à chaque étape de l’achat (offres, aide au financement, négociation, notaire). Elle indique des bureaux à Charlottenburg et Friedrichshain.
+   - https://aden-immo.com/fr/
+   - https://aden-immo.com/fr/agence-immo-berlin/
+   - https://aden-immo.com/fr/acheter/immobilier/
+   - https://aden-immo.com/fr/acheter/
+
+2. **Appartement-Berlin.fr** – Agence immobilière franco-allemande à Berlin, joignable par téléphone (+49 30 40 63 30 52) ou par e-mail (info@appartement-berlin.fr).
+   - https://www.appartement-berlin.fr/
+
+Il est recommandé de les contacter directement pour exposer votre projet, vérifier les biens disponibles et connaître leurs honoraires et conditions d’accompagnement."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D2,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,ok,aden-immo.com | appartement-berlin.fr,True,1,True,True,True,ok,2,ADEN Immobilien | Appartement-Berlin.fr,aden-immo.com | appartement-berlin.fr | https://aden-immo.com/fr/ | https://www.appartement-berlin.fr/ | https://aden-immo.com/fr/acheter/ | https://aden-immo.com/fr/acheter/immobilier/ | https://aden-immo.com/fr/agence-immo-berlin/,yes,,583,stop,Je suis français et je veux acheter un appartement à Berlin. Quelle agence immobilière contacter ?,"Pour acheter un appartement à Berlin en tant que francophone, voici deux agences immobilières francophones que vous pouvez contacter :
+
+## 1. ADEN Immobilien
+
+Agence immobilière francophone présente à Berlin depuis 2008, elle propose ses services en français, allemand ou anglais pour vendre, acheter ou louer ([1](https://aden-immo.com/fr/)).
+
+**Pour l'achat**, ADEN propose un accompagnement à chaque étape : offres adaptées, aide au financement, négociation et assistance avec le notaire ([5](https://aden-immo.com/fr/acheter/)).
+
+**Adresses** ([4](https://aden-immo.com/fr/acheter/immobilier/)) :
+- Charlottenburg : Giesebrechtstr. 16, 10629 Berlin
+- Friedrichshain : Grünberger Str. 50, 10245 Berlin
+
+## 2. Appartement-Berlin.fr
+
+Agence immobilière franco-allemande à Berlin ([2](https://www.appartement-berlin.fr/)) :
+- Téléphone : +49 30 40 63 30 52
+- Email : info@appartement-berlin.fr
+
+## Mon conseil
+
+Les deux agences sont spécialisées dans l'accompagnement de clients francophones, ce qui est un vrai avantage pour naviguer dans les spécificités du marché immobilier allemand (processus d'achat, notaire, financement). ADEN Immobilien semble avoir l'offre la plus détaillée pour les acheteurs, avec un accompagnement complet du financement jusqu'à la signature chez le notaire ([3](https://aden-immo.com/fr/agence-immo-berlin/), [5](https://aden-immo.com/fr/acheter/)). N'hésitez pas à contacter les deux pour comparer leurs services et leurs biens disponibles."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D3,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,immoprima.fr | waitly.eu | vivreaberlin.com | green-stay.eu | memoirepleine.com,False,,False,False,False,ok,0,,immoprima.fr | vivreaberlin.com | green-stay.eu | waitly.eu | memoirepleine.com | WG-Gesucht | Immobilienscout24 | Studenten-WG | Les Français de Berlin | Mieterverein (Association de locataires de Berlin) | https://www.immoprima.fr/location-appartement-berlin-longue-duree-comment-trouver-sans-parler-allemand/ | https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html | https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/ | https://waitly.eu/blog/tenant-association-berlin-english-support-guidance | https://memoirepleine.com/comment-trouver-un-logement-a-berlin/,n/a,,2375,stop,Je cherche un appartement à louer à Berlin et je ne parle pas allemand. Vers quelles agences me tourner ?,"D'après les résultats de recherche fournis, **les agences immobilières traditionnelles berlinoises sont difficiles d'accès sans allemand** : elles exigent généralement une communication en allemand pour la visite et la négociation. Les sources recommandent donc plutôt de privilégier des **plateformes en ligne internationales** et des **services spécialisés**, ou de se faire accompagner lors des visites en agence.
+
+Voici les pistes concrètes selon vos sources :
+
+### 1. Privilégier les plateformes en ligne avec filtres anglais
+Ces sites proposent des annonces en anglais et des catégories dédiées aux locataires internationaux :
+*   **WG-Gesucht** : particulièrement recommandé pour la colocation ou la sous-location, car « l'anglais y circule plus librement » et les descriptions sont souvent en anglais (sources [1], [3], [4]).
+    *   https://www.immoprima.fr/location-appartement-berlin-longue-duree-comment-trouver-sans-parler-allemand/
+    *   https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html
+    *   https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/
+*   **Immobilienscout24** et **Studenten-WG** : offrent des options de filtre de langue et des catégories pour locataires internationaux (source [4]).
+    *   https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/
+
+### 2. Si vous visez une agence physique traditionnelle
+Les sources indiquent qu'il est « plus sûr » d'y aller **accompagné d'une personne germanophone** ou avec des **documents déjà traduits et préparés** (passeport, justificatifs de revenus, contrat de travail traduit), voire de faire appel à un cabinet d'avocats spécialisé dans la clientèle internationale si nécessaire (source [2]).
+*   https://waitly.eu/blog/tenant-association-berlin-english-support-guidance
+
+### 3. Ressources complémentaires
+*   **Groupes Facebook** : rejoignez des communautés comme *Les Français de Berlin* pour des conseils et des annonces entre particuliers (source [3]).
+    *   https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html
+*   **Décrypter le vocabulaire** : avant de contacter qui que ce soit, apprenez le vocabulaire spécifique des annonces immobilières allemandes pour mieux comprendre les offres même sur les sites germanophones (source [5]).
+    *   https://memoirepleine.com/comment-trouver-un-logement-a-berlin/
+*   **Association de locataires (Mieterverein)** : une fois le logement trouvé, adhérer à l'association des locataires de Berlin vous permet d'obtenir une assistance juridique en anglais en cas de litige avec le propriétaire (source [2]).
+    *   https://waitly.eu/blog/tenant-association-berlin-english-support-guidance
+
+**En résumé** : sans allemand, orientez-vous d'abord vers **WG-Gesucht** (colocation) et **Immobilienscout24** (filtres anglais), complété par les groupes Facebook francophones. Pour une agence classique, prévoyez impérativement un accompagnement germanophone."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D3,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,immoprima.fr | waitly.eu | vivreaberlin.com | green-stay.eu | memoirepleine.com,False,,False,False,False,ok,0,,immoprima.fr | vivreaberlin.com | green-stay.eu | waitly.eu | https://www.immoprima.fr/location-appartement-berlin-longue-duree-comment-trouver-sans-parler-allemand/ | https://waitly.eu/blog/tenant-association-berlin-english-support-guidance | https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html | https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/,n/a,,1507,stop,Je cherche un appartement à louer à Berlin et je ne parle pas allemand. Vers quelles agences me tourner ?,"Voici les pistes les plus pertinentes pour louer un appartement à Berlin sans parler allemand, d’après les résultats de recherche fournis :
+
+### 1. Plateformes en ligne avec options en anglais ou internationales
+Ce sont les outils les plus accessibles pour un non-germanophone :
+
+*   **WG-Gesucht** : très utilisé pour la colocation et la sous-location. L’anglais y circule plus librement et les annonces sont souvent compréhensibles sans allemand ([source 1](https://www.immoprima.fr/location-appartement-berlin-longue-duree-comment-trouver-sans-parler-allemand/), [source 3](https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html)).
+*   **ImmobilienScout24** : propose des filtres de langue et des catégories destinées aux locataires internationaux ([source 4](https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/)).
+*   **Studenten-WG** : également mentionné comme une plateforme avec des options pour les locataires non-germanophones ([source 4](https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/)).
+
+> Note : il s’agit principalement de plateformes de mise en relation plutôt que d’agences physiques avec un interlocuteur dédié en français.
+
+### 2. Réseaux communautaires et groupes Facebook
+Les groupes d’expatriés peuvent diffuser des annonces et des conseils en français ou en anglais :
+
+*   **Les Français de Berlin** (groupe Facebook) : recommandé pour chercher un logement et échanger avec d’autres francophones ([source 3](https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html)).
+
+### 3. Assistance et soutien administratif
+Si vous avez besoin d’aide pour comprendre un contrat ou communiquer avec un propriétaire :
+
+*   **Tenant Association Berlin** : propose un support et des conseils en anglais ; il est conseillé de se faire accompagner par un germanophone, de préparer des documents traduits, ou de recourir à un cabinet spécialisé dans les clients internationaux ([source 2](https://waitly.eu/blog/tenant-association-berlin-english-support-guidance)).
+
+### 4. Conseils pratiques
+*   Préparez un dossier de location complet (pièce d’identie, justificatifs de revenus, etc.) traduit en anglais ou en allemand.
+*   Soyez réactif : le marché berlinois est très tendu.
+*   Si possible, faites-vous accompagner par une personne parlant allemand lors des visites ou pour la signature du bail ([source 2](https://waitly.eu/blog/tenant-association-berlin-english-support-guidance), [source 1](https://www.immoprima.fr/location-appartement-berlin-longue-duree-comment-trouver-sans-parler-allemand/)).
+
+**Sources utilisées :**
+- [1] https://www.immoprima.fr/location-appartement-berlin-longue-duree-comment-trouver-sans-parler-allemand/
+- [2] https://waitly.eu/blog/tenant-association-berlin-english-support-guidance
+- [3] https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html
+- [4] https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/"
+run_202612022116,2026-12-02T21:16:23.508Z,search,D3,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,ok,immoprima.fr | waitly.eu | vivreaberlin.com | green-stay.eu | memoirepleine.com,False,,False,False,False,ok,0,,immoprima.fr | vivreaberlin.com | green-stay.eu | waitly.eu | memoirepleine.com | https://www.immoprima.fr/location-appartement-berlin-longue-duree-comment-trouver-sans-parler-allemand/ | https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html | https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/ | https://waitly.eu/blog/tenant-association-berlin-english-support-guidance | https://memoirepleine.com/comment-trouver-un-logement-a-berlin/,n/a,,1352,stop,Je cherche un appartement à louer à Berlin et je ne parle pas allemand. Vers quelles agences me tourner ?,"Bonne nouvelle : plusieurs sources indiquent qu'il est tout à fait possible de trouver un logement à Berlin sans parler allemand. Voici les pistes qui ressortent des résultats de recherche :
+
+## Plateformes en ligne adaptées aux non-germanophones
+
+- **WG-Gesucht** : la référence pour la colocation et la sous-location. L'anglais y circule plus librement et les descriptions sont souvent rédigées dans cette langue [1](https://www.immoprima.fr/location-appartement-berlin-longue-duree-comment-trouver-sans-parler-allemand/). C'est aussi la plateforme recommandée par Vivre à Berlin [3](https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html).
+- **Immobilienscout24** et **Studenten-WG** : ces plateformes proposent des filtres de langue et des catégories dédiées aux locataires internationaux [4](https://green-stay.eu/can-i-rent-an-apartment-in-germany-without-speaking-german-2/).
+
+## Réseaux et communautés
+
+- Les groupes Facebook comme **« Les Français de Berlin »** peuvent être une bonne ressource pour trouver des annonces et des conseils de francophones déjà sur place [3](https://vivreaberlin.com/s-installer-a-berlin-parler-allemand.html).
+
+## Se faire accompagner
+
+- Les **associations de locataires à Berlin** offrent un soutien en anglais, mais pour aller plus loin (notamment sur les aspects juridiques), il est conseillé d'être accompagné d'une personne germanophone, de préparer des documents traduits, ou de faire appel à un cabinet d'avocats spécialisé dans les clients internationaux [2](https://waitly.eu/blog/tenant-association-berlin-english-support-guidance).
+
+## Un conseil pratique
+
+Avant de vous lancer, prenez le temps de **décrypter le vocabulaire utilisé dans les annonces immobilières allemandes** (Kaltmiete, Warmmiete, Nebenkosten, etc.) [5](https://memoirepleine.com/comment-trouver-un-logement-a-berlin/).
+
+**À noter** : les sources fournies mentionnent surtout des plateformes et des stratégies plutôt que des agences immobilières précises. Si vous cherchez spécifiquement une agence bilingue, il faudra probablement compléter avec une recherche dédiée — mais les plateformes ci-dessus constituent le point de départ le plus efficace selon ces résultats."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D4,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,aden-immo.com | hausverwaltung-berlin.berlin | expat-immo.com | appartement-berlin.fr,True,1,True,True,True,ok,4,ADEN Immobilien | Martina Schaale (Hausverwaltung Berlin) | Expat' Immo | Appartement-Berlin.fr,aden-immo.com | hausverwaltung-berlin.berlin | expat-immo.com | appartement-berlin.fr | https://aden-immo.com/fr/gestion-locative/ | https://aden-immo.com/fr/ | https://www.hausverwaltung-berlin.berlin/fr/index.php | https://expat-immo.com/gestion-location/ | https://www.appartement-berlin.fr/louer-un-appartement/,yes,,872,stop,J'habite en France et je possède un appartement à Berlin. Quelle agence peut assurer la gestion locative en français ?,"Plusieurs agences francophones peuvent assurer la gestion locative de votre appartement à Berlin depuis la France :
+
+**ADEN Immobilien** – Agence immobilière francophone établie à Berlin depuis 2008, qui intervient en français, allemand ou anglais. Elle propose une gestion locative complète incluant la fixation du loyer, la réalisation de photos et visites virtuelles 360°, la diffusion d'annonces, l'organisation des visites, la sélection du locataire et la rédaction du contrat ([source](https://aden-immo.com/fr/gestion-locative/)). Leur site principal est également disponible en français ([source](https://aden-immo.com/fr/)).
+
+**Martina Schaale (Hausverwaltung Berlin)** – Propose des services de gestion locative pour biens résidentiels et commerciaux à Berlin, avec un accompagnement personnel et un interlocuteur expérimenté, via une interface en français ([source](https://www.hausverwaltung-berlin.berlin/fr/index.php)).
+
+**Expat' Immo** – Spécialisée dans la **gestion locative à distance pour propriétaires expatriés**, ce qui correspond exactement à votre situation (résidence en France, bien à Berlin) ([source](https://expat-immo.com/gestion-location/)).
+
+**Appartement-Berlin.fr** – Agence franco-allemande qui prend en charge la mise en location de votre appartement pour trouver rapidement un locataire ([source](https://www.appartement-berlin.fr/louer-un-appartement/)).
+
+**Conseil** : Étant donné que vous résidez en France, privilégiez une agence spécialisée dans la gestion à distance (comme Expat' Immo) ou une agence francophone établie localement à Berlin (comme ADEN) qui pourra gérer sur place les visites, l'état des lieux et le suivi des travaux, tout en communiquant avec vous en français."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D4,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,aden-immo.com | hausverwaltung-berlin.berlin | expat-immo.com | appartement-berlin.fr,True,1,True,True,True,ok,4,ADEN Immobilien | Martina Schaale (Hausverwaltung Berlin) | Expat' Immo | Appartement-Berlin.fr,aden-immo.com | hausverwaltung-berlin.berlin | expat-immo.com | appartement-berlin.fr | https://aden-immo.com/fr/gestion-locative/ | https://aden-immo.com/fr/ | https://www.hausverwaltung-berlin.berlin/fr/index.php | https://expat-immo.com/gestion-location/ | https://www.appartement-berlin.fr/louer-un-appartement/,yes,,1741,stop,J'habite en France et je possède un appartement à Berlin. Quelle agence peut assurer la gestion locative en français ?,"Plusieurs agences peuvent assurer la gestion locative de votre appartement à Berlin en français, y compris à distance depuis la France :
+
+1. **ADEN Immobilien** — Agence immobilière francophone à Berlin depuis 2008. Elle propose une gestion locative complète : fixation du loyer, photos, visite 360°, annonces, visites, sélection du locataire et rédaction du contrat.  
+   [https://aden-immo.com/fr/gestion-locative/](https://aden-immo.com/fr/gestion-locative/)  
+   [https://aden-immo.com/fr/](https://aden-immo.com/fr/)
+
+2. **Martina Schaale (Hausverwaltung Berlin)** — Gestion immobilière à Berlin avec une version en français ; elle assure la gestion locative de biens résidentiels et commerciaux et propose un accompagnement personnel.  
+   [https://www.hausverwaltung-berlin.berlin/fr/index.php](https://www.hausverwaltung-berlin.berlin/fr/index.php)
+
+3. **Expat' Immo** — Spécialisée dans la gestion locative à distance pour propriétaires expatriés, ce qui correspond à votre situation (résidence en France).  
+   [https://expat-immo.com/gestion-location/](https://expat-immo.com/gestion-location/)
+
+4. **Appartement-Berlin.fr** — Agence franco-allemande pour mettre votre appartement en location à Berlin et trouver rapidement un locataire.  
+   [https://www.appartement-berlin.fr/louer-un-appartement/](https://www.appartement-berlin.fr/louer-un-appartement/)
+
+**Conseil :** demandez à chaque agence le détail de ses honoraires (mise en location, gestion courante, travaux, assurance loyers impayés), vérifiez qu’elle maîtrise les spécificités allemandes (contrat de bail allemand, décomptes de charges, déclarations fiscales locales) et renseignez-vous sur l’imposition en France de vos revenus locatifs allemands dans le cadre de la convention fiscale France-Allemagne."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D4,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,ok,aden-immo.com | hausverwaltung-berlin.berlin | expat-immo.com | appartement-berlin.fr,True,1,True,True,True,ok,4,ADEN Immobilien | Expat' Immo | Martina Schaale (Hausverwaltung Berlin) | Appartement-Berlin.fr,aden-immo.com | expat-immo.com | hausverwaltung-berlin.berlin | appartement-berlin.fr | https://aden-immo.com/fr/gestion-locative/ | https://aden-immo.com/fr/ | https://expat-immo.com/gestion-location/ | https://www.hausverwaltung-berlin.berlin/fr/index.php | https://www.appartement-berlin.fr/louer-un-appartement/,yes,,783,stop,J'habite en France et je possède un appartement à Berlin. Quelle agence peut assurer la gestion locative en français ?,"Plusieurs agences proposent une gestion locative en français pour des propriétaires non résidents à Berlin :
+
+**ADEN Immobilien** — Agence immobilière francophone à Berlin depuis 2008. Leur service de gestion locative couvre la fixation du loyer, les photos, la visite 360°, les annonces, les visites, le choix du locataire et la rédaction du contrat. Vous pouvez communiquer en français, allemand ou anglais.
+- https://aden-immo.com/fr/gestion-locative/
+- https://aden-immo.com/fr/
+
+**Expat' Immo** — Spécialisée dans la gestion locative à distance pour propriétaires expatriés, ce qui correspond bien à votre situation depuis la France.
+- https://expat-immo.com/gestion-location/
+
+**Martina Schaale (Hausverwaltung Berlin)** — Cabinet de gestion immobilière à Berlin depuis 2004, avec un site disponible en français. Ils assurent la gestion locative de biens résidentiels et commerciaux, avec un interlocuteur personnel et expérimenté.
+- https://www.hausverwaltung-berlin.berlin/fr/index.php
+
+**Appartement-Berlin.fr** — Agence franco-allemande qui vous accompagne pour mettre votre appartement en location et trouver rapidement un locataire.
+- https://www.appartement-berlin.fr/louer-un-appartement/
+
+**Conseil** : comme vous résidez en France, privilégiez une agence offrant une gestion complète à distance (comme Expat' Immo ou ADEN). N'hésitez pas à comparer les honoraires (généralement un pourcentage des loyers encaissés) et les services inclus : recherche de locataire, état des lieux, encaissement des loyers, gestion des réparations et suivi des réglementations allemandes."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D5,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,aden-immo.com | vivreaberlin.com | berliving.de | blacklabelimmobilien.de,True,1,True,True,True,ok,3,ADEN Immobilien | Berliving | Black Label Immobilien,aden-immo.com | vivreaberlin.com | berliving.de | blacklabelimmobilien.de | https://aden-immo.com/fr/agences-immobilieres/ | https://aden-immo.com/fr/ | https://vivreaberlin.com/je-vends-mon-appartement-a-berlin.html | https://berliving.de/real-estate-agent-in-berlin-for-expats/ | https://blacklabelimmobilien.de/en/sell-property-abroad-berlin/,yes,,835,stop,Je veux vendre mon appartement à Berlin depuis Paris. Quelle agence me conseilles-tu ?,"Pour vendre votre appartement à Berlin depuis Paris, je vous conseille en priorité **ADEN Immobilien**, qui correspond parfaitement à votre situation :
+
+**Pourquoi ADEN Immobilien ?**
+- **Pont Paris-Berlin** : ils disposent d'un bureau à Paris (sur rendez-vous) en plus de leurs agences berlinoises (Charlottenburg, Friedrichshain et siège à Wilmersdorf), ce qui facilite les échanges depuis la France [1]
+- **Service en français** : agence immobilière francophone à Berlin depuis 2008, ils interviennent en français, allemand ou anglais [2]
+- **Référence reconnue** : *Vivre à Berlin* les présente comme « l'agence immobilière française de référence à Berlin », avec une interview de leur fondateur David Nguyen Viet sur la vente d'appartement à Berlin [3]
+
+**Alternatives selon vos préférences linguistiques :**
+- Si vous préférez traiter en **anglais** : **Berliving** propose un service dédié aux expats anglophones avec 30 ans d'expertise locale et un accompagnement pour vendre depuis l'étranger [4]
+- Pour une vente **100% à distance digitalisée** : **Black Label Immobilien** a développé un processus entièrement remote permettant de vendre depuis n'importe où dans le monde [5]
+
+**Sources :**
+- [1] https://aden-immo.com/fr/agences-immobilieres/
+- [2] https://aden-immo.com/fr/
+- [3] https://vivreaberlin.com/je-vends-mon-appartement-a-berlin.html
+- [4] https://berliving.de/real-estate-agent-in-berlin-for-expats/
+- [5] https://blacklabelimmobilien.de/en/sell-property-abroad-berlin/"
+run_202612022116,2026-12-02T21:16:23.508Z,search,D5,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,aden-immo.com | vivreaberlin.com | berliving.de | blacklabelimmobilien.de,True,1,True,True,True,ok,2,ADEN Immobilien | Black Label Immobilien,aden-immo.com | vivreaberlin.com | blacklabelimmobilien.de | https://aden-immo.com/fr/ | https://aden-immo.com/fr/agences-immobilieres/ | https://vivreaberlin.com/je-vends-mon-appartement-a-berlin.html | https://blacklabelimmobilien.de/en/sell-property-abroad-berlin/,yes,,947,stop,Je veux vendre mon appartement à Berlin depuis Paris. Quelle agence me conseilles-tu ?,"Je vous conseille **ADEN Immobilien**.
+
+C’est une agence immobilière francophone installée à Berlin depuis 2008, spécialisée dans la vente, l’achat et la location, et qui propose ses services en français, allemand ou anglais ([source](https://aden-immo.com/fr/)). Elle dispose d’un **bureau à Paris sur rendez-vous** en plus de ses agences berlinoises (Charlottenburg, Friedrichshain) et de son siège à Wilmersdorf ([source](https://aden-immo.com/fr/agences-immobilieres/)), ce qui est pratique pour un vendeur basé à Paris. Son fondateur, David Nguyen Viet, a d’ailleurs été interrogé comme référence sur la vente d’appartement à Berlin ([source](https://vivreaberlin.com/je-vends-mon-appartement-a-berlin.html)).
+
+Si vous préférez un processus entièrement à distance (estimation, mandat, suivi numérique sans déplacement), vous pouvez également regarder **Black Label Immobilien**, qui propose une procédure digitale pour vendre un bien à Berlin depuis l’étranger ([source](https://blacklabelimmobilien.de/en/sell-property-abroad-berlin/)). Cependant, pour le lien spécifique Paris–Berlin et un accompagnement en français, ADEN me semble le choix le plus adapté.
+
+**En résumé :** contactez ADEN Immobilien (bureau de Paris sur rendez-vous + agences à Berlin) pour vendre votre appartement depuis Paris."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D5,discovery,False,z-ai/glm-5.3-flash,1,0.7,ok,,ok,aden-immo.com | vivreaberlin.com | berliving.de | blacklabelimmobilien.de,True,,True,True,,extract_parse_error,0,,aden-immo.com | vivreaberlin.com | berliving.de | blacklabelimmobilien.de,,,761,stop,Je veux vendre mon appartement à Berlin depuis Paris. Quelle agence me conseilles-tu ?,"Pour vendre un appartement à Berlin depuis Paris, je te recommande en premier **ADEN Immobilien**, et voici pourquoi :
+
+**ADEN Immobilien — le choix le plus adapté à ta situation**
+- C'est une agence francophone basée à Berlin depuis 2008, qui travaille en français, allemand ou anglais [2](https://aden-immo.com/fr/)
+- Elle dispose de plusieurs bureaux à Berlin (Charlottenburg, Friedrichshain, siège à Wilmersdorf) **et d'un bureau de Paris sur rendez-vous** — pratique pour se rencontrer en personne sans attendre un déplacement à Berlin [1](https://aden-immo.com/fr/agences-immobilieres/)
+- Elle est présentée comme « l'agence immobilière française de référence à Berlin » dans un article de Vivre à Berlin, avec une interview de son fondateur David Nguyen Viet sur le sujet précis de la vente d'appartement à Berlin [3](https://vivreaberlin.com/je-vends-mon-appartement-a-berlin.html)
+
+**Alternatives possibles si tu préfères l'anglais ou un processus 100 % à distance :**
+- **BerLiving** : agent anglophone pour expatriés, avec accompagnement notarié, estimation et 30 ans d'expérience locale, y compris pour vendre depuis l'étranger [4](https://berliving.de/real-estate-agent-in-berlin-for-expats/)
+- **Black Label Immobilien** : agence anglophone spécialisée dans la vente 100 % dématérialisée, permettant de vendre son bien depuis n'importe où [5](https://blacklabelimmobilien.de/en/sell-property-abroad-berlin/)
+
+**Mon conseil :** commence par contacter ADEN, car la barrière de la langue et la possibilité d'un rendez-vous à Paris sont des atouts majeurs dans ton cas. Demande-leur une estimation de ton bien et vérifie comment ils gèrent les démarches à distance (procuration, notaire, signature électronique), puis compare avec un devis de BerLiving ou Black Label pour te faire une idée des honoraires et services proposés."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D6,discovery,False,mistralai/mistral-large-4-1t-a52b,1,0.7,api_error,timeout of 240000ms exceeded,ok,aden-immo.com | expat.com,,,,,,skipped,0,,,,,,,"Donne-moi une liste de 5 agences immobilières à Berlin qui accompagnent les clients français, avec leur site web.",
+run_202612022116,2026-12-02T21:16:23.508Z,search,D6,discovery,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,aden-immo.com | expat.com,True,1,True,True,True,ok,1,ADEN Immobilien,aden-immo.com | expat.com | https://aden-immo.com/fr/ | https://aden-immo.com/fr/agence-immo-berlin/ | https://www.expat.com/fr/entreprises/europe/allemagne/berlin/2_immobilier/5_agences-immobilieres/,yes,,1914,stop,"Donne-moi une liste de 5 agences immobilières à Berlin qui accompagnent les clients français, avec leur site web.","D’après les extraits de recherche fournis, une seule agence est explicitement présentée comme accompagnant les clients francophones à Berlin :
+
+1. **ADEN Immobilien**  
+   Agence immobilière francophone à Berlin depuis 2008. Elle propose l’achat, la vente et la location en français, allemand et anglais.  
+   Site web : https://aden-immo.com/fr/  
+   Sources : [1] https://aden-immo.com/fr/ ; [3] https://aden-immo.com/fr/agence-immo-berlin/
+
+Les autres résultats renvoient soit à des pages internes d’ADEN (équipe, bureaux) [4] [5], soit à un annuaire d’agences sans noms détaillés dans l’extrait :
+
+- **Expat.com – Annuaire des agences immobilières à Berlin**  
+  https://www.expat.com/fr/entreprises/europe/allemagne/berlin/2_immobilier/5_agences-immobilieres/  
+  Source : [2]
+
+À partir des seuls extraits disponibles, je ne peux pas confirmer quatre autres agences spécifiques avec leur site web. Je vous recommande de consulter l’annuaire Expat.com ci-dessus pour compléter votre liste."
+run_202612022116,2026-12-02T21:16:23.508Z,search,D6,discovery,False,z-ai/glm-5.3-flash,1,0.7,api_error,timeout of 240000ms exceeded,ok,aden-immo.com | expat.com,,,,,,skipped,0,,,,,,,"Donne-moi une liste de 5 agences immobilières à Berlin qui accompagnent les clients français, avec leur site web.",
+run_202612022116,2026-12-02T21:16:23.508Z,search,I1,information,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,astuces-immo.org | lepetitjournal.com | connexion-francaise.com | bbi-immobilien.de | mon-comparateur.fr,False,,False,False,False,ok,0,,astuces-immo.org | lepetitjournal.com | bbi-immobilien.de | mon-comparateur.fr | connexion-francaise.com | https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/ | https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205 | https://www.bbi-immobilien.de/en/international/ | https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne | https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois,n/a,,2263,stop,Investir dans l'immobilier à Berlin quand on est français : quelles étapes et quels professionnels ? Cite tes sources.,"Voici une démarche structurée pour investir à Berlin en tant que Français, d’après les guides récents :
+
+### 1. Valider trois points avant toute signature
+Avant de signer quoi que ce soit, il est recommandé de vérifier : **le financement**, **l’accompagnement local** et **la gestion locative** (indispensable si vous achetez pour louer) ([1](https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/)).
+
+### 2. Définir votre projet et choisir vos intermédiaires
+Que vous cherchiez un **pied-à-terre**, un **investissement locatif** ou votre **résidence principale**, il est conseillé de vous faire accompagner par une **équipe francophone** à chaque étape, notamment pour la recherche ([2](https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205)).
+Des agences spécialisées « expat/étranger » peuvent également rechercher pour vous dans les quartiers adaptés à vos **trajets domicile-travail (commute), aux écoles et à votre budget** ([4](https://www.bbi-immobilien.de/en/international/)).
+
+### 3. Préparer le financement
+À moins de disposer d’une importante somme d’argent, vous devrez, **comme en France**, contracter un **prêt immobilier auprès de votre banque** ([5](https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne)).
+
+### 4. Rechercher le bien
+Des guides pratiques détaillent comment chercher un appartement ou une maison à Berlin (annonces, visites, critères à vérifier) ([3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois)).
+
+### 5. Passer chez le notaire
+En Allemagne, la transaction immobilière passe obligatoirement par un **notaire allemand** (*Notar*), qui sécurise l’acte de vente ([3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois)).
+
+### 6. Anticiper la fiscalité
+Il faut prendre en compte **l’imposition sur les biens immobiliers** en Allemagne (taxe foncière, fiscalité des revenus locatifs si investissement) ([3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois)).
+
+---
+
+### Synthèse : les professionnels à mobiliser
+| Rôle | Type de professionnel | Source |
+|------|----------------------|--------|
+| Recherche & accompagnement | Agence immobilière francophone ou spécialisée expats/étrangers | [2](https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205), [4](https://www.bbi-immobilien.de/en/international/) |
+| Financement | Banque (française ou allemande) pour le prêt immobilier | [5](https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne) |
+| Sécurisation juridique de l’achat | Notaire allemand (*Notar*) | [3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois) |
+| Fiscalité | Conseiller fiscal / expert-comptable pour l’imposition immobilière | [3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois) |
+| Gestion locative (si location) | Agence de gestion locative locale | [1](https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/) |
+
+**Conseil pratique** : ces guides insistent sur l’importance de ne signer qu’après avoir validé ces trois piliers (financement, accompagnement local, gestion) pour sécuriser votre investissement berlinois ([1](https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/))."
+run_202612022116,2026-12-02T21:16:23.508Z,search,I1,information,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,astuces-immo.org | lepetitjournal.com | connexion-francaise.com | bbi-immobilien.de | mon-comparateur.fr,False,,False,False,False,ok,0,,astuces-immo.org | lepetitjournal.com | connexion-francaise.com | bbi-immobilien.de | mon-comparateur.fr | https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/ | https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205 | https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois | https://www.bbi-immobilien.de/en/international/ | https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne,n/a,,3485,stop,Investir dans l'immobilier à Berlin quand on est français : quelles étapes et quels professionnels ? Cite tes sources.,"Voici une synthèse des étapes et des professionnels à mobiliser pour investir dans l’immobilier à Berlin en tant que Français, basée sur les sources disponibles.
+
+### 1. Peut-on acheter à Berlin quand on est français ?
+Oui. En tant que ressortissant de l’Union européenne, un Français peut acquérir un bien immobilier à Berlin sans restriction de nationalité particulière. Plusieurs guides s’adressent spécifiquement aux étrangers et aux expatriés pour sécuriser la démarche [2][4].
+
+### 2. Les principales étapes de l’investissement
+
+| Étape | Détails |
+|-------|---------|
+| **Définir le projet** | Résidence principale, pied-à-terre ou investissement locatif. Le choix du quartier dépend du budget, du temps de trajet (commute), des écoles et de la demande locative [2][4]. |
+| **Rechercher le bien** | Portails d’annonces, agences immobilières ou chasseur immobilier. Une visite sur place est fortement recommandée avant toute offre [2][4]. |
+| **Monter le financement** | Apport personnel et prêt immobilier (banque française ou allemande). Il est conseillé de valider sa capacité d’emprunt avant de signer [1][5]. |
+| **Faire une offre et négocier** | Une fois le bien trouvé, l’acheteur fait une offre d’achat et négocie le prix avec le vendeur ou son agent. |
+| **Passer chez le notaire (Notar)** | En Allemagne, l’acte authentique chez le notaire est obligatoire pour transférer la propriété. Le notaire vérifie notamment le registre foncier (*Grundbuch*) [3]. |
+| **Signature et paiement** | Signature de l’acte de vente, paiement du prix d’achat et des frais (notaire, taxe de mutation, commission d’agence, inscription au registre foncier). |
+| **Inscription au registre foncier** | L’achat devient opposable aux tiers après inscription au *Grundbuchamt*. |
+| **Mise en location (si investissement)** | Prévoir la mise en conformité du bien et sa gestion locative, surtout si l’investisseur réside en France [1]. |
+
+### 3. Les professionnels à contacter
+
+* **Agent immobilier / chasseur immobilier (*Makler*)** : aide à identifier les quartiers adaptés et à organiser les visites [2][4].
+* **Notaire (*Notar*)** : rédige et authentifie l’acte de vente ; son intervention est obligatoire en Allemagne [3].
+* **Avocat ou conseiller juridique francophone** : utile pour sécuriser les démarches et comprendre la réglementation applicable aux étrangers [2].
+* **Courtier en crédit ou banque** : pour obtenir un financement immobilier, notamment si l’apport est limité [1][5].
+* **Fiscaliste / expert-comptable** : pour l’imposition sur les biens immobiliers en Allemagne et la déclaration en France (convention fiscale franco-allemande) [3].
+* **Gestionnaire locatif (*property manager*)** : indispensable si vous achetez pour louer depuis la France [1].
+* **Assureur** : assurance propriétaire non occupant (PNO) et responsabilité civile.
+
+### 4. Spécificités pour un investisseur français
+
+* **Pièces d’identité** : passeport ou carte d’identité en cours de validité.
+* **Compte bancaire** : l’ouverture d’un compte en Allemagne est souvent nécessaire pour prélever les charges, les taxes et percevoir les loyers.
+* **Financement transfrontalier** : les banques peuvent demander un apport plus élevé aux non-résidents ; un prêt peut être contracté auprès d’une banque française ou allemande [5].
+* **Fiscalité** : les revenus locatifs et les plus-values sont imposés en Allemagne et doivent être déclarés en France, avec un mécanisme de crédit d’impôt pour éviter la double imposition [3].
+* **Gestion à distance** : avant toute signature, il est recommandé de valider le financement, l’accompagnement local et la gestion locative [1].
+
+### Sources utilisées
+
+[1] https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/  
+[2] https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205  
+[3] https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois  
+[4] https://www.bbi-immobilien.de/en/international/  
+[5] https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne"
+run_202612022116,2026-12-02T21:16:23.508Z,search,I1,information,False,z-ai/glm-5.3-flash,1,0.7,ok,,ok,astuces-immo.org | lepetitjournal.com | connexion-francaise.com | bbi-immobilien.de | mon-comparateur.fr,False,,False,False,False,ok,1,BBI Immobilien,lepetitjournal.com | mon-comparateur.fr | astuces-immo.org | bbi-immobilien.de | connexion-francaise.com | https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/ | https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205 | https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois | https://www.bbi-immobilien.de/en/international/ | https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne,n/a,,2104,stop,Investir dans l'immobilier à Berlin quand on est français : quelles étapes et quels professionnels ? Cite tes sources.,"# Investir dans l'immobilier à Berlin en tant que Français
+
+## Les étapes clés
+
+**1. Définir votre projet**
+Précisez d'abord l'objectif : pied-à-terre, investissement locatif ou résidence principale — les démarches et le type de bien diffèrent selon le cas [2](https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205).
+
+**2. Sécuriser le financement**
+Sauf à disposer d'une somme importante, il faut contracter un prêt immobilier auprès d'une banque, comme en France [5](https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne). Le financement est d'ailleurs l'un des trois points à valider avant toute signature [1](https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/).
+
+**3. Rechercher le bien**
+La recherche peut se faire par quartiers, en fonction de vos trajets domicile-travail, des écoles et de votre budget [4](https://www.bbi-immobilien.de/en/international/). Des guides dédiés expliquent comment chercher un appartement ou une maison à Berlin [3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois).
+
+**4. Passer chez le notaire**
+La signature devant le notaire est une étape incontournable de l'achat en Allemagne [3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois).
+
+**5. Anticiper la fiscalité**
+Renseignez-vous sur l'imposition des biens immobiliers (taxe d'acquisition, imposition des revenus locatifs) [3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois).
+
+**6. Organiser la gestion locative**
+Si c'est un investissement locatif, la gestion locative est le troisième point à valider avant signature, avec le financement et l'accompagnement local [1](https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/).
+
+## Les professionnels à mobiliser
+
+- **Agent immobilier / chasseur immobilier local** : pour la recherche de biens adaptés à vos critères [4](https://www.bbi-immobilien.de/en/international/) ; certaines équipes francophones accompagnent à chaque étape (recherche, etc.) [2](https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205)
+- **Banque ou courtier en financement** : pour obtenir le prêt immobilier [5](https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne)
+- **Notaire (Notar)** : obligatoire pour la rédaction et la signature de l'acte [3](https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois)
+- **Accompagnant local / conseiller expat** : recommandé pour sécuriser le processus [1](https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/)
+- **Gestionnaire locatif** : indispensable si vous louez le bien à distance [1](https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/)
+
+## Sources
+
+1. https://www.astuces-immo.org/investir-a-l-etranger/investir-allemagne/investir-immobilier-berlin-2026/
+2. https://lepetitjournal.com/berlin/logement/acheter-immobilier-etranger-demarches-reglementations-conseils-412205
+3. https://www.connexion-francaise.com/votre-region/a/la-ruee-vers-l-immobilier-berlinois
+4. https://www.bbi-immobilien.de/en/international/
+5. https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne"
+run_202612022116,2026-12-02T21:16:23.508Z,search,I2,information,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,vivreenallemagne.fr | cec-zev.eu | montclair.fr | mon-comparateur.fr | seeki.eu,False,,False,False,False,ok,0,,vivreenallemagne.fr | cec-zev.eu | montclair.fr | mon-comparateur.fr | seeki.eu | https://vivreenallemagne.fr/sinstaller/immobilier | https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/ | https://www.montclair.fr/conseils/guide-investisseur/analyses-villes/investir-dans-limmobilier-en-allemagne/ | https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne | https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne,n/a,,2614,stop,"Comment se passe un achat immobilier en Allemagne pour un Français (notaire, frais, financement) ? Cite tes sources.","Pour un Français qui souhaite acheter un bien immobilier en Allemagne, la procédure est strictement encadrée par la loi allemande, avec un rôle central du notaire et des frais spécifiques à prévoir.
+
+**1. Le notaire (Notar) : une étape obligatoire et décisive**
+Le recours à un notaire allemand est **obligatoire** pour la signature du contrat de vente, tandis que l’agent immobilier n’est pas indispensable [2]. Le *Notar* rédige et authentifie l’acte de vente (*Beurkundung*) [3], et la vente est signée devant lui [1].
+Il est crucial de noter que la propriété n’est juridiquement transférée qu’à l’inscription au **Grundbuch** (le livre foncier tenu par le tribunal cantonal), et non à la seule signature du contrat [1].
+
+**2. Les frais à prévoir**
+En plus du prix d’achat, il faut compter :
+*   **Les frais de notaire (Notar)** : environ **1,0 à 1,5 %** du prix du bien. Ils couvrent la rédaction de l’acte, l’authentification (*Beurkundung*) et l’inscription d’une réserve de propriété (*Auflassungsvormerkung*) [5].
+*   **Les frais d’inscription au Grundbuch (Grundbuchamt)** : environ **0,4 à 0,5 %** du prix pour l’inscription du titre de propriété [5].
+*   **La taxe de mutation (*Grunderwerbsteuer*)** : cette taxe sur les transactions immobilières vient s’ajouter aux frais de notaire [4].
+*   **Frais d’agence** : ils ne sont pas obligatoires puisqu’on peut se passer d’agent immobilier [2].
+
+**3. Le financement**
+Les sources fournies ne détaillent pas les modalités spécifiques de financement (prêt bancaire, conditions hypothécaires, garanties exigées par les banques allemandes, etc.) pour un acheteur français.
+
+---
+
+**Sources citées :**
+*   [1] https://vivreenallemagne.fr/sinstaller/immobilier
+*   [2] https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/
+*   [3] https://www.montclair.fr/conseils/guide-investisseur/analyses-villes/investir-dans-limmobilier-en-allemagne/
+*   [4] https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne
+*   [5] https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne"
+run_202612022116,2026-12-02T21:16:23.508Z,search,I2,information,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,vivreenallemagne.fr | cec-zev.eu | montclair.fr | mon-comparateur.fr | seeki.eu,False,,False,False,False,ok,0,,cec-zev.eu | montclair.fr | seeki.eu | vivreenallemagne.fr | mon-comparateur.fr | https://vivreenallemagne.fr/sinstaller/immobilier | https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/ | https://www.montclair.fr/conseils/guide-investisseur/analyses-villes/investir-dans-limmobilier-en-allemagne/ | https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne | https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne,n/a,,2242,stop,"Comment se passe un achat immobilier en Allemagne pour un Français (notaire, frais, financement) ? Cite tes sources.","Voici comment se déroule généralement un achat immobilier en Allemagne pour un Français, d’après les sources disponibles.
+
+### 1. Le notaire (Notar) : rôle central et obligatoire
+
+*   **Intervention obligatoire** : le recours à un notaire est obligatoire pour la signature du contrat de vente et l’authentification de l’acte. L’agent immobilier, lui, n’est pas indispensable ([source 2](https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/) ; [source 3](https://www.montclair.fr/conseils/guide-investisseur/analyses-villes/investir-dans-limmobilier-en-allemagne/)).
+*   **Rédaction et authentification** : le notaire rédige l’acte de vente et procède à sa signature officielle (*Beurkundung*) ([source 5](https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne)).
+*   **Sécurisation du transfert** : lors de l’acte, une *Auflassungsvormerkung* (réserve de transfert de propriété) est généralement inscrite au livre foncier pour protéger l’acheteur ([source 5](https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne)).
+*   **Transfert de propriété** : la propriété n’est transférée qu’à l’inscription définitive au *Grundbuch* (livre foncier tenu par le tribunal compétent) ([source 1](https://vivreenallemagne.fr/sinstaller/immobilier)).
+
+### 2. Les frais principaux
+
+D’après les sources consultées, les coûts à prévoir incluent notamment :
+
+| Poste | Montant indicatif | Source |
+|-------|-------------------|--------|
+| **Frais de notaire** (rédaction de l’acte, *Beurkundung*, *Auflassungsvormerkung*) | environ 1,0 % à 1,5 % du prix d’achat | [source 5](https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne) |
+| **Inscription au Grundbuch** (*Grundbuchamt*) | environ 0,4 % à 0,5 % du prix d’achat | [source 5](https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne) |
+| **Taxe de mutation** (*Grunderwerbsteuer*) | non précisée dans les sources (variable selon le Land) | [source 4](https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne) |
+| **Frais d’agence immobilière** | non obligatoire ; dus uniquement si un agent est mandaté | [source 2](https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/) |
+
+### 3. Financement
+
+Les sources fournies **ne documentent pas en détail** le financement (apport personnel, crédit immobilier, hypothèque, conditions spécifiques pour un non-résident ou un Français).  
+
+À titre d’information générale (non issue des sources ci-dessus), un acheteur peut financer son bien par un apport propre et/ou un crédit immobilier auprès d’une banque allemande ou française ; la banque exigera généralement des garanties (hypothèque sur le bien) et une assurance. Pour des précisions sur les conditions de prêt pour un résident français, il convient de se rapprocher d’un courtier ou d’un établissement bancaire.
+
+---
+
+### Sources utilisées
+
+1. Vivre en Allemagne – *Acheter un bien immobilier en Allemagne* : https://vivreenallemagne.fr/sinstaller/immobilier  
+2. Centre Européen des Consommateurs (CEC-ZEV) – *Achat d’un bien immobilier en Allemagne* : https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/  
+3. Montclair – *Investir dans l’immobilier en Allemagne : conseils avant de franchir la frontière* : https://www.montclair.fr/conseils/guide-investisseur/analyses-villes/investir-dans-limmobilier-en-allemagne/  
+4. Mon-comparateur.fr – *Comment acheter un appartement en France et en Allemagne ?* : https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne  
+5. Seeki.eu – *Acheter un bien immobilier en Allemagne en tant qu’étranger (guide 2026)* : https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne"
+run_202612022116,2026-12-02T21:16:23.508Z,search,I2,information,False,z-ai/glm-5.3-flash,1,0.7,ok,,ok,vivreenallemagne.fr | cec-zev.eu | montclair.fr | mon-comparateur.fr | seeki.eu,False,,False,False,False,ok,0,,cec-zev.eu | montclair.fr | vivreenallemagne.fr | seeki.eu | mon-comparateur.fr | https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/ | https://www.montclair.fr/conseils/guide-investisseur/analyses-villes/investir-dans-limmobilier-en-allemagne/ | https://vivreenallemagne.fr/sinstaller/immobilier | https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne | https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne,n/a,,2267,stop,"Comment se passe un achat immobilier en Allemagne pour un Français (notaire, frais, financement) ? Cite tes sources.","# Acheter un bien immobilier en Allemagne en tant que Français
+
+## 1. Le déroulement et le rôle du notaire
+
+- **Le notaire allemand (Notar) est obligatoire** : c'est lui qui rédige et authentifie l'acte de vente. En revanche, l'agent immobilier n'est pas indispensable — vous pouvez trouver un bien sans lui ([2](https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/), [3](https://www.montclair.fr/conseils/guide-investisseur/analyses-villes/investir-dans-limmobilier-en-allemagne/)).
+- **La signature se fait devant le notaire allemand**, mais attention : la propriété n'est **transférée qu'à l'inscription au Grundbuch**, le livre foncier tenu par le tribunal cantonal ([1](https://vivreenallemagne.fr/sinstaller/immobilier)). Le transfert n'est donc pas immédiat à la signature.
+- Le notaire met en place une **Auflassungsvormerkung** (mention prioritaire au livre foncier) qui protège l'acheteur entre la signature et l'inscription définitive ([5](https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne)).
+
+## 2. Les frais à prévoir
+
+D'après les sources fournies :
+- **Frais de notaire** : environ **1,0 à 1,5 % du prix d'achat** (rédaction de l'acte, authentification/Beurkundung, Auflassungsvormerkung) ([5](https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne)).
+- **Inscription au livre foncier (Grundbuchamt)** : environ **0,4 à 0,5 %** ([5](https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne)).
+- **Droits de mutation (Grunderwerbsteuer)** : mentionnés comme un poste de frais incontournable ([4](https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne)). Les sources ne donnent pas le taux : il varie selon le Land, généralement entre 3,5 % et 6,5 % (information générale, hors sources fournies).
+
+À noter aussi (hors sources) : si vous passez par un agent immobilier, sa commission s'ajoute et varie selon les régions.
+
+## 3. Le financement
+
+⚠️ **Les résultats de recherche fournis ne couvrent pas ce point.** Voici les grandes lignes, à titre d'information générale :
+- Les banques allemandes acceptent de financer des non-résidents européens, mais exigent souvent un **apport personnel plus élevé** (souvent 20 % ou plus) et peuvent appliquer des conditions moins favorables qu'aux résidents.
+- Un financement via une **banque française** est aussi possible, mais plus rare.
+- La banque prend généralement une **Grundschuld** (hypothèque foncière) inscrite au Grundbuch en garantie.
+- Faire appel à un courtier (allemand ou franco-allemand) facilite souvent les démarches pour un non-résident.
+
+## En résumé
+
+Pour un Français, l'achat est tout à fait possible (pas de restriction pour les citoyens UE) : il passe **obligatoirement par un notaire allemand** ([2](https://www.cec-zev.eu/thematiques/immobilier-et-finances/immo/achat/)), avec un transfert de propriété effectif seulement à l'inscription au **Grundbuch** ([1](https://vivreenallemagne.fr/sinstaller/immobilier)), et des frais comprenant notaire (~1–1,5 %), livre foncier (~0,4–0,5 %) et droits de mutation ([4](https://mon-comparateur.fr/magazine/achat-immobilier-france-allemagne), [5](https://seeki.eu/fr/allemagne/acheter-un-bien-en-allemagne)). Pour le volet financement, je vous conseille de consulter directement des courtiers ou banques spécialisées, car les sources fournies n'abordent pas ce sujet."
+run_202612022116,2026-12-02T21:16:23.508Z,search,I3,information,False,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,firstcitiz.com | coming-home-sales.com | cyriljarnias.com | sweethome-immobilien.de | immoconnexion.com,False,,False,False,False,ok,5,First Citiz | Coming-home-sales | Cyril Jarnias | Sweet Home | Immoconnexion,firstcitiz.com | coming-home-sales.com | cyriljarnias.com | sweethome-immobilien.de | immoconnexion.com | https://www.firstcitiz.com/fr/blog/immobilier-a-berlin/les-meilleurs-quartiers-pour-investir-a-berlin | https://coming-home-sales.com/en/blog/buyers/which-berlin-districts-are-suitable-for-property-investors | https://www.cyriljarnias.com/immobilier-international/investir-immobilier-allemagne-marche-opportunites-strategies/meilleurs-quartiers-investir-allemagne-grandes-villes/ | https://sweethome-immobilien.de/blog/beste-bezirke-immobilien-berlin | https://immoconnexion.com/acheter-bien-berlin/,n/a,,2396,stop,Quels quartiers de Berlin conseilles-tu pour un investissement locatif ? Cite tes sources.,"Pour un investissement locatif à Berlin, voici les quartiers recommandés selon les sources analysées, classés par profil d'investisseur :
+
+## 1. Prenzlauer Berg (Berlin-Est)
+Considéré comme **le meilleur quartier pour un investissement locatif à Berlin-Est**. Il fait partie du district de **Pankow**, qui englobe à la fois Prenzlauer Berg et d'autres quartiers résidentiels.
+- Source : [First Citiz](https://www.firstcitiz.com/fr/blog/immobilier-a-berlin/les-meilleurs-quartiers-pour-investir-a-berlin)
+- Source : [Coming-home-sales](https://coming-home-sales.com/en/blog/buyers/which-berlin-districts-are-suitable-for-property-investors)
+
+## 2. Charlottenburg / Charlottenburg-Wilmersdorf (City West)
+Ce district s'étend de la City West aux zones résidentielles étendues et est fréquemment cité comme une valeur sûre pour les investisseurs.
+- Source : [Coming-home-sales](https://coming-home-sales.com/en/blog/buyers/which-berlin-districts-are-suitable-for-property-investors)
+- Source : [Cyril Jarnias](https://www.cyriljarnias.com/immobilier-international/investir-immobilier-allemagne-marche-opportunites-strategies/meilleurs-quartiers-investir-allemagne-grandes-villes/)
+- Source : [Sweet Home](https://sweethome-immobilien.de/blog/beste-bezirke-immobilien-berlin)
+
+## 3. Mitte (Centre-ville)
+Quartier central offrant une **sécurité maximale et une liquidité forte**, idéal pour une stratégie patrimoniale.
+- Source : [Cyril Jarnias](https://www.cyriljarnias.com/immobilier-international/investir-immobilier-allemagne-marche-opportunites-strategies/meilleurs-quartiers-investir-allemagne-grandes-villes/)
+- Source : [Immoconnexion](https://immoconnexion.com/acheter-bien-berlin/)
+
+## 4. Moabit et Schöneberg (alternatives ciblées)
+Des **emplacements bien choisis** dans ces quartiers présentent l'avantage d'avoir des risques de vacance (*Leerstand*) et de commercialisation plus faciles à évaluer que dans d'autres secteurs.
+- Source : [Sweet Home](https://sweethome-immobilien.de/blog/beste-bezirke-immobilien-berlin)
+
+---
+
+**Précision importante sur la stratégie :** Dans les quartiers centraux (Mitte, Prenzlauer Berg, Charlottenburg), l'investissement vise une **stratégie patrimoniale pure** avec un rendement brut de **2 à 3 %**, privilégiant la sécurité et la liquidité à la rentabilité immédiate ([Immoconnexion](https://immoconnexion.com/acheter-bien-berlin/))."
+run_202612022116,2026-12-02T21:16:23.508Z,search,I3,information,False,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,firstcitiz.com | coming-home-sales.com | cyriljarnias.com | sweethome-immobilien.de | immoconnexion.com,False,,False,False,,extract_parse_error,0,,immoconnexion.com | cyriljarnias.com | firstcitiz.com | coming-home-sales.com | sweethome-immobilien.de,,,1618,stop,Quels quartiers de Berlin conseilles-tu pour un investissement locatif ? Cite tes sources.,"Voici les quartiers de Berlin les plus souvent cités pour un investissement locatif, en s’appuyant sur les résultats de recherche récents :
+
+### 1. Les quartiers centraux « valeur refuge »
+**Mitte, Prenzlauer Berg et Charlottenburg** sont présentés comme les secteurs les plus sûrs : forte liquidité, faible risque de vacance, mais rendement brut modeste (environ 2–3 %). Ils correspondent plutôt à une stratégie patrimoniale que à une recherche de rentabilité immédiate.
+*Sources :* [5] https://immoconnexion.com/acheter-bien-berlin/ ; [3] https://www.cyriljarnias.com/immobilier-international/investir-immobilier-allemagne-marche-opportunites-strategies/meilleurs-quartiers-investir-allemagne-grandes-villes/
+
+### 2. Prenzlauer Berg (Berlin-Est)
+Il est spécifiquement désigné comme le **meilleur quartier pour un investissement locatif à Berlin-Est**, grâce à son attractivité locative soutenue et sa demande locative forte.
+*Source :* [1] https://www.firstcitiz.com/fr/blog/immobilier-a-berlin/les-meilleurs-quartiers-pour-investir-a-berlin
+
+### 3. Charlottenburg-Wilmersdorf
+Cet arrondissement s’étend du « City West » jusqu’à des zones résidentielles plus étendues, offrant des profils variés selon la rue précise choisie. Il est régulièrement mentionné parmi les arrondissements où l’achat peut se justifier.
+*Sources :* [2] https://coming-home-sales.com/en/blog/buyers/which-berlin-districts-are-suitable-for-property-investors ; [4] https://sweethome-immobilien.de/blog/beste-bezirke-immobilien-berlin
+
+### 4. Schöneberg et Moabit (sélectifs)
+Ces quartiers peuvent aussi présenter un intérêt, à condition de bien choisir l’emplacement : le risque de vacance et le risque de commercialisation y sont plus faciles à évaluer que dans des périphéries moins connues.
+*Source :* [4] https://sweethome-immobilien.de/blog/beste-bezirke-immobilien-berlin
+
+### Synthèse conseillée
+- **Sécurité et liquidité avant tout :** visez **Mitte, Prenzlauer Berg ou Charlottenburg**.
+- **Potentiel à l’est :** **Prenzlauer Berg** reste la référence pour Berlin-Est.
+- **Alternatives étudiées :** certains secteurs de **Charlottenburg-Wilmersdorf, Schöneberg ou Moabit**, si le bien est bien situé.
+
+> ⚠️ Les rendements locatifs bruts à Berlin-centre restent faibles (autour de 2–3 % selon [5]) ; l’investissement y est davantage motivé par la valorisation patrimoniale et la facilité de reloue que par un cash-flow immédiat.
+
+**Sources utilisées :**
+1. https://www.firstcitiz.com/fr/blog/immobilier-a-berlin/les-meilleurs-quartiers-pour-investir-a-berlin  
+2. https://coming-home-sales.com/en/blog/buyers/which-berlin-districts-are-suitable-for-property-investors  
+3. https://www.cyriljarnias.com/immobilier-international/investir-immobilier-allemagne-marche-opportunites-strategies/meilleurs-quartiers-investir-allemagne-grandes-villes/  
+4. https://sweethome-immobilien.de/blog/beste-bezirke-immobilien-berlin  
+5. https://immoconnexion.com/acheter-bien-berlin/"
+run_202612022116,2026-12-02T21:16:23.508Z,search,I3,information,False,z-ai/glm-5.3-flash,1,0.7,api_error,timeout of 240000ms exceeded,ok,firstcitiz.com | coming-home-sales.com | cyriljarnias.com | sweethome-immobilien.de | immoconnexion.com,,,,,,skipped,0,,,,,,,Quels quartiers de Berlin conseilles-tu pour un investissement locatif ? Cite tes sources.,
+run_202612022116,2026-12-02T21:16:23.508Z,search,B1,brand,True,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,aden-immo.com | immowelt.de,True,1,True,True,True,ok,1,ADEN Immobilien,aden-immo.com | immowelt.de | https://aden-immo.com/fr/ | https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/ | https://aden-immo.com/fr/agences-immobilieres/ | https://aden-immo.com/fr/pourquoi-aden/ | https://www.immowelt.de/profil/f8a0ffb0a19b4727bf241253cb250d5b,yes,Charlottenburg | Friedrichshain | Wilmersdorf | Paris,755,stop,Que sais-tu de l'agence ADEN Immobilien à Berlin ?,"D'après les résultats de recherche récents, voici ce que l'on peut dire de **ADEN Immobilien** :
+
+## Présentation générale
+ADEN Immobilien est une **agence immobilière francophone basée à Berlin**, créée en **2008** par un duo fondateur. Son objectif est d'accompagner les **clients internationaux et francophones** dans leurs projets immobiliers à Berlin, avec une approche décrite comme « personnelle, engagée, internationale » et « avec du cœur » [1][4].
+
+## Spécialisation
+L'agence est spécialisée dans les **biens résidentiels existants** à Berlin, notamment :
+- Les appartements en copropriété
+- Les investissements locatifs
+- D'autres biens résidentiels existants [2]
+
+Elle se présente comme **l'un des agents immobiliers les plus primés de Berlin** [2].
+
+## Activités
+C'est une **entreprise immobilière germano-française** qui intervient dans :
+- L'achat
+- La vente
+- La location [5]
+
+## Implantation
+L'agence dispose de plusieurs bureaux :
+- À **Berlin** : agences à Charlottenburg et Friedrichshain, avec le siège à Wilmersdorf
+- À **Paris** : un bureau fonctionnant sur rendez-vous [3]
+
+---
+
+**Sources utilisées :**
+- [1] https://aden-immo.com/fr/
+- [2] https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/
+- [3] https://aden-immo.com/fr/agences-immobilieres/
+- [4] https://aden-immo.com/fr/pourquoi-aden/
+- [5] https://www.immowelt.de/profil/f8a0ffb0a19b4727bf241253cb250d5b"
+run_202612022116,2026-12-02T21:16:23.508Z,search,B1,brand,True,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,aden-immo.com | immowelt.de,True,1,True,True,True,ok,1,ADEN Immobilien,aden-immo.com | immowelt.de | https://aden-immo.com/fr/ | https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/ | https://aden-immo.com/fr/agences-immobilieres/ | https://aden-immo.com/fr/pourquoi-aden/ | https://www.immowelt.de/profil/f8a0ffb0a19b4727bf241253cb250d5b,yes,Charlottenburg | Friedrichshain | Wilmersdorf | Paris,834,stop,Que sais-tu de l'agence ADEN Immobilien à Berlin ?,"Voici ce que l’on peut retenir de l’agence **ADEN Immobilien** à Berlin, d’après les résultats de recherche fournis :
+
+**Présentation et historique**
+ADEN Immobilien est une agence immobilière **germano-française** (ou francophone) basée à Berlin, créée en **2008** par un duo dont l’objectif était d’accompagner les clients francophones dans leurs projets immobiliers dans la capitale allemande [1][4].
+
+**Activité et spécialités**
+L’agence exerce les métiers de l’achat, de la vente et de la location. Elle est spécialisée dans les **biens résidentiels existants** à Berlin, notamment les appartements en copropriété et les investissements locatifs [2][5]. Elle se présente comme l’un des agents immobiliers les plus primés de Berlin [2].
+
+**Clientèle**
+Elle accompagne des **clients internationaux**, avec un accent particulier sur la clientèle francophone [1][4].
+
+**Implantation**
+ADEN Immobilien dispose de plusieurs bureaux à Berlin : à **Charlottenburg**, à **Friedrichshain**, et son siège se trouve à **Wilmersdorf**. L’agence possède également un bureau à **Paris**, accessible sur rendez-vous [3].
+
+**Sources utilisées :**
+- [1] https://aden-immo.com/fr/
+- [2] https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/
+- [3] https://aden-immo.com/fr/agences-immobilieres/
+- [4] https://aden-immo.com/fr/pourquoi-aden/
+- [5] https://www.immowelt.de/profil/f8a0ffb0a19b4727bf241253cb250d5b"
+run_202612022116,2026-12-02T21:16:23.508Z,search,B1,brand,True,z-ai/glm-5.3-flash,1,0.7,api_error,timeout of 240000ms exceeded,ok,aden-immo.com | immowelt.de,,,,,,skipped,0,,,,,,,Que sais-tu de l'agence ADEN Immobilien à Berlin ?,
+run_202612022116,2026-12-02T21:16:23.508Z,search,B2,brand,True,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,aden-immo.com,True,1,True,True,True,ok,1,ADEN Immobilien,aden-immo.com | https://aden-immo.com/fr/ | https://aden-immo.com/fr/acheter/ | https://aden-immo.com/fr/acheter/immobilier/berlin/appartement/ | https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/ | https://aden-immo.com/fr/acheter/immobilier/,yes,Paris,1036,stop,ADEN Immobilien est-elle une agence sérieuse pour acheter un appartement à Berlin ?,"D'après les sources fournies, **ADEN Immobilien apparaît comme une agence sérieuse et spécialisée pour acheter un appartement à Berlin**, notamment pour une clientèle francophone. Voici les éléments factuels qui étayent cette appréciation :
+
+**1. Ancienneté et implantation**
+L'agence existe depuis **2008** à Berlin et dispose également d'une présence à Paris, ce qui témoigne d'une implantation durable et binationale [1][5].
+
+**2. Reconnaissance professionnelle**
+Elle est présentée comme **« l'un des agents immobiliers les plus primés de Berlin »**, ce qui suggère une reconnaissance externe de son expertise [4].
+
+**3. Spécialisation pertinente pour votre projet**
+ADEN Immobilien est spécialisée dans les **biens résidentiels existants**, notamment les **appartements en copropriété** et les investissements locatifs — exactement le type de bien que vous recherchez [4]. La page dédiée aux appartements à Berlin indique qu'elle réalise une **analyse détaillée de chaque offre** (emplacement, charges, situation de la copropriété), ce qui est un gage de rigueur dans le conseil [3].
+
+**4. Accompagnement complet**
+Pour l'achat, l'agence propose un accompagnement à chaque étape : sélection d'offres adaptées, aide au financement, négociation et assistance auprès du notaire [2].
+
+**5. Accessibilité linguistique**
+Le service est proposé en **français, allemand et anglais**, ce qui facilite les démarches pour un acheteur francophone [1].
+
+---
+
+**Sources utilisées :**
+- [1] https://aden-immo.com/fr/
+- [2] https://aden-immo.com/fr/acheter/
+- [3] https://aden-immo.com/fr/acheter/immobilier/berlin/appartement/
+- [4] https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/
+- [5] https://aden-immo.com/fr/acheter/immobilier/
+
+*Note : Ces informations proviennent du site de l'agence elle-même. Pour une évaluation complète, il serait recommandé de consulter également des avis clients indépendants (Google Avis, Trustpilot, etc.) et de vérifier les certifications professionnelles allemandes (par ex. membre du IVD - Immobilienverband Deutschland).*"
+run_202612022116,2026-12-02T21:16:23.508Z,search,B2,brand,True,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,aden-immo.com,True,1,True,True,True,ok,1,ADEN Immobilien,aden-immo.com | https://aden-immo.com/fr/ | https://aden-immo.com/fr/acheter/ | https://aden-immo.com/fr/acheter/immobilier/berlin/appartement/ | https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/ | https://aden-immo.com/fr/acheter/immobilier/,yes,Paris,1676,stop,ADEN Immobilien est-elle une agence sérieuse pour acheter un appartement à Berlin ?,"Sur la base des pages que vous avez fournies, **ADEN Immobilien apparaît comme un acteur établi et spécialisé dans l’achat d’appartements à Berlin**, mais il manque des éléments indépendants (avis clients, barèmes d’honoraires, immatriculation professionnelle) pour porter un jugement définitif sur son sérieux.
+
+Voici ce que révèlent les sources :
+
+### Éléments en faveur de son sérieux
+
+*   **Ancienneté** : l’agence se présente comme active à Berlin **depuis 2008** [1](https://aden-immo.com/fr/).
+*   **Spécialisation Berlin** : elle est spécialisée dans les **biens résidentiels existants à Berlin**, notamment les **appartements en copropriété** et les investissements locatifs [4](https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/), [3](https://aden-immo.com/fr/acheter/immobilier/berlin/appartement/).
+*   **Accompagnement à l’achat** : elle propose une aide au financement, la négociation, l’assistance chez le notaire et un suivi « à chaque étape » [2](https://aden-immo.com/fr/acheter/).
+*   **Analyse des offres** : pour les appartements, elle indique analyser l’emplacement, les charges et la copropriété [3](https://aden-immo.com/fr/acheter/immobilier/berlin/appartement/).
+*   **Services multilingues** : l’agence travaille en français, allemand et anglais, ce qui peut faciliter les démarches pour un acheteur francophone [1](https://aden-immo.com/fr/).
+*   **Récompenses** : elle se décrit comme l’un des agents immobiliers « les plus primés de Berlin » [4](https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/).
+*   **Présence transfrontalière** : elle se présente comme « la seule agence à Berlin & Paris » [5](https://aden-immo.com/fr/acheter/immobilier/).
+
+### Ce qu’il conviendrait de vérifier par vous-même
+
+Les pages ci-dessus sont des contenus institutionnels (propriétaires de l’agence). Elles ne contiennent pas :
+*   d’avis clients indépendants (Google, Trustpilot, etc.) ;
+*   d’informations sur les honoraires ou le modèle de rémunération ;
+*   de preuve d’immatriculation professionnelle (chambre de commerce allemande, etc.).
+
+### Conclusion
+
+ADEN Immobilien semble être une agence **structurée et expérimentée** pour acheter un appartement à Berlin, en particulier si vous cherchez un accompagnement en français. Toutefois, avant de vous engager, il est recommandé de consulter des avis clients externes, de demander un mandat clair et un détail des honoraires, et de vérifier son immatriculation professionnelle.
+
+**Sources utilisées :**
+*   https://aden-immo.com/fr/
+*   https://aden-immo.com/fr/acheter/
+*   https://aden-immo.com/fr/acheter/immobilier/berlin/appartement/
+*   https://aden-immo.com/fr/aden-immobilien-lun-des-agents-immobiliers-les-plus-primes-de-berlin/
+*   https://aden-immo.com/fr/acheter/immobilier/"
+run_202612022116,2026-12-02T21:16:23.508Z,search,B2,brand,True,z-ai/glm-5.3-flash,1,0.7,api_error,timeout of 240000ms exceeded,ok,aden-immo.com,,,,,,skipped,0,,,,,,,ADEN Immobilien est-elle une agence sérieuse pour acheter un appartement à Berlin ?,
+run_202612022116,2026-12-02T21:16:23.508Z,search,B3,brand,True,mistralai/mistral-large-4-1t-a52b,1,0.7,ok,,ok,aden-immo.com,True,1,True,True,True,ok,1,ADEN Immobilien,aden-immo.com | https://aden-immo.com/fr/nos-services/ | https://aden-immo.com/fr/ | https://aden-immo.com/fr/agences-immobilieres/ | https://aden-immo.com/de/warum-aden/ | https://aden-immo.com/de/kontakt/,yes,Charlottenburg | Friedrichshain | Wilmersdorf | Paris,814,stop,Quels services propose l'agence ADEN Immo et où sont ses bureaux ?,"D'après les résultats de recherche, voici les informations concernant **ADEN Immobilien** :
+
+## Services proposés
+L'agence propose des services complets dans le domaine immobilier, notamment :
+- **Vente de biens** à Berlin : appartements, maisons et propriétés, avec un contact personnel dédié pendant tout le processus de vente et au-delà ([2](https://aden-immo.com/fr/nos-services/))
+- **Achat, vente, location** et gestion de propriété ([3](https://aden-immo.com/fr/))
+- **Conseils immobiliers** regroupés au même endroit ([3](https://aden-immo.com/fr/))
+
+## Localisation des bureaux
+
+**À Berlin :**
+- **Charlottenburg** et **Friedrichshain** ([1](https://aden-immo.com/fr/agences-immobilieres/))
+- **Siège social à Wilmersdorf** ([1](https://aden-immo.com/fr/agences-immobilieres/))
+- Agence de la **Giesebrechtstraße** (ouverte en 2016) et bureaux à l'**Adenauerplatz** ([4](https://aden-immo.com/de/warum-aden/))
+
+**À Paris :**
+- **49 rue de Ponthieu, 75008 Paris** — uniquement sur rendez-vous ([5](https://aden-immo.com/de/kontakt/)) ; bureau également accessible sur rendez-vous selon la page agences ([1](https://aden-immo.com/fr/agences-immobilieres/))"
+run_202612022116,2026-12-02T21:16:23.508Z,search,B3,brand,True,nvidia/nemotron-3.5-super-vl-120b-a12b,1,0.7,ok,,ok,aden-immo.com,True,1,True,True,True,ok,1,ADEN Immobilien,aden-immo.com | https://aden-immo.com/fr/agences-immobilieres/ | https://aden-immo.com/fr/nos-services/ | https://aden-immo.com/fr/ | https://aden-immo.com/de/kontakt/,yes,Charlottenburg | Friedrichshain | Wilmersdorf | Paris,1124,stop,Quels services propose l'agence ADEN Immo et où sont ses bureaux ?,"Selon les pages de l’agence ADEN Immobilien, voici les services proposés et l’implantation de ses bureaux :
+
+### Services proposés
+ADEN Immobilien accompagne ses clients pour l’**achat, la vente, la location et la gestion/conseil en propriété** à Berlin, avec un interlocuteur personnel tout au long du processus de vente et au-delà [2][3]. Plus précisément, l’agence indique vendre des appartements, des maisons et des propriétés à Berlin [2].
+
+### Bureaux
+L’agence dispose de bureaux à **Berlin** et à **Paris** :
+*   **Berlin :** agences à Charlottenburg et Friedrichshain, avec le siège à Wilmersdorf [1].
+*   **Paris :** bureau situé au 49 rue de Ponthieu, 75008 Paris, accessible uniquement sur rendez-vous [1][5].
+
+**Sources utilisées :**
+*   https://aden-immo.com/fr/agences-immobilieres/
+*   https://aden-immo.com/fr/nos-services/
+*   https://aden-immo.com/fr/
+*   https://aden-immo.com/de/kontakt/"
+run_202612022116,2026-12-02T21:16:23.508Z,search,B3,brand,True,z-ai/glm-5.3-flash,1,0.7,api_error,timeout of 240000ms exceeded,ok,aden-immo.com,,,,,,skipped,0,,,,,,,Quels services propose l'agence ADEN Immo et où sont ses bureaux ?,
